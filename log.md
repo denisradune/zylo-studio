@@ -113,3 +113,4 @@
 | 109 | 2026-12-01 | What If the Comet Tail Hit at Midnight? ☄️ Part 8 #shorts | what-if: disaster (real history) (part8) | sources.md | https://youtube.com/shorts/eY6g64CcLJQ |
 | 110 | 2026-11-29 | Shark on the Highway? Check Any Viral Photo in 30s #shorts | tips: AI (everyday life) (part1) | original fiction | https://youtube.com/shorts/tT7K8uzRjMc |
 | 111 | 2026-12-02 | What If Earth Flew Through a Comet Tail Today? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/ZMAXWVmqpr0 |
+| 112 | 2026-11-30 | Job Interview Tomorrow? Practice With AI Tonight #shorts | tips: AI (everyday life) (part1) | original fiction | https://youtube.com/shorts/g2c18y5vXks |
