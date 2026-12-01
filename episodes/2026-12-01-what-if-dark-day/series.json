@@ -829,7 +829,7 @@
         "id": "scientist",
         "x": 0.5,
         "pose": "sit",
-        "expr": "think",
+        "expr": "neutral",
         "scale": 1.6
        }
       ],
@@ -1684,7 +1684,7 @@
         "id": "hero",
         "x": 0.5,
         "pose": "idle",
-        "expr": "think",
+        "expr": "neutral",
         "scale": 1.8
        }
       ],
@@ -1775,7 +1775,7 @@
         "id": "scientist",
         "x": 0.5,
         "pose": "sit",
-        "expr": "think",
+        "expr": "neutral",
         "scale": 1.6
        }
       ],
@@ -2115,7 +2115,7 @@
         "id": "friend",
         "x": 0.5,
         "pose": "phone",
-        "expr": "think",
+        "expr": "neutral",
         "scale": 1.8
        }
       ]
@@ -2940,7 +2940,7 @@
         "id": "hero",
         "x": 0.5,
         "pose": "idle",
-        "expr": "think",
+        "expr": "neutral",
         "scale": 1.6
        }
       ],
