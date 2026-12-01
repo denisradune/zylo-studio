@@ -6,6 +6,11 @@ Format (since 2026-10-31): original animated **"What if...?"** stories in the co
 motion-design Shorts (`/zylo-short`, `templates/zylo-short`) stay available. Video language: English.
 Audience: English-speaking 16–35, loves "wait, really?" moments. Talk to the owner in Russian.
 
+## FORMAT 2026-12-01 (owner answered "Делай" to the format question -> option 2)
+- **What-if disaster series again**: a new 8-part series every 2 days (`/zylo-daily` 1a-1c, real-history disasters
+  rank first in stats). **Tips Shorts** (`"look": "tips"`, reference `episodes/2026-11-20-tips-two-messages/`) on the
+  days in between. The daily comedy Short stays paused. Each day's new vertical video goes to the owner for TikTok.
+
 ## Cadence (fully automatic since 2026-11-01 — the owner does not touch it)
 - A scheduled task runs `/zylo-daily` every day ~10:23 Israel time.
 - Format (owner's choice, from 2026-11-01): every story is **~7 minutes, told in detail** — 8 parts of ~1 min,
