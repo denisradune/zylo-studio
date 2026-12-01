@@ -115,3 +115,6 @@
 | 111 | 2026-12-02 | What If Earth Flew Through a Comet Tail Today? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/ZMAXWVmqpr0 |
 | 112 | 2026-11-30 | Job Interview Tomorrow? Practice With AI Tonight #shorts | tips: AI (everyday life) (part1) | original fiction | https://youtube.com/shorts/g2c18y5vXks |
 | 113 | 2026-12-03 | What If Your AI Was Right All Along? 📱 Part 8 #shorts | what-if: comedy (everyday cringe) (part8) | sources.md | https://youtube.com/shorts/OcHA9xEXJyI |
+| 114 | 2026-12-02 | What If the Sky Went Dark at Noon? 🌑 Part 1 #shorts | what-if: disaster (real history) (part1) | sources.md | https://youtube.com/shorts/kgki7Vw93c8 |
+| 115 | 2026-12-04 | What If It Was Night at Lunchtime? 🌑 Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/qsm93mrnKnQ |
+| 116 | 2026-12-04 | What If Your AI Texted for You for a Week? (Full Story) | what-if: comedy (everyday cringe) (full) | sources.md | https://youtu.be/gLagNk8b9fs |
