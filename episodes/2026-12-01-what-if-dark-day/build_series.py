@@ -19,7 +19,7 @@ LAB = {"type": "lab"}; SPACE = {"type": "space"}; STORE = {"type": "store"}
 SKYN = {"type": "sky", "time": "night"}; SKYK = {"type": "sky", "time": "dusk"}
 def news(h): return {"type": "news", "headline": h}
 def ph(msgs=None, **kw): return {"type": "phone", "time": "night", "screen": {"title": "TOWN CHAT", "sub": "312 members", "clock": "21:14", "msgs": msgs or [], **kw}}
-def lock(clock, *notes): return {"type": "phone", "time": "night", "screen": {"kind": "lock", "clock": clock, "sub": "Friday", "notes": [{"app": a, "text": t} for a, t in notes]}}
+def lock(clock, *notes): return {"type": "phone", "time": "night", "screen": {"kind": "lock", "clock": clock, "sub": "Tuesday", "notes": [{"app": a, "text": t} for a, t in notes]}}
 CU = {"zoom": 1.1, "y": 0.6}
 PUSH = {"zoom": 1.15, "y": .5, "push": .12}
 SHAKE = {"zoom": 1.05, "y": .55, "shake": .6}

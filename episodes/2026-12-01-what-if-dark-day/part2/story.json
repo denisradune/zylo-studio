@@ -308,7 +308,7 @@
       "id": "scientist",
       "x": 0.5,
       "pose": "sit",
-      "expr": "think",
+      "expr": "neutral",
       "scale": 1.6
      }
     ],
