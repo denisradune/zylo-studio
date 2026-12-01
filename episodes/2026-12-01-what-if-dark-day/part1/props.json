@@ -1,0 +1,1708 @@
+{
+ "voiceover": "audio/voiceover.mp3",
+ "voiceoverSeconds": 59.96,
+ "tailSeconds": 0.8,
+ "words": [
+  {
+   "text": "What",
+   "startMs": 143,
+   "endMs": 383,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "if",
+   "startMs": 383,
+   "endMs": 453,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 453,
+   "endMs": 563,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "sky",
+   "startMs": 563,
+   "endMs": 1003,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "went",
+   "startMs": 1003,
+   "endMs": 1283,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "dark",
+   "startMs": 1283,
+   "endMs": 1633,
+   "line": 0,
+   "emph": true
+  },
+  {
+   "text": "at",
+   "startMs": 1633,
+   "endMs": 1743,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "noon",
+   "startMs": 1743,
+   "endMs": 2073,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "today?",
+   "startMs": 2073,
+   "endMs": 2532,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "Tuesday.",
+   "startMs": 2832,
+   "endMs": 3600,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "Ten",
+   "startMs": 3941,
+   "endMs": 4181,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "a.m.",
+   "startMs": 4181,
+   "endMs": 5029,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "A",
+   "startMs": 5392,
+   "endMs": 5522,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "normal,",
+   "startMs": 5522,
+   "endMs": 6082,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "sunny",
+   "startMs": 6082,
+   "endMs": 6492,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "morning.",
+   "startMs": 6492,
+   "endMs": 6992,
+   "line": 1,
+   "emph": true
+  },
+  {
+   "text": "Jay",
+   "startMs": 7313,
+   "endMs": 7623,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "walks",
+   "startMs": 7623,
+   "endMs": 7973,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "Bit",
+   "startMs": 7973,
+   "endMs": 8183,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "outside.",
+   "startMs": 8183,
+   "endMs": 8935,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "Bit",
+   "startMs": 9276,
+   "endMs": 9486,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "runs",
+   "startMs": 9486,
+   "endMs": 9876,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "on",
+   "startMs": 9876,
+   "endMs": 10136,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "sunlight.",
+   "startMs": 10136,
+   "endMs": 10727,
+   "line": 2,
+   "emph": true
+  },
+  {
+   "text": "Solar",
+   "startMs": 11027,
+   "endMs": 11437,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "battery:",
+   "startMs": 11437,
+   "endMs": 11977,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "one",
+   "startMs": 11977,
+   "endMs": 12227,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "hundred",
+   "startMs": 12227,
+   "endMs": 12517,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "percent.",
+   "startMs": 12517,
+   "endMs": 13053,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "I",
+   "startMs": 13357,
+   "endMs": 13597,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "feel",
+   "startMs": 13597,
+   "endMs": 13867,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "amazing.",
+   "startMs": 13867,
+   "endMs": 14488,
+   "line": 3,
+   "emph": true
+  },
+  {
+   "text": "Then",
+   "startMs": 14833,
+   "endMs": 14983,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 14983,
+   "endMs": 15113,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "sky",
+   "startMs": 15113,
+   "endMs": 15563,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "turns",
+   "startMs": 15563,
+   "endMs": 15863,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 15863,
+   "endMs": 15963,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "strange",
+   "startMs": 15963,
+   "endMs": 16523,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "yellow.",
+   "startMs": 16523,
+   "endMs": 16988,
+   "line": 4,
+   "emph": true
+  },
+  {
+   "text": "Eleven",
+   "startMs": 17309,
+   "endMs": 17729,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "a.m.",
+   "startMs": 17729,
+   "endMs": 18589,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "The",
+   "startMs": 18931,
+   "endMs": 19091,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "yellow",
+   "startMs": 19091,
+   "endMs": 19451,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "turns",
+   "startMs": 19451,
+   "endMs": 19891,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "brown.",
+   "startMs": 19891,
+   "endMs": 20531,
+   "line": 5,
+   "emph": true
+  },
+  {
+   "text": "Bit,",
+   "startMs": 20788,
+   "endMs": 20938,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "is",
+   "startMs": 20938,
+   "endMs": 21038,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "that",
+   "startMs": 21038,
+   "endMs": 21288,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 21288,
+   "endMs": 21348,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "storm?",
+   "startMs": 21308,
+   "endMs": 21769,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "No",
+   "startMs": 22093,
+   "endMs": 22423,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "clouds",
+   "startMs": 22423,
+   "endMs": 22763,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "on",
+   "startMs": 22763,
+   "endMs": 22933,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "radar.",
+   "startMs": 22933,
+   "endMs": 23480,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "No",
+   "startMs": 23803,
+   "endMs": 24123,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "storm.",
+   "startMs": 24123,
+   "endMs": 24677,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "Nothing.",
+   "startMs": 25000,
+   "endMs": 25640,
+   "line": 7,
+   "emph": true
+  },
+  {
+   "text": "Twelve",
+   "startMs": 26223,
+   "endMs": 26673,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "noon.",
+   "startMs": 26673,
+   "endMs": 27225,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "The",
+   "startMs": 27569,
+   "endMs": 27719,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "sun",
+   "startMs": 27719,
+   "endMs": 28089,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "is",
+   "startMs": 28089,
+   "endMs": 28249,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "gone.",
+   "startMs": 28249,
+   "endMs": 28828,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "Streetlights",
+   "startMs": 29128,
+   "endMs": 29768,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "switch",
+   "startMs": 29768,
+   "endMs": 30268,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "on.",
+   "startMs": 30268,
+   "endMs": 30664,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "At",
+   "startMs": 31005,
+   "endMs": 31205,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "lunchtime.",
+   "startMs": 31205,
+   "endMs": 32200,
+   "line": 9,
+   "emph": true
+  },
+  {
+   "text": "Every",
+   "startMs": 32521,
+   "endMs": 32841,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "phone",
+   "startMs": 32841,
+   "endMs": 33211,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "in",
+   "startMs": 33211,
+   "endMs": 33451,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "town",
+   "startMs": 33451,
+   "endMs": 33871,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "lights",
+   "startMs": 33871,
+   "endMs": 34171,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "up.",
+   "startMs": 34171,
+   "endMs": 34505,
+   "line": 10,
+   "emph": true
+  },
+  {
+   "text": "Is",
+   "startMs": 34805,
+   "endMs": 34875,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "it",
+   "startMs": 34875,
+   "endMs": 34995,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "an",
+   "startMs": 34995,
+   "endMs": 35115,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "eclipse?",
+   "startMs": 35115,
+   "endMs": 35595,
+   "line": 11,
+   "emph": true
+  },
+  {
+   "text": "Checked.",
+   "startMs": 35919,
+   "endMs": 36495,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "No",
+   "startMs": 36796,
+   "endMs": 37116,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "eclipse",
+   "startMs": 37116,
+   "endMs": 37466,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "today.",
+   "startMs": 37466,
+   "endMs": 37991,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "Or",
+   "startMs": 38313,
+   "endMs": 38523,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "this",
+   "startMs": 38523,
+   "endMs": 38753,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "year.",
+   "startMs": 38753,
+   "endMs": 39252,
+   "line": 12,
+   "emph": true
+  },
+  {
+   "text": "The",
+   "startMs": 39533,
+   "endMs": 39683,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "birds",
+   "startMs": 39683,
+   "endMs": 40123,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "stop",
+   "startMs": 40123,
+   "endMs": 40463,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "singing.",
+   "startMs": 40463,
+   "endMs": 41048,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "Then",
+   "startMs": 41392,
+   "endMs": 41642,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 41642,
+   "endMs": 41702,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "night",
+   "startMs": 41702,
+   "endMs": 42072,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "birds",
+   "startMs": 42072,
+   "endMs": 42452,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "start.",
+   "startMs": 42452,
+   "endMs": 42864,
+   "line": 13,
+   "emph": true
+  },
+  {
+   "text": "Grandpa,",
+   "startMs": 43228,
+   "endMs": 43948,
+   "line": 14,
+   "emph": false
+  },
+  {
+   "text": "why",
+   "startMs": 43948,
+   "endMs": 44308,
+   "line": 14,
+   "emph": false
+  },
+  {
+   "text": "is",
+   "startMs": 44308,
+   "endMs": 44388,
+   "line": 14,
+   "emph": false
+  },
+  {
+   "text": "it",
+   "startMs": 44388,
+   "endMs": 44518,
+   "line": 14,
+   "emph": false
+  },
+  {
+   "text": "night?",
+   "startMs": 44518,
+   "endMs": 44956,
+   "line": 14,
+   "emph": true
+  },
+  {
+   "text": "Milo...",
+   "startMs": 45240,
+   "endMs": 46200,
+   "line": 15,
+   "emph": false
+  },
+  {
+   "text": "I've",
+   "startMs": 46483,
+   "endMs": 46713,
+   "line": 15,
+   "emph": false
+  },
+  {
+   "text": "read",
+   "startMs": 46713,
+   "endMs": 47043,
+   "line": 15,
+   "emph": false
+  },
+  {
+   "text": "about",
+   "startMs": 47043,
+   "endMs": 47293,
+   "line": 15,
+   "emph": false
+  },
+  {
+   "text": "this.",
+   "startMs": 47293,
+   "endMs": 48275,
+   "line": 15,
+   "emph": false
+  },
+  {
+   "text": "Once.",
+   "startMs": 48576,
+   "endMs": 49387,
+   "line": 15,
+   "emph": false
+  },
+  {
+   "text": "From",
+   "startMs": 49670,
+   "endMs": 49960,
+   "line": 15,
+   "emph": false
+  },
+  {
+   "text": "1780.",
+   "startMs": 49960,
+   "endMs": 52742,
+   "line": 15,
+   "emph": true
+  },
+  {
+   "text": "And",
+   "startMs": 53066,
+   "endMs": 53246,
+   "line": 16,
+   "emph": false
+  },
+  {
+   "text": "Bit's",
+   "startMs": 53246,
+   "endMs": 53466,
+   "line": 16,
+   "emph": false
+  },
+  {
+   "text": "battery",
+   "startMs": 53466,
+   "endMs": 53946,
+   "line": 16,
+   "emph": false
+  },
+  {
+   "text": "starts",
+   "startMs": 53946,
+   "endMs": 54296,
+   "line": 16,
+   "emph": false
+  },
+  {
+   "text": "to",
+   "startMs": 54296,
+   "endMs": 54466,
+   "line": 16,
+   "emph": false
+  },
+  {
+   "text": "drop.",
+   "startMs": 54466,
+   "endMs": 54858,
+   "line": 16,
+   "emph": true
+  },
+  {
+   "text": "Jay?",
+   "startMs": 55286,
+   "endMs": 55841,
+   "line": 17,
+   "emph": false
+  },
+  {
+   "text": "No",
+   "startMs": 56228,
+   "endMs": 56498,
+   "line": 17,
+   "emph": false
+  },
+  {
+   "text": "sun",
+   "startMs": 56498,
+   "endMs": 56828,
+   "line": 17,
+   "emph": false
+  },
+  {
+   "text": "means",
+   "startMs": 56828,
+   "endMs": 57088,
+   "line": 17,
+   "emph": false
+  },
+  {
+   "text": "no",
+   "startMs": 57088,
+   "endMs": 57338,
+   "line": 17,
+   "emph": false
+  },
+  {
+   "text": "Bit.",
+   "startMs": 57338,
+   "endMs": 57764,
+   "line": 17,
+   "emph": true
+  },
+  {
+   "text": "Follow",
+   "startMs": 58130,
+   "endMs": 58530,
+   "line": 18,
+   "emph": false
+  },
+  {
+   "text": "so",
+   "startMs": 58530,
+   "endMs": 58690,
+   "line": 18,
+   "emph": false
+  },
+  {
+   "text": "you",
+   "startMs": 58690,
+   "endMs": 58770,
+   "line": 18,
+   "emph": false
+  },
+  {
+   "text": "don't",
+   "startMs": 58770,
+   "endMs": 58940,
+   "line": 18,
+   "emph": false
+  },
+  {
+   "text": "miss",
+   "startMs": 58940,
+   "endMs": 59150,
+   "line": 18,
+   "emph": false
+  },
+  {
+   "text": "part",
+   "startMs": 59150,
+   "endMs": 59430,
+   "line": 18,
+   "emph": false
+  },
+  {
+   "text": "two.",
+   "startMs": 59430,
+   "endMs": 59901,
+   "line": 18,
+   "emph": false
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "start": 0.1,
+   "end": 2.569
+  },
+  {
+   "speaker": "narrator",
+   "start": 2.789,
+   "end": 7.051
+  },
+  {
+   "speaker": "narrator",
+   "start": 7.271,
+   "end": 10.785
+  },
+  {
+   "speaker": "bit",
+   "start": 11.005,
+   "end": 14.549
+  },
+  {
+   "speaker": "narrator",
+   "start": 14.769,
+   "end": 17.047
+  },
+  {
+   "speaker": "narrator",
+   "start": 17.267,
+   "end": 20.568
+  },
+  {
+   "speaker": "hero",
+   "start": 20.788,
+   "end": 21.852
+  },
+  {
+   "speaker": "bit",
+   "start": 22.072,
+   "end": 25.981
+  },
+  {
+   "speaker": "narrator",
+   "start": 26.201,
+   "end": 28.865
+  },
+  {
+   "speaker": "narrator",
+   "start": 29.085,
+   "end": 32.259
+  },
+  {
+   "speaker": "narrator",
+   "start": 32.479,
+   "end": 34.585
+  },
+  {
+   "speaker": "hero",
+   "start": 34.805,
+   "end": 35.677
+  },
+  {
+   "speaker": "bit",
+   "start": 35.897,
+   "end": 39.292
+  },
+  {
+   "speaker": "narrator",
+   "start": 39.512,
+   "end": 43.008
+  },
+  {
+   "speaker": "kid",
+   "start": 43.228,
+   "end": 44.999
+  },
+  {
+   "speaker": "scientist",
+   "start": 45.219,
+   "end": 52.804
+  },
+  {
+   "speaker": "narrator",
+   "start": 53.024,
+   "end": 55.045
+  },
+  {
+   "speaker": "bit",
+   "start": 55.265,
+   "end": 57.825
+  },
+  {
+   "speaker": "narrator",
+   "start": 58.045,
+   "end": 59.96
+  }
+ ],
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO"
+ },
+ "music": "audio/music.mp3",
+ "musicVolume": 0.15,
+ "shots": [
+  {
+   "set": {
+    "type": "street",
+    "time": "night"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "point",
+     "expr": "shocked",
+     "scale": 1.3
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "color": "#000000"
+    }
+   ],
+   "camera": {
+    "zoom": 1.15,
+    "y": 0.5,
+    "push": 0.12
+   },
+   "sfx": [
+    {
+     "type": "riser"
+    }
+   ],
+   "speaker": "narrator",
+   "start": 0.0,
+   "end": 2.729
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.15,
+     "pose": "idle",
+     "expr": "happy",
+     "depth": 0.5
+    },
+    {
+     "id": "friend",
+     "x": 0.38,
+     "pose": "idle",
+     "expr": "happy",
+     "depth": 0.6
+    },
+    {
+     "id": "boss",
+     "x": 0.62,
+     "pose": "idle",
+     "expr": "happy",
+     "depth": 0.6
+    },
+    {
+     "id": "scientist",
+     "x": 0.85,
+     "pose": "idle",
+     "expr": "happy",
+     "depth": 0.5
+    }
+   ],
+   "speaker": "narrator",
+   "start": 2.729,
+   "end": 4.97
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.15,
+     "pose": "idle",
+     "expr": "happy",
+     "depth": 0.5,
+     "enter": "none"
+    },
+    {
+     "id": "friend",
+     "x": 0.38,
+     "pose": "idle",
+     "expr": "happy",
+     "depth": 0.6,
+     "enter": "none"
+    },
+    {
+     "id": "boss",
+     "x": 0.62,
+     "pose": "idle",
+     "expr": "happy",
+     "depth": 0.6,
+     "enter": "none"
+    },
+    {
+     "id": "scientist",
+     "x": 0.85,
+     "pose": "idle",
+     "expr": "happy",
+     "depth": 0.5,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "narrator",
+   "start": 4.97,
+   "end": 7.211
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.35,
+     "pose": "walk",
+     "expr": "happy",
+     "scale": 1.3
+    },
+    {
+     "id": "bit",
+     "x": 0.7,
+     "expr": "happy",
+     "scale": 0.8
+    }
+   ],
+   "speaker": "narrator",
+   "start": 7.211,
+   "end": 9.078
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.35,
+     "pose": "walk",
+     "expr": "happy",
+     "scale": 1.3,
+     "enter": "none"
+    },
+    {
+     "id": "bit",
+     "x": 0.7,
+     "expr": "happy",
+     "scale": 0.8,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "narrator",
+   "start": 9.078,
+   "end": 10.945
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "happy",
+     "scale": 1.7
+    }
+   ],
+   "ui": {
+    "type": "counter",
+    "from": 97,
+    "to": 100,
+    "suffix": "%",
+    "label": "BIT'S BATTERY"
+   },
+   "speaker": "bit",
+   "start": 10.945,
+   "end": 14.709
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "red"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "idle",
+     "expr": "neutral",
+     "scale": 1.4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh"
+    }
+   ],
+   "speaker": "narrator",
+   "start": 14.709,
+   "end": 17.207
+  },
+  {
+   "set": {
+    "type": "sky",
+    "time": "red"
+   },
+   "cast": [],
+   "fx": [
+    {
+     "type": "vignette",
+     "color": "#3A1A00"
+    }
+   ],
+   "speaker": "narrator",
+   "start": 17.207,
+   "end": 18.968
+  },
+  {
+   "set": {
+    "type": "sky",
+    "time": "red"
+   },
+   "cast": [],
+   "fx": [
+    {
+     "type": "vignette",
+     "color": "#3A1A00"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "sfx": [],
+   "speaker": "narrator",
+   "start": 18.968,
+   "end": 20.728
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "red"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.3,
+     "pose": "point",
+     "expr": "neutral",
+     "scale": 1.4
+    },
+    {
+     "id": "bit",
+     "x": 0.74,
+     "expr": "think",
+     "scale": 0.9
+    }
+   ],
+   "speaker": "hero",
+   "start": 20.728,
+   "end": 22.012
+  },
+  {
+   "set": {
+    "type": "phone",
+    "time": "night",
+    "screen": {
+     "title": "TOWN CHAT",
+     "sub": "312 members",
+     "clock": "21:14",
+     "msgs": [
+      {
+       "from": "sys",
+       "text": "Weather: clear skies"
+      }
+     ]
+    }
+   },
+   "cast": [],
+   "sfx": [
+    {
+     "type": "tick"
+    }
+   ],
+   "speaker": "bit",
+   "start": 22.012,
+   "end": 24.077
+  },
+  {
+   "set": {
+    "type": "phone",
+    "time": "night",
+    "screen": {
+     "title": "TOWN CHAT",
+     "sub": "312 members",
+     "clock": "21:14",
+     "msgs": [
+      {
+       "from": "sys",
+       "text": "Weather: clear skies"
+      }
+     ]
+    }
+   },
+   "cast": [],
+   "sfx": [],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "speaker": "bit",
+   "start": 24.077,
+   "end": 26.141
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "night"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.15,
+     "pose": "idle",
+     "expr": "scared",
+     "depth": 0.5
+    },
+    {
+     "id": "friend",
+     "x": 0.38,
+     "pose": "idle",
+     "expr": "scared",
+     "depth": 0.6
+    },
+    {
+     "id": "boss",
+     "x": 0.62,
+     "pose": "idle",
+     "expr": "scared",
+     "depth": 0.6
+    },
+    {
+     "id": "scientist",
+     "x": 0.85,
+     "pose": "idle",
+     "expr": "scared",
+     "depth": 0.5
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "color": "#000000"
+    }
+   ],
+   "camera": {
+    "zoom": 1.05,
+    "y": 0.55,
+    "shake": 0.6
+   },
+   "sfx": [
+    {
+     "type": "boom"
+    }
+   ],
+   "speaker": "narrator",
+   "start": 26.141,
+   "end": 29.025
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "night"
+   },
+   "cast": [],
+   "fx": [
+    {
+     "type": "vignette",
+     "color": "#000000"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "ding"
+    }
+   ],
+   "speaker": "narrator",
+   "start": 29.025,
+   "end": 30.722
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "night"
+   },
+   "cast": [],
+   "fx": [
+    {
+     "type": "vignette",
+     "color": "#000000"
+    }
+   ],
+   "sfx": [],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "speaker": "narrator",
+   "start": 30.722,
+   "end": 32.419
+  },
+  {
+   "set": {
+    "type": "phone",
+    "time": "night",
+    "screen": {
+     "kind": "lock",
+     "clock": "12:01",
+     "sub": "Friday",
+     "notes": [
+      {
+       "app": "TOWN CHAT",
+       "text": "WHY IS IT NIGHT??"
+      },
+      {
+       "app": "NEWS",
+       "text": "Sky goes dark across the region"
+      }
+     ]
+    }
+   },
+   "cast": [],
+   "sfx": [
+    {
+     "type": "buzz"
+    },
+    {
+     "type": "ding",
+     "at": 0.3
+    }
+   ],
+   "speaker": "narrator",
+   "start": 32.419,
+   "end": 34.745
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "night"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "shrug",
+     "expr": "scared",
+     "scale": 1.9
+    }
+   ],
+   "camera": {
+    "zoom": 1.1,
+    "y": 0.6
+   },
+   "speaker": "hero",
+   "start": 34.745,
+   "end": 35.837
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "night"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "shocked",
+     "scale": 1.7
+    }
+   ],
+   "ui": {
+    "type": "card",
+    "text": "ECLIPSE TODAY?",
+    "sub": "NONE",
+    "color": "#FF4A3D"
+   },
+   "speaker": "bit",
+   "start": 35.837,
+   "end": 39.452
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "night"
+   },
+   "cast": [],
+   "fx": [
+    {
+     "type": "vignette",
+     "color": "#000000"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "tick"
+    }
+   ],
+   "speaker": "narrator",
+   "start": 39.452,
+   "end": 41.31
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "night"
+   },
+   "cast": [],
+   "fx": [
+    {
+     "type": "vignette",
+     "color": "#000000"
+    }
+   ],
+   "sfx": [],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "speaker": "narrator",
+   "start": 41.31,
+   "end": 43.168
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "night"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.3,
+     "pose": "point",
+     "expr": "scared",
+     "scale": 1.4
+    },
+    {
+     "id": "scientist",
+     "x": 0.72,
+     "pose": "think",
+     "expr": "neutral",
+     "scale": 1.4,
+     "facing": -1
+    }
+   ],
+   "speaker": "kid",
+   "start": 43.168,
+   "end": 45.159
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "night"
+   },
+   "cast": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "pose": "think",
+     "expr": "shocked",
+     "scale": 1.8
+    }
+   ],
+   "camera": {
+    "zoom": 1.1,
+    "y": 0.6
+   },
+   "speaker": "scientist",
+   "start": 45.159,
+   "end": 49.061
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "night"
+   },
+   "cast": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "pose": "think",
+     "expr": "shocked",
+     "scale": 1.8,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.43,
+    "y": 0.55,
+    "x": 0.5,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "scientist",
+   "start": 49.061,
+   "end": 52.964
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "night"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "sad",
+     "scale": 1.6
+    }
+   ],
+   "ui": {
+    "type": "counter",
+    "from": 100,
+    "to": 92,
+    "suffix": "%",
+    "label": "BIT'S BATTERY"
+   },
+   "sfx": [
+    {
+     "type": "riser"
+    },
+    {
+     "type": "hit",
+     "at": 0.9
+    }
+   ],
+   "speaker": "narrator",
+   "start": 52.964,
+   "end": 55.205
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "night"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "dim",
+     "scale": 1.7
+    }
+   ],
+   "camera": {
+    "zoom": 1.15,
+    "y": 0.5,
+    "push": 0.12
+   },
+   "speaker": "bit",
+   "start": 55.205,
+   "end": 57.985
+  }
+ ],
+ "endStart": 57.985,
+ "endText": "PART 2",
+ "endSub": "Follow \u2014 it drops in 2 days",
+ "partLabel": "PART 1/8"
+}
