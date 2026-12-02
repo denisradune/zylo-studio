@@ -187,8 +187,9 @@
       "screen": {
        "kind": "stat",
        "label": "BUDGET",
-       "value": "$30",
-       "sub": "no mugs · no candles · no socks"
+       "value": 30,
+       "prefix": "$",
+       "sub": "no mugs, candles, socks"
       },
       "sfx": [
        {
