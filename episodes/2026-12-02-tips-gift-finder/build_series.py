@@ -26,7 +26,7 @@ lines = [
  L("bit", "Step one. Three *real* facts about her.", **W({"kind": "list", "title": "3 FACTS", "items": ["Loves climbing", "Hates clutter", "Too much coffee"]}, "neutral"), sfx=[{"type": "ding"}, {"type": "ding", "at": .4}]),
  L("hero", "Why does *clutter* matter?", CLOSE, [face("neutral", "shrug")]),
  L("bit", "It tells AI what she'll *throw away*.", **W({"kind": "title", "text": "WHAT SHE HATES", "sub": "is half the answer"}, "think", "neutral"), sfx=POP),
- L("bit", "Step two. Budget, and a *ban list*.", **W({"kind": "stat", "label": "BUDGET", "value": 30, "prefix": "$", "sub": "no mugs, candles, socks"}, "neutral"), sfx=TICK),
+ L("bit", "Step two. Budget, and a *ban list*.", **W({"kind": "stat", "label": "BUDGET", "value": 30, "prefix": "$", "sub": "ban: mugs, socks"}, "neutral"), sfx=TICK),
  L("bit", "Step three. Ask for three ideas, and *why* each fits.", **W({"kind": "chat", "from": "hero", "text": P}, "happy"), sfx=TICK),
  L("hero", "Okay, these are actually *good*.", CLOSE, [face("happy", "point")]),
  L("bit", "Now push back. Say which one is *close*, and why not.", **W({"kind": "chat", "from": "hero", "text": "#2 is close, but she already has chalk. Something like it?", "reply": "Then try a climbing gym day pass with a coffee stop nearby."}, "smug"), sfx=POP),
