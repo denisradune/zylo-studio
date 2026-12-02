@@ -118,3 +118,4 @@
 | 114 | 2026-12-02 | What If the Sky Went Dark at Noon? 🌑 Part 1 #shorts | what-if: disaster (real history) (part1) | sources.md | https://youtube.com/shorts/kgki7Vw93c8 |
 | 115 | 2026-12-04 | What If It Was Night at Lunchtime? 🌑 Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/qsm93mrnKnQ |
 | 116 | 2026-12-04 | What If Your AI Texted for You for a Week? (Full Story) | what-if: comedy (everyday cringe) (full) | sources.md | https://youtu.be/gLagNk8b9fs |
+| 117 | 2026-12-02 | AI Gave You a Mug Idea? Ask It This Instead #shorts | tips: AI (prompting) (part1) | original fiction | https://youtube.com/shorts/TchejKx5KZg |
