@@ -1,0 +1,384 @@
+{
+ "mood": "tech",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT"
+ },
+ "look": "tips",
+ "title": "Secret Santa for Someone You Barely Know (Part 1)",
+ "seed": 8131,
+ "end": {
+  "text": "1 AI TRICK A DAY",
+  "sub": "Follow so you don't miss tomorrow's"
+ },
+ "lines": [
+  {
+   "speaker": "hero",
+   "say": "Bit, I got Secret Santa. For a coworker I've talked to *twice*.",
+   "shot": {
+    "set": {
+     "type": "desk",
+     "view": "close"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "phone",
+      "expr": "scared",
+      "scale": 3.4,
+      "lift": -950
+     }
+    ],
+    "sfx": [
+     {
+      "type": "riser"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Then you're not buying a gift. You're running an *investigation*.",
+   "shot": {
+    "set": {
+     "type": "desk"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.12,
+      "pose": "sit",
+      "expr": "scared",
+      "scale": 1.45
+     },
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "smug",
+      "scale": 1.65,
+      "lift": -312
+     }
+    ],
+    "screen": {
+     "kind": "title",
+     "text": "SECRET SANTA",
+     "sub": "coworker \u00b7 $20 \u00b7 zero clues?"
+    },
+    "sfx": [
+     {
+      "type": "ding"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Step one. Three things you've *noticed* about her.",
+   "shot": {
+    "set": {
+     "type": "desk"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "think",
+      "scale": 1.65,
+      "lift": -312
+     }
+    ],
+    "screen": {
+     "kind": "list",
+     "title": "CLUES",
+     "items": [
+      "Plant on her desk",
+      "Always cold",
+      "Oat milk lattes"
+     ]
+    },
+    "sfx": [
+     {
+      "type": "ding"
+     },
+     {
+      "type": "ding",
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "That's it. That's *all* I've got.",
+   "shot": {
+    "set": {
+     "type": "desk",
+     "view": "close"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "shrug",
+      "expr": "sad",
+      "scale": 3.4,
+      "lift": -950
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "That's *plenty*. Desks don't lie.",
+   "shot": {
+    "set": {
+     "type": "desk"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.12,
+      "pose": "sit",
+      "expr": "sad",
+      "scale": 1.45
+     },
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "smug",
+      "scale": 1.65,
+      "lift": -312
+     }
+    ],
+    "screen": {
+     "kind": "stat",
+     "label": "LIMIT",
+     "value": 20,
+     "prefix": "$",
+     "sub": "safe + useful"
+    },
+    "sfx": [
+     {
+      "type": "tick"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Step two. Tell AI the rules. Safe. Useful. Nothing *personal*.",
+   "shot": {
+    "set": {
+     "type": "desk"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "neutral",
+      "scale": 1.65,
+      "lift": -312
+     }
+    ],
+    "screen": {
+     "kind": "chat",
+     "from": "hero",
+     "text": "Secret Santa for a coworker I barely know. $20. I noticed: plant on her desk, always cold, oat milk lattes. Give me 3 safe, useful ideas. Nothing personal or jokey."
+    },
+    "sfx": [
+     {
+      "type": "tick"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Step three. Ask which one is *least* awkward to open in front of everyone.",
+   "shot": {
+    "set": {
+     "type": "desk"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "happy",
+      "scale": 1.65,
+      "lift": -312
+     }
+    ],
+    "screen": {
+     "kind": "chat",
+     "from": "hero",
+     "text": "Which one is least awkward to open in front of the whole office?",
+     "reply": "The desk heat pad. Useful, not personal, fits $20."
+    },
+    "sfx": [
+     {
+      "type": "pop"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "Wait. Why does *awkward* matter?",
+   "shot": {
+    "set": {
+     "type": "desk",
+     "view": "close"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "think",
+      "expr": "neutral",
+      "scale": 3.4,
+      "lift": -950
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Because everyone *watches* Secret Santa get opened.",
+   "shot": {
+    "set": {
+     "type": "desk"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.12,
+      "pose": "sit",
+      "expr": "neutral",
+      "scale": 1.45
+     },
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "smug",
+      "scale": 1.65,
+      "lift": -312
+     }
+    ],
+    "screen": {
+     "kind": "compare",
+     "bad": "Funny prank gift for a coworker",
+     "good": "Safe, useful, fits what I noticed"
+    },
+    "sfx": [
+     {
+      "type": "ding"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Clues. Rules. Then the *awkward* test.",
+   "shot": {
+    "set": {
+     "type": "desk"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "happy",
+      "scale": 1.65,
+      "lift": -312
+     }
+    ],
+    "screen": {
+     "kind": "slots",
+     "title": "THE TRICK",
+     "items": [
+      {
+       "icon": "search",
+       "label": "CLUES"
+      },
+      {
+       "icon": "check",
+       "label": "RULES"
+      },
+      {
+       "icon": "star",
+       "label": "AWKWARD?"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "She opened it and said, how did you know I'm *always* cold?",
+   "shot": {
+    "set": {
+     "type": "desk",
+     "view": "close"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "cheer",
+      "expr": "grin",
+      "scale": 3.4,
+      "lift": -950
+     }
+    ],
+    "sfx": [
+     {
+      "type": "powerup"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Because you *looked*. Next year, look at *me*.",
+   "shot": {
+    "set": {
+     "type": "desk"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.12,
+      "pose": "sit",
+      "expr": "grin",
+      "scale": 1.45
+     },
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "smug",
+      "scale": 1.65,
+      "lift": -312
+     }
+    ],
+    "screen": {
+     "kind": "title",
+     "text": "BIT'S CLUES",
+     "sub": "battery low \u00b7 loves updates"
+    },
+    "sfx": [
+     {
+      "type": "ding"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Follow for one AI trick a day.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}
