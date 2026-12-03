@@ -1,0 +1,1263 @@
+{
+ "voiceover": "audio/voiceover.mp3",
+ "voiceoverSeconds": 42.708,
+ "tailSeconds": 0.8,
+ "words": [
+  {
+   "text": "Bit,",
+   "startMs": 100,
+   "endMs": 250,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "I",
+   "startMs": 250,
+   "endMs": 350,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "got",
+   "startMs": 350,
+   "endMs": 530,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "Secret",
+   "startMs": 530,
+   "endMs": 860,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "Santa.",
+   "startMs": 860,
+   "endMs": 1401,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "For",
+   "startMs": 1745,
+   "endMs": 1935,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 1935,
+   "endMs": 2035,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "coworker",
+   "startMs": 2035,
+   "endMs": 2415,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "I've",
+   "startMs": 2415,
+   "endMs": 2595,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "talked",
+   "startMs": 2595,
+   "endMs": 2805,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "to",
+   "startMs": 2805,
+   "endMs": 2925,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "twice.",
+   "startMs": 2925,
+   "endMs": 3388,
+   "line": 0,
+   "emph": true
+  },
+  {
+   "text": "Then",
+   "startMs": 3669,
+   "endMs": 3909,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "you're",
+   "startMs": 3909,
+   "endMs": 4039,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "not",
+   "startMs": 4039,
+   "endMs": 4289,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "buying",
+   "startMs": 4289,
+   "endMs": 4589,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 4589,
+   "endMs": 4679,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "gift.",
+   "startMs": 4679,
+   "endMs": 5163,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "You're",
+   "startMs": 5485,
+   "endMs": 5705,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "running",
+   "startMs": 5705,
+   "endMs": 6025,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "an",
+   "startMs": 6025,
+   "endMs": 6135,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "investigation.",
+   "startMs": 6135,
+   "endMs": 7043,
+   "line": 1,
+   "emph": true
+  },
+  {
+   "text": "Step",
+   "startMs": 7345,
+   "endMs": 7705,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "one.",
+   "startMs": 7705,
+   "endMs": 8177,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "Three",
+   "startMs": 8479,
+   "endMs": 8799,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "things",
+   "startMs": 8799,
+   "endMs": 9099,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "you've",
+   "startMs": 9099,
+   "endMs": 9249,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "noticed",
+   "startMs": 9249,
+   "endMs": 9649,
+   "line": 2,
+   "emph": true
+  },
+  {
+   "text": "about",
+   "startMs": 9649,
+   "endMs": 9979,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "her.",
+   "startMs": 9979,
+   "endMs": 10292,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "That's",
+   "startMs": 10576,
+   "endMs": 10836,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "it.",
+   "startMs": 10836,
+   "endMs": 11173,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "That's",
+   "startMs": 11475,
+   "endMs": 11685,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "all",
+   "startMs": 11685,
+   "endMs": 11795,
+   "line": 3,
+   "emph": true
+  },
+  {
+   "text": "I've",
+   "startMs": 11795,
+   "endMs": 11935,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "got.",
+   "startMs": 11935,
+   "endMs": 12371,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "That's",
+   "startMs": 12716,
+   "endMs": 13026,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "plenty.",
+   "startMs": 13026,
+   "endMs": 13740,
+   "line": 4,
+   "emph": true
+  },
+  {
+   "text": "Desks",
+   "startMs": 14063,
+   "endMs": 14433,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "don't",
+   "startMs": 14433,
+   "endMs": 14653,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "lie.",
+   "startMs": 14653,
+   "endMs": 15129,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "Step",
+   "startMs": 15453,
+   "endMs": 15813,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "two.",
+   "startMs": 15813,
+   "endMs": 16200,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "Tell",
+   "startMs": 16501,
+   "endMs": 16751,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "AI",
+   "startMs": 16751,
+   "endMs": 17141,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 17141,
+   "endMs": 17231,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "rules.",
+   "startMs": 17231,
+   "endMs": 17781,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "Safe.",
+   "startMs": 18085,
+   "endMs": 18747,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "Useful.",
+   "startMs": 19029,
+   "endMs": 19691,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "Nothing",
+   "startMs": 19992,
+   "endMs": 20442,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "personal.",
+   "startMs": 20442,
+   "endMs": 21123,
+   "line": 5,
+   "emph": true
+  },
+  {
+   "text": "Step",
+   "startMs": 21447,
+   "endMs": 21757,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "three.",
+   "startMs": 21757,
+   "endMs": 22236,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "Ask",
+   "startMs": 22537,
+   "endMs": 22927,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "which",
+   "startMs": 22927,
+   "endMs": 23117,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "one",
+   "startMs": 23117,
+   "endMs": 23327,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "is",
+   "startMs": 23327,
+   "endMs": 23427,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "least",
+   "startMs": 23427,
+   "endMs": 23707,
+   "line": 6,
+   "emph": true
+  },
+  {
+   "text": "awkward",
+   "startMs": 23707,
+   "endMs": 24047,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "to",
+   "startMs": 24047,
+   "endMs": 24157,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "open",
+   "startMs": 24157,
+   "endMs": 24547,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "in",
+   "startMs": 24547,
+   "endMs": 24717,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "front",
+   "startMs": 24717,
+   "endMs": 24917,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "of",
+   "startMs": 24917,
+   "endMs": 24987,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "everyone.",
+   "startMs": 24987,
+   "endMs": 25524,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "Wait.",
+   "startMs": 25784,
+   "endMs": 26253,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "Why",
+   "startMs": 26555,
+   "endMs": 26695,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "does",
+   "startMs": 26695,
+   "endMs": 26825,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "awkward",
+   "startMs": 26825,
+   "endMs": 27135,
+   "line": 7,
+   "emph": true
+  },
+  {
+   "text": "matter?",
+   "startMs": 27135,
+   "endMs": 27643,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "Because",
+   "startMs": 27945,
+   "endMs": 28255,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "everyone",
+   "startMs": 28255,
+   "endMs": 28705,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "watches",
+   "startMs": 28705,
+   "endMs": 29135,
+   "line": 8,
+   "emph": true
+  },
+  {
+   "text": "Secret",
+   "startMs": 29135,
+   "endMs": 29525,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "Santa",
+   "startMs": 29525,
+   "endMs": 29995,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "get",
+   "startMs": 29995,
+   "endMs": 30165,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "opened.",
+   "startMs": 30165,
+   "endMs": 30697,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "Clues.",
+   "startMs": 30979,
+   "endMs": 31597,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "Rules.",
+   "startMs": 31917,
+   "endMs": 32579,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "Then",
+   "startMs": 33224,
+   "endMs": 33474,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 33474,
+   "endMs": 33534,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "awkward",
+   "startMs": 33534,
+   "endMs": 33984,
+   "line": 9,
+   "emph": true
+  },
+  {
+   "text": "test.",
+   "startMs": 33984,
+   "endMs": 34504,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "She",
+   "startMs": 34807,
+   "endMs": 34987,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "opened",
+   "startMs": 34987,
+   "endMs": 35297,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "it",
+   "startMs": 35297,
+   "endMs": 35417,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "and",
+   "startMs": 35417,
+   "endMs": 35587,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "said,",
+   "startMs": 35587,
+   "endMs": 35917,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "how",
+   "startMs": 35917,
+   "endMs": 36127,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "did",
+   "startMs": 36127,
+   "endMs": 36217,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "you",
+   "startMs": 36217,
+   "endMs": 36527,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "know",
+   "startMs": 36527,
+   "endMs": 36587,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "I'm",
+   "startMs": 36567,
+   "endMs": 36697,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "always",
+   "startMs": 36697,
+   "endMs": 37037,
+   "line": 10,
+   "emph": true
+  },
+  {
+   "text": "cold?",
+   "startMs": 37037,
+   "endMs": 37473,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "Because",
+   "startMs": 37861,
+   "endMs": 38221,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "you",
+   "startMs": 38221,
+   "endMs": 38371,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "looked.",
+   "startMs": 38371,
+   "endMs": 38885,
+   "line": 11,
+   "emph": true
+  },
+  {
+   "text": "Next",
+   "startMs": 39208,
+   "endMs": 39528,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "year,",
+   "startMs": 39528,
+   "endMs": 39828,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "look",
+   "startMs": 39828,
+   "endMs": 40048,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "at",
+   "startMs": 40048,
+   "endMs": 40148,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "me.",
+   "startMs": 40148,
+   "endMs": 40509,
+   "line": 11,
+   "emph": true
+  },
+  {
+   "text": "Follow",
+   "startMs": 40812,
+   "endMs": 41212,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "for",
+   "startMs": 41212,
+   "endMs": 41372,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "one",
+   "startMs": 41372,
+   "endMs": 41602,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "AI",
+   "startMs": 41602,
+   "endMs": 42002,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "trick",
+   "startMs": 42002,
+   "endMs": 42222,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 42222,
+   "endMs": 42292,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "day.",
+   "startMs": 42292,
+   "endMs": 42647,
+   "line": 12,
+   "emph": false
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "hero",
+   "start": 0.1,
+   "end": 3.428
+  },
+  {
+   "speaker": "bit",
+   "start": 3.648,
+   "end": 7.104
+  },
+  {
+   "speaker": "bit",
+   "start": 7.324,
+   "end": 10.335
+  },
+  {
+   "speaker": "hero",
+   "start": 10.555,
+   "end": 12.475
+  },
+  {
+   "speaker": "bit",
+   "start": 12.695,
+   "end": 15.212
+  },
+  {
+   "speaker": "bit",
+   "start": 15.432,
+   "end": 21.184
+  },
+  {
+   "speaker": "bit",
+   "start": 21.404,
+   "end": 25.564
+  },
+  {
+   "speaker": "hero",
+   "start": 25.784,
+   "end": 27.725
+  },
+  {
+   "speaker": "bit",
+   "start": 27.945,
+   "end": 30.737
+  },
+  {
+   "speaker": "bit",
+   "start": 30.957,
+   "end": 34.565
+  },
+  {
+   "speaker": "hero",
+   "start": 34.785,
+   "end": 37.62
+  },
+  {
+   "speaker": "bit",
+   "start": 37.84,
+   "end": 40.571
+  },
+  {
+   "speaker": "bit",
+   "start": 40.791,
+   "end": 42.708
+  }
+ ],
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT"
+ },
+ "music": "audio/music.mp3",
+ "musicVolume": 0.15,
+ "shots": [
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "phone",
+     "expr": "scared",
+     "scale": 3.4,
+     "lift": -950
+    }
+   ],
+   "sfx": [
+    {
+     "type": "riser"
+    }
+   ],
+   "speaker": "hero",
+   "start": 0.0,
+   "end": 1.794
+  },
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "phone",
+     "expr": "scared",
+     "scale": 3.4,
+     "lift": -950,
+     "enter": "none"
+    }
+   ],
+   "sfx": [],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "speaker": "hero",
+   "start": 1.794,
+   "end": 3.588
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.12,
+     "pose": "sit",
+     "expr": "scared",
+     "scale": 1.45
+    },
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "smug",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "title",
+    "text": "SECRET SANTA",
+    "sub": "coworker \u00b7 $20 \u00b7 zero clues?"
+   },
+   "sfx": [
+    {
+     "type": "ding"
+    }
+   ],
+   "speaker": "bit",
+   "start": 3.588,
+   "end": 7.264
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "think",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "list",
+    "title": "CLUES",
+    "items": [
+     "Plant on her desk",
+     "Always cold",
+     "Oat milk lattes"
+    ]
+   },
+   "sfx": [
+    {
+     "type": "ding"
+    },
+    {
+     "type": "ding",
+     "at": 0.4
+    }
+   ],
+   "speaker": "bit",
+   "start": 7.264,
+   "end": 10.495
+  },
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "shrug",
+     "expr": "sad",
+     "scale": 3.4,
+     "lift": -950
+    }
+   ],
+   "speaker": "hero",
+   "start": 10.495,
+   "end": 12.635
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.12,
+     "pose": "sit",
+     "expr": "sad",
+     "scale": 1.45
+    },
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "smug",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "stat",
+    "label": "LIMIT",
+    "value": 20,
+    "prefix": "$",
+    "sub": "safe + useful"
+   },
+   "sfx": [
+    {
+     "type": "tick"
+    }
+   ],
+   "speaker": "bit",
+   "start": 12.635,
+   "end": 15.372
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "neutral",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "chat",
+    "from": "hero",
+    "text": "Secret Santa for a coworker I barely know. $20. I noticed: plant on her desk, always cold, oat milk lattes. Give me 3 safe, useful ideas. Nothing personal or jokey."
+   },
+   "sfx": [
+    {
+     "type": "tick"
+    }
+   ],
+   "speaker": "bit",
+   "start": 15.372,
+   "end": 21.344
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "happy",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "chat",
+    "from": "hero",
+    "text": "Which one is least awkward to open in front of the whole office?",
+    "reply": "The desk heat pad. Useful, not personal, fits $20."
+   },
+   "sfx": [
+    {
+     "type": "pop"
+    }
+   ],
+   "speaker": "bit",
+   "start": 21.344,
+   "end": 25.724
+  },
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "think",
+     "expr": "neutral",
+     "scale": 3.4,
+     "lift": -950
+    }
+   ],
+   "speaker": "hero",
+   "start": 25.724,
+   "end": 27.885
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.12,
+     "pose": "sit",
+     "expr": "neutral",
+     "scale": 1.45
+    },
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "smug",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "compare",
+    "bad": "Funny prank gift for a coworker",
+    "good": "Safe, useful, fits what I noticed"
+   },
+   "sfx": [
+    {
+     "type": "ding"
+    }
+   ],
+   "speaker": "bit",
+   "start": 27.885,
+   "end": 30.897
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "happy",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "slots",
+    "title": "THE TRICK",
+    "items": [
+     {
+      "icon": "search",
+      "label": "CLUES"
+     },
+     {
+      "icon": "check",
+      "label": "RULES"
+     },
+     {
+      "icon": "star",
+      "label": "AWKWARD?"
+     }
+    ]
+   },
+   "speaker": "bit",
+   "start": 30.897,
+   "end": 34.725
+  },
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "cheer",
+     "expr": "grin",
+     "scale": 3.4,
+     "lift": -950
+    }
+   ],
+   "sfx": [
+    {
+     "type": "powerup"
+    }
+   ],
+   "speaker": "hero",
+   "start": 34.725,
+   "end": 36.252
+  },
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "cheer",
+     "expr": "grin",
+     "scale": 3.4,
+     "lift": -950,
+     "enter": "none"
+    }
+   ],
+   "sfx": [],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "speaker": "hero",
+   "start": 36.252,
+   "end": 37.78
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.12,
+     "pose": "sit",
+     "expr": "grin",
+     "scale": 1.45
+    },
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "smug",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "title",
+    "text": "BIT'S CLUES",
+    "sub": "battery low \u00b7 loves updates"
+   },
+   "sfx": [
+    {
+     "type": "ding"
+    }
+   ],
+   "speaker": "bit",
+   "start": 37.78,
+   "end": 40.731
+  }
+ ],
+ "endStart": 40.731,
+ "endText": "1 AI TRICK A DAY",
+ "endSub": "Follow so you don't miss tomorrow's",
+ "look": "tips"
+}
