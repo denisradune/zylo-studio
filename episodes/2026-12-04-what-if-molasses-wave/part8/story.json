@@ -1,0 +1,407 @@
+{
+ "mood": "tension",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO"
+ },
+ "title": "What If a Wave of Syrup Hit Your Street? (Part 8)",
+ "seed": 8208,
+ "partLabel": "PART 8/8",
+ "end": {
+  "text": "THE END",
+  "sub": "Follow for a new What if every day"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Final part. Every tank gets *checked*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "angry",
+      "scale": 1.8
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "narrator",
+   "say": "But first, the town has a *very* sticky problem.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1450
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The fireboat hoses. Day and *night*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "rain"
+     }
+    ],
+    "sfx": [
+     {
+      "type": "whoosh"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Everyone else grabs a *shovel*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.15,
+      "pose": "throw",
+      "expr": "neutral",
+      "depth": 0.5
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "throw",
+      "expr": "neutral",
+      "depth": 0.6
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "idle",
+      "expr": "neutral",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "throw",
+      "expr": "neutral",
+      "depth": 0.5
+     }
+    ],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1650
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Boston threw down *sand* to soak it up.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "throw",
+      "expr": "grin",
+      "scale": 1.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1700
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "So Milo throws *sand*. Mostly at *Jay*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.3,
+      "pose": "throw",
+      "expr": "grin",
+      "scale": 1.3
+     },
+     {
+      "id": "hero",
+      "x": 0.72,
+      "pose": "facepalm",
+      "expr": "angry",
+      "scale": 1.3,
+      "facing": -1
+     }
+    ],
+    "sfx": [
+     {
+      "type": "hit",
+      "at": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The harbor turns *brown*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "vignette",
+      "color": "#4A230A"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Boston's harbor stayed brown until *summer*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "neutral",
+      "scale": 1.6
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "BOSTON HARBOR, 1919",
+     "sub": "BROWN UNTIL SUMMER",
+     "color": "#6B4226"
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Good news. The seagulls *love* it.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "happy",
+      "scale": 1.7
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "A week later, Main Street *shines* again.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.15,
+      "pose": "cheer",
+      "expr": "happy",
+      "depth": 0.5
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "cheer",
+      "expr": "happy",
+      "depth": 0.6
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "idle",
+      "expr": "happy",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "cheer",
+      "expr": "happy",
+      "depth": 0.5
+     }
+    ],
+    "sfx": [
+     {
+      "type": "powerup"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "A new sign stands where the tank *was*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "ui": {
+     "type": "card",
+     "text": "SWEETWATER TANK",
+     "sub": "CHECKED. SIGNED. EMPTY.",
+     "color": "#2FBF71"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "And Mayor Doyle throws a *pancake party*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "cheer",
+      "expr": "happy",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    },
+    "sfx": [
+     {
+      "type": "ding"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "boss",
+   "say": "With *one* rule. Small bottles of syrup *only*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "smug",
+      "scale": 1.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "Bit. Want a pancake?",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.3,
+      "pose": "point",
+      "expr": "grin",
+      "scale": 1.4
+     },
+     {
+      "id": "bit",
+      "x": 0.74,
+      "expr": "smug",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "No thanks. I've seen enough syrup for *one* lifetime.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "smug",
+      "scale": 1.7
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "BIT'S NEW RULE",
+     "sub": "IF A TANK SWEATS, CALL AN ENGINEER",
+     "color": "#2F7BFF"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow for a new What if every day.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}

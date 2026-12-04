@@ -1,0 +1,444 @@
+{
+ "mood": "tension",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO"
+ },
+ "title": "What If a Wave of Syrup Hit Your Street? (Part 4)",
+ "seed": 8204,
+ "partLabel": "PART 4/8",
+ "end": {
+  "text": "PART 5",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part four. The tank just *burst*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "tank",
+      "x": 540,
+      "scale": 1.1,
+      "label": "SWEETWATER",
+      "back": true,
+      "burst": true
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    }
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "narrator",
+   "say": "A brown wall rises over the *pier*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "tank",
+      "x": 760,
+      "scale": 0.8,
+      "label": "SWEETWATER",
+      "back": true,
+      "burst": true
+     },
+     {
+      "type": "flood",
+      "level": 1500,
+      "wave": true
+     }
+    ],
+    "sfx": [
+     {
+      "type": "whoosh"
+     },
+     {
+      "type": "boom",
+      "at": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Two million gallons. All at *once*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1150,
+      "rise": 1.2
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Jay and Nia reach the hill. And turn *around*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.35,
+      "pose": "idle",
+      "expr": "shocked",
+      "scale": 1.4
+     },
+     {
+      "id": "friend",
+      "x": 0.65,
+      "pose": "idle",
+      "expr": "shocked",
+      "scale": 1.4,
+      "facing": -1
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The wave rolls down the empty *street*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1500,
+      "wave": true
+     }
+    ],
+    "sfx": [
+     {
+      "type": "whoosh"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "It flips a food truck like a *toy*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1450
+     },
+     {
+      "type": "throwObj",
+      "from": [
+       200,
+       1400
+      ],
+      "to": [
+       800,
+       1300
+      ],
+      "at": 0.2,
+      "dur": 0.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "hit",
+      "at": 0.7
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Lamp posts *bend*. Benches *float*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1380
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "friend",
+   "say": "If people were *down* there...",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "scared",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "But they're not. Everyone got *out*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "happy",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Head count says everyone's *uphill*. Everyone.",
+   "shot": {
+    "set": {
+     "type": "phone",
+     "time": "night",
+     "screen": {
+      "title": "TOWN CHAT",
+      "sub": "312 members",
+      "clock": "21:14",
+      "msgs": [
+       {
+        "from": "sys",
+        "text": "Check-in: 312 / 312 safe"
+       }
+      ]
+     }
+    },
+    "cast": [],
+    "sfx": [
+     {
+      "type": "powerup"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The town *cheers*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.15,
+      "pose": "cheer",
+      "expr": "grin",
+      "depth": 0.5
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "cheer",
+      "expr": "grin",
+      "depth": 0.6
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "idle",
+      "expr": "grin",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "cheer",
+      "expr": "grin",
+      "depth": 0.5
+     }
+    ],
+    "sfx": [
+     {
+      "type": "ding"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The wave slows. A brown lake, waist *deep*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1250
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Wait. Three hundred eleven. Not three hundred *twelve*.",
+   "shot": {
+    "set": {
+     "type": "phone",
+     "time": "night",
+     "screen": {
+      "title": "TOWN CHAT",
+      "sub": "312 members",
+      "clock": "21:14",
+      "msgs": [
+       {
+        "from": "sys",
+        "text": "Check-in: 311 / 312 safe"
+       }
+      ]
+     }
+    },
+    "cast": [],
+    "sfx": [
+     {
+      "type": "buzz"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "Who's *missing*?",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "panic",
+      "expr": "scared",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Down in the syrup, a car horn starts *honking*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1250
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "alarm"
+     },
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part five.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}

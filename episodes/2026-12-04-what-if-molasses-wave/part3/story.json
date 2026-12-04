@@ -1,0 +1,494 @@
+{
+ "mood": "tension",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO"
+ },
+ "title": "What If a Wave of Syrup Hit Your Street? (Part 3)",
+ "seed": 8203,
+ "partLabel": "PART 3/8",
+ "end": {
+  "text": "PART 4",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part three. A rivet just shot off the *tank*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "tank",
+      "x": 540,
+      "scale": 1.1,
+      "label": "SWEETWATER",
+      "back": true,
+      "streaks": true,
+      "bulge": 0.8
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    }
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "hero",
+   "say": "Everybody *back*! Away from the harbor!",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "panic",
+      "expr": "scared",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    },
+    "sfx": [
+     {
+      "type": "alarm"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Half the street *laughs*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.15,
+      "pose": "cheer",
+      "expr": "grin",
+      "depth": 0.5
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "cheer",
+      "expr": "grin",
+      "depth": 0.6
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "idle",
+      "expr": "grin",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "cheer",
+      "expr": "grin",
+      "depth": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The town chat laughs *harder*.",
+   "shot": {
+    "set": {
+     "type": "phone",
+     "time": "night",
+     "screen": {
+      "title": "TOWN CHAT",
+      "sub": "312 members",
+      "clock": "21:14",
+      "msgs": [
+       {
+        "from": "them",
+        "name": "Dave",
+        "text": "run from the PANCAKE TOPPING lol"
+       },
+       {
+        "from": "them",
+        "name": "Kim",
+        "text": "i'll bring a spoon"
+       }
+      ]
+     }
+    },
+    "cast": [],
+    "sfx": [
+     {
+      "type": "ding"
+     },
+     {
+      "type": "ding",
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Let me do the math. Boston's wave moved at thirty-five *miles an hour*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "angry",
+      "scale": 1.7
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 0,
+     "to": 35,
+     "suffix": " MPH",
+     "label": "MOLASSES WAVE, 1919"
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Faster than you can *run*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "smug",
+      "scale": 1.7
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "And up to twenty-five feet *tall*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "neutral",
+      "scale": 1.8
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "25 FEET TALL",
+     "sub": "TALLER THAN A HOUSE",
+     "color": "#FF4A3D"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The street stops *laughing*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.15,
+      "pose": "idle",
+      "expr": "scared",
+      "depth": 0.5
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "idle",
+      "expr": "scared",
+      "depth": 0.6
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "idle",
+      "expr": "scared",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "idle",
+      "expr": "scared",
+      "depth": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "friend",
+   "say": "Mayor. You have to clear the *street*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.3,
+      "pose": "point",
+      "expr": "angry",
+      "scale": 1.4
+     },
+     {
+      "id": "boss",
+      "x": 0.72,
+      "pose": "idle",
+      "expr": "neutral",
+      "scale": 1.4
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The mayor looks at the tank. At his pancake. At the *tank*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.3,
+      "pose": "think",
+      "expr": "neutral",
+      "scale": 1.4
+     }
+    ],
+    "fx": [
+     {
+      "type": "tank",
+      "x": 760,
+      "scale": 0.8,
+      "label": "SWEETWATER",
+      "back": true,
+      "streaks": true,
+      "bulge": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "boss",
+   "say": "Fine! Everybody uphill. *Now*!",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "panic",
+      "expr": "scared",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    },
+    "sfx": [
+     {
+      "type": "alarm"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Phones buzz. *Everyone* moves.",
+   "shot": {
+    "set": {
+     "type": "phone",
+     "time": "night",
+     "screen": {
+      "kind": "lock",
+      "clock": "12:31",
+      "sub": "Tuesday",
+      "notes": [
+       {
+        "app": "CITY ALERT",
+        "text": "Harbor area: go uphill NOW"
+       },
+       {
+        "app": "TOWN CHAT",
+        "text": "ok this is not funny"
+       }
+      ]
+     }
+    },
+    "cast": [],
+    "sfx": [
+     {
+      "type": "buzz"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Caf\u00e9s empty. Shops lock. The street runs *uphill*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.3,
+      "pose": "run",
+      "expr": "scared",
+      "scale": 1.2
+     },
+     {
+      "id": "kid",
+      "x": 0.6,
+      "pose": "run",
+      "expr": "scared",
+      "scale": 1.0
+     }
+    ],
+    "fx": [
+     {
+      "type": "speedLines"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Stress: ninety-*eight*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.3,
+      "expr": "glitch",
+      "scale": 1.0
+     }
+    ],
+    "fx": [
+     {
+      "type": "tank",
+      "x": 760,
+      "scale": 0.8,
+      "label": "SWEETWATER",
+      "back": true,
+      "streaks": true,
+      "bulge": 1
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 90,
+     "to": 98,
+     "suffix": "%",
+     "label": "TANK STRESS"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Then the tank tears open. From top to *bottom*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "tank",
+      "x": 540,
+      "scale": 1.1,
+      "label": "SWEETWATER",
+      "back": true,
+      "bulge": 1,
+      "burst": true
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "boom",
+      "at": 0.8
+     },
+     {
+      "type": "hit",
+      "at": 1.1
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part four.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}

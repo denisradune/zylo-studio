@@ -1,5 +1,5 @@
 {
- "text": "SYRUP *TSUNAMI*?!",
+ "text": "*SYRUP* TSUNAMI?!",
  "badge": "FULL STORY",
  "cropY": 880,
  "set": {
@@ -8,9 +8,15 @@
  },
  "fx": [
   {
+   "type": "tank",
+   "x": 380,
+   "scale": 0.9,
+   "burst": true,
+   "label": "SWEETWATER"
+  },
+  {
    "type": "flood",
-   "level": 1500,
-   "wave": false
+   "level": 1330
   }
  ],
  "cast": [

@@ -247,8 +247,8 @@ mp.write_text(json.dumps(meta, indent=1, ensure_ascii=False) + "\n")
 
 (D / "full").mkdir(exist_ok=True)
 (D / "full/thumb.json").write_text(json.dumps({
- "text": "SYRUP *TSUNAMI*?!", "badge": "FULL STORY", "cropY": 880, "set": {"type": "street", "time": "day"},
- "fx": [{"type": "flood", "level": 1500, "wave": False}],
+ "text": "*SYRUP* TSUNAMI?!", "badge": "FULL STORY", "cropY": 880, "set": {"type": "street", "time": "day"},
+ "fx": [{"type": "tank", "x": 380, "scale": .9, "burst": True, "label": "SWEETWATER"}, {"type": "flood", "level": 1330}],
  "cast": [{"id": "boss", "x": 0.93, "pose": "panic", "expr": "scared", "scale": 1.0, "y": 1640, "facing": -1},
           {"id": "hero", "x": 0.72, "pose": "point", "expr": "shocked", "scale": 1.3, "y": 1760},
           {"id": "bit", "x": 0.56, "expr": "shocked", "scale": 0.55, "y": 1215}]}, indent=1) + "\n")
