@@ -1,7 +1,7 @@
 import React from 'react';
 import { Easing, interpolate } from 'remotion';
 import { INK } from './Character';
-import { H, rnd, W } from './Backgrounds';
+import { FLOOR_Y, H, rnd, W } from './Backgrounds';
 
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 
@@ -28,7 +28,14 @@ export type FxSpec =
    *  `inside: true` = Earth is inside the tail: a faint blue-green haze over the whole sky instead. */
   | { type: 'comet'; x?: number; y?: number; angle?: number; length?: number; size?: number; inside?: boolean }
   /** Thick night clouds drifting across the top of the frame (bottom edge at `y`). */
-  | { type: 'clouds'; y?: number; color?: string };
+  | { type: 'clouds'; y?: number; color?: string }
+  /** A giant riveted storage tank standing on the floor at x. `streaks` = brown leak streaks down the seams,
+   *  `painted` = the streaks painted over (darker brown bands), `bulge` 0..1 = the sides swell and tremble,
+   *  `burst` = the side splits and brown syrup gushes out. `back: true` draws it behind the cast. */
+  | { type: 'tank'; x?: number; scale?: number; label?: string; streaks?: boolean; painted?: boolean; bulge?: number; burst?: boolean; back?: boolean }
+  /** Brown syrup over the bottom of the frame up to `level` (y). `wave` = a tall wave sweeps in from the left
+   *  during the shot; `rise` = seconds to rise from the bottom; `color` override. */
+  | { type: 'flood'; level?: number; wave?: boolean; rise?: number; color?: string; back?: boolean };
 
 /** Camera shake offset for a shot that contains an impact (or `shake: true`). */
 export const shakeAt = (t: number, fps: number, startSec: number, strength = 1) => {
@@ -138,9 +145,10 @@ const Ufo: React.FC<{ f: number; x: number; beam: boolean }> = ({ f, x, beam }) 
   );
 };
 
-export const FxLayer: React.FC<{ fx: FxSpec[]; f: number; fps: number }> = ({ fx, f, fps }) => (
+export const FxLayer: React.FC<{ fx: FxSpec[]; f: number; fps: number; layer?: 'back' | 'front' }> = ({ fx, f, fps, layer }) => (
   <g>
     {fx.map((e, i) => {
+      if (layer && ('back' in e && e.back ? 'back' : 'front') !== layer) return null;
       switch (e.type) {
         case 'meteor':
           return <Meteor key={i} f={f} fps={fps} x={e.x ?? 560} y={e.y ?? 1300} hitAt={e.hitAt ?? 1.2} size={e.size ?? 1} />;
@@ -287,6 +295,88 @@ export const FxLayer: React.FC<{ fx: FxSpec[]; f: number; fps: number }> = ({ fx
               {Array.from({ length: 9 }).map((_, k) => (
                 <circle key={k} cx={((k * 160 + f * 1.2) % (W + 320)) - 160} cy={base - 120 + rnd(k + 5) * 60} r={130 + rnd(k + 9) * 70} fill={col} opacity={0.97} />
               ))}
+            </g>
+          );
+        }
+        case 'tank': {
+          const sc = e.scale ?? 1;
+          const cx = e.x ?? 540;
+          const bw = 620 * sc;
+          const bh = 820 * sc;
+          const top = FLOOR_Y - bh;
+          const bul = (e.bulge ?? 0) * (1 + 0.25 * Math.sin(f / 2.2));
+          const sx = 1 + bul * 0.06;
+          const jit = (e.bulge ?? 0) > 0.5 ? Math.sin(f * 1.7) * 4 * (e.bulge ?? 0) : 0;
+          const steel = '#9AA5B4';
+          const seams = [0.2, 0.4, 0.6, 0.8];
+          return (
+            <g key={i} transform={`translate(${cx + jit} 0)`}>
+              <ellipse cx={0} cy={FLOOR_Y + 6} rx={bw * 0.62} ry={34 * sc} fill="rgba(0,0,0,0.3)" />
+              <g transform={`translate(0 ${FLOOR_Y}) scale(${sx} 1) translate(0 ${-FLOOR_Y})`}>
+                <path d={`M ${-bw / 2} ${top} L ${-bw / 2} ${FLOOR_Y} L ${bw / 2} ${FLOOR_Y} L ${bw / 2} ${top} Z`} fill={steel} stroke={INK} strokeWidth={9} />
+                <rect x={-bw / 2} y={top} width={bw * 0.18} height={bh} fill="#FFFFFF" opacity={0.18} />
+                <rect x={bw * 0.28} y={top} width={bw * 0.22} height={bh} fill="#000000" opacity={0.14} />
+                {seams.map((k) => (
+                  <g key={k}>
+                    <line x1={-bw / 2} y1={top + bh * k} x2={bw / 2} y2={top + bh * k} stroke={INK} strokeWidth={5} />
+                    {Array.from({ length: 12 }).map((_, r) => (
+                      <circle key={r} cx={-bw / 2 + (r + 0.5) * (bw / 12)} cy={top + bh * k - 12} r={5 * sc} fill="#5E6876" />
+                    ))}
+                  </g>
+                ))}
+                {e.streaks &&
+                  [-0.32, -0.12, 0.05, 0.22, 0.36].map((k, j) => {
+                    const y0 = top + bh * seams[j % 4];
+                    const len = (120 + rnd(j + 11) * 220) * sc * (1 + 0.04 * Math.sin(f / 10 + j));
+                    return <path key={j} d={`M ${bw * k - 10} ${y0} q 4 ${len * 0.5} 0 ${len} q 10 18 20 0 q -4 ${-len * 0.5} 0 ${-len} Z`} fill="#5A2E0E" opacity={0.9} />;
+                  })}
+                {e.painted &&
+                  [-0.3, -0.05, 0.2].map((k, j) => (
+                    <rect key={j} x={bw * k - 40} y={top + bh * (0.15 + j * 0.2)} width={110} height={bh * 0.32} rx={14} fill="#6B4226" opacity={0.95} />
+                  ))}
+                {/* roof */}
+                <path d={`M ${-bw / 2 - 10} ${top} L 0 ${top - 110 * sc} L ${bw / 2 + 10} ${top} Z`} fill="#7D8896" stroke={INK} strokeWidth={9} strokeLinejoin="round" />
+                {e.label && (
+                  <g>
+                    <rect x={-bw * 0.36} y={top + bh * 0.05} width={bw * 0.72} height={70 * sc} rx={10} fill="#FFD400" stroke={INK} strokeWidth={6} />
+                    <text x={0} y={top + bh * 0.05 + 50 * sc} textAnchor="middle" fontFamily="Anton, Impact, sans-serif" fontSize={46 * sc} fill={INK}>{e.label}</text>
+                  </g>
+                )}
+                {e.burst && (
+                  <g>
+                    <path d={`M ${bw * 0.05} ${top + bh * 0.25} l -30 90 l 40 60 l -50 110 l 30 80 l -20 140`} stroke={INK} strokeWidth={14} fill="none" strokeLinejoin="round" />
+                    {Array.from({ length: 6 }).map((_, j) => {
+                      const y = top + bh * (0.35 + j * 0.1);
+                      const reach = interpolate(f, [0, 18], [0, 380 + j * 40], clamp) * sc;
+                      return <path key={j} d={`M ${bw * 0.05} ${y} q ${reach * 0.6} ${-60 + j * 6} ${reach} ${120 + j * 30}`} stroke="#4A230A" strokeWidth={(46 - j * 3) * sc} fill="none" strokeLinecap="round" />;
+                    })}
+                  </g>
+                )}
+              </g>
+            </g>
+          );
+        }
+        case 'flood': {
+          const col = e.color ?? '#4A230A';
+          const lvl = e.level ?? 1500;
+          const r = e.rise ? interpolate(f, [0, e.rise * fps], [H, lvl], { ...clamp, easing: Easing.out(Easing.cubic) }) : lvl;
+          const wav = (x: number) => Math.sin(x / 90 + f / 6) * 14 + Math.sin(x / 37 - f / 4) * 6;
+          let d = `M 0 ${H} L 0 ${r + wav(0)}`;
+          for (let x = 0; x <= W; x += 40) d += ` L ${x} ${r + wav(x)}`;
+          d += ` L ${W} ${H} Z`;
+          const wx = e.wave ? interpolate(f, [0, 1.6 * fps], [-700, W + 300], { ...clamp, easing: Easing.in(Easing.quad) }) : 0;
+          return (
+            <g key={i}>
+              <path d={d} fill={col} stroke={INK} strokeWidth={7} />
+              {Array.from({ length: 7 }).map((_, k) => (
+                <ellipse key={k} cx={((k * 173 + f * 2) % (W + 100)) - 50} cy={r + 60 + (k % 3) * 70} rx={60} ry={10} fill="#8A4A1C" opacity={0.6} />
+              ))}
+              {e.wave && (
+                <g transform={`translate(${wx} 0)`}>
+                  <path d={`M -900 ${H} L -900 ${r - 40} C -500 ${r - 60}, -250 ${r - 700}, 0 ${r - 760} C 160 ${r - 790}, 300 ${r - 640}, 230 ${r - 520} C 160 ${r - 420}, 60 ${r - 560}, 110 ${r - 300} L 200 ${H} Z`} fill={col} stroke={INK} strokeWidth={9} strokeLinejoin="round" />
+                  <path d={`M -300 ${r - 560} C -150 ${r - 700}, 60 ${r - 740}, 160 ${r - 640}`} stroke="#8A4A1C" strokeWidth={20} fill="none" strokeLinecap="round" opacity={0.8} />
+                </g>
+              )}
             </g>
           );
         }

@@ -121,13 +121,14 @@ const ShotView: React.FC<{ shot: Shot; dur: number; words: StoryWord[]; lines: S
             <g filter={tips ? 'url(#px)' : undefined}>
               <SetPiece spec={shot.set} t={frame} f={f} />
             </g>
+            <FxLayer fx={shot.fx ?? []} f={f} fps={fps} layer="back" />
             {shot.screen && <MonitorLayer screen={shot.screen} f={f} fps={fps} dur={dur} />}
             <g filter={tips ? 'url(#px)' : undefined}>
               {ordered.map((m, i) => (
                 <Actor key={i} m={m} f={f} dur={dur} t={t} frame={frame} words={words} lines={lines} fps={fps} />
               ))}
             </g>
-            <FxLayer fx={shot.fx ?? []} f={f} fps={fps} />
+            <FxLayer fx={shot.fx ?? []} f={f} fps={fps} layer="front" />
           </g>
         </svg>
       </AbsoluteFill>
