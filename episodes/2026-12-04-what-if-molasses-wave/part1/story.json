@@ -1,0 +1,468 @@
+{
+ "mood": "tension",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO"
+ },
+ "title": "What If a Wave of Syrup Hit Your Street? (Part 1)",
+ "seed": 8201,
+ "partLabel": "PART 1/8",
+ "end": {
+  "text": "PART 2",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "What if a *wave of syrup* hit your street?",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.3,
+      "pose": "point",
+      "expr": "shocked",
+      "scale": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "type": "tank",
+      "x": 760,
+      "scale": 0.8,
+      "label": "SWEETWATER",
+      "back": true
+     },
+     {
+      "type": "flood",
+      "level": 1560,
+      "wave": true
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "whoosh",
+      "at": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "January. Last night was *freezing*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "sleepy",
+      "scale": 1.4
+     }
+    ],
+    "fx": [
+     {
+      "type": "snow"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Today? Weirdly warm. Everyone's in *T-shirts*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.15,
+      "pose": "cheer",
+      "expr": "happy",
+      "depth": 0.5
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "cheer",
+      "expr": "happy",
+      "depth": 0.6
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "idle",
+      "expr": "happy",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "cheer",
+      "expr": "happy",
+      "depth": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Fifty degrees in January. My sensors are *confused*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "think",
+      "scale": 1.7
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "TODAY",
+     "sub": "+50\u00b0F IN JANUARY",
+     "color": "#FF8A3D"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Down by the harbor stands the old Sweetwater *tank*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.25,
+      "pose": "walk",
+      "expr": "neutral",
+      "scale": 1.1
+     }
+    ],
+    "fx": [
+     {
+      "type": "tank",
+      "x": 700,
+      "scale": 0.9,
+      "label": "SWEETWATER",
+      "back": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Five stories tall. Full of *syrup*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "tank",
+      "x": 540,
+      "scale": 1.1,
+      "label": "SWEETWATER",
+      "back": true
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "SWEETWATER TANK",
+     "sub": "2 MILLION GALLONS",
+     "color": "#2F7BFF"
+    }
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "Bit. Why is the tank... *sweating*?",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.22,
+      "pose": "point",
+      "expr": "neutral",
+      "scale": 1.3
+     },
+     {
+      "id": "bit",
+      "x": 0.4,
+      "expr": "think",
+      "scale": 0.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "tank",
+      "x": 740,
+      "scale": 0.8,
+      "label": "SWEETWATER",
+      "back": true,
+      "streaks": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "That's not sweat. That's *leaking*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.3,
+      "expr": "shocked",
+      "scale": 1.2
+     }
+    ],
+    "fx": [
+     {
+      "type": "tank",
+      "x": 740,
+      "scale": 0.8,
+      "label": "SWEETWATER",
+      "back": true,
+      "streaks": true
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Brown streaks. Running down every *seam*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "tank",
+      "x": 540,
+      "scale": 1.1,
+      "label": "SWEETWATER",
+      "back": true,
+      "streaks": true
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "tick"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Then Mayor Doyle walks by. Eating a *pancake*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.3,
+      "pose": "walk",
+      "expr": "happy",
+      "scale": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "type": "tank",
+      "x": 780,
+      "scale": 0.8,
+      "label": "SWEETWATER",
+      "back": true,
+      "streaks": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "boss",
+   "say": "Relax, kids. It's just *syrup*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "smug",
+      "scale": 1.8
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Grandpa Ezra stops. And goes *pale*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "shocked",
+      "scale": 1.8
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Just syrup? Boston said that. In *1919*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.3,
+      "pose": "point",
+      "expr": "scared",
+      "scale": 1.4
+     }
+    ],
+    "fx": [
+     {
+      "type": "tank",
+      "x": 780,
+      "scale": 0.8,
+      "label": "SWEETWATER",
+      "back": true,
+      "streaks": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "And from inside the tank comes a long, low *groan*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.3,
+      "expr": "shocked",
+      "scale": 1.0
+     }
+    ],
+    "fx": [
+     {
+      "type": "tank",
+      "x": 740,
+      "scale": 0.8,
+      "label": "SWEETWATER",
+      "back": true,
+      "streaks": true,
+      "bulge": 0.4
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 58,
+     "to": 64,
+     "suffix": "%",
+     "label": "TANK STRESS"
+    },
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part two.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}
