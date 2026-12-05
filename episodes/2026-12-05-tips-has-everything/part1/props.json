@@ -1,0 +1,1339 @@
+{
+ "voiceover": "audio/voiceover.mp3",
+ "voiceoverSeconds": 45.067,
+ "tailSeconds": 0.8,
+ "words": [
+  {
+   "text": "Bit,",
+   "startMs": 100,
+   "endMs": 230,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "my",
+   "startMs": 230,
+   "endMs": 420,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "dad",
+   "startMs": 420,
+   "endMs": 630,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "has",
+   "startMs": 630,
+   "endMs": 800,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "everything.",
+   "startMs": 800,
+   "endMs": 1423,
+   "line": 0,
+   "emph": true
+  },
+  {
+   "text": "What",
+   "startMs": 1724,
+   "endMs": 1844,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "do",
+   "startMs": 1844,
+   "endMs": 1954,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "I",
+   "startMs": 1954,
+   "endMs": 2114,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "even",
+   "startMs": 2114,
+   "endMs": 2254,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "get",
+   "startMs": 2254,
+   "endMs": 2404,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "him?",
+   "startMs": 2404,
+   "endMs": 2769,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "Here's",
+   "startMs": 3136,
+   "endMs": 3466,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 3466,
+   "endMs": 3556,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "trick.",
+   "startMs": 3556,
+   "endMs": 4117,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "Tell",
+   "startMs": 4419,
+   "endMs": 4669,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "AI",
+   "startMs": 4669,
+   "endMs": 5169,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "what",
+   "startMs": 5169,
+   "endMs": 5359,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "he",
+   "startMs": 5359,
+   "endMs": 5459,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "already",
+   "startMs": 5459,
+   "endMs": 5759,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "has.",
+   "startMs": 5759,
+   "endMs": 6232,
+   "line": 1,
+   "emph": true
+  },
+  {
+   "text": "Wait.",
+   "startMs": 6473,
+   "endMs": 6943,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "Why",
+   "startMs": 7244,
+   "endMs": 7434,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "list",
+   "startMs": 7434,
+   "endMs": 7614,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "what",
+   "startMs": 7614,
+   "endMs": 7684,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "he",
+   "startMs": 7684,
+   "endMs": 7824,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "has?",
+   "startMs": 7824,
+   "endMs": 8268,
+   "line": 2,
+   "emph": true
+  },
+  {
+   "text": "So",
+   "startMs": 8592,
+   "endMs": 8802,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "AI",
+   "startMs": 8802,
+   "endMs": 9182,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "stops",
+   "startMs": 9182,
+   "endMs": 9512,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "suggesting",
+   "startMs": 9512,
+   "endMs": 10042,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "stuff",
+   "startMs": 10042,
+   "endMs": 10332,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "he'll",
+   "startMs": 10332,
+   "endMs": 10532,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "never",
+   "startMs": 10532,
+   "endMs": 10762,
+   "line": 3,
+   "emph": true
+  },
+  {
+   "text": "use.",
+   "startMs": 10762,
+   "endMs": 11216,
+   "line": 3,
+   "emph": true
+  },
+  {
+   "text": "Step",
+   "startMs": 11479,
+   "endMs": 11839,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "one.",
+   "startMs": 11839,
+   "endMs": 12311,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "Five",
+   "startMs": 12612,
+   "endMs": 12972,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "minutes.",
+   "startMs": 12972,
+   "endMs": 13593,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "Walk",
+   "startMs": 13916,
+   "endMs": 14186,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "around",
+   "startMs": 14186,
+   "endMs": 14586,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "and",
+   "startMs": 14586,
+   "endMs": 14706,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "list",
+   "startMs": 14706,
+   "endMs": 14986,
+   "line": 4,
+   "emph": true
+  },
+  {
+   "text": "it.",
+   "startMs": 14986,
+   "endMs": 15303,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "Step",
+   "startMs": 15605,
+   "endMs": 15965,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "two.",
+   "startMs": 15965,
+   "endMs": 16352,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "Ban",
+   "startMs": 16675,
+   "endMs": 16945,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "more",
+   "startMs": 16945,
+   "endMs": 17135,
+   "line": 5,
+   "emph": true
+  },
+  {
+   "text": "stuff.",
+   "startMs": 17135,
+   "endMs": 17699,
+   "line": 5,
+   "emph": true
+  },
+  {
+   "text": "Step",
+   "startMs": 18020,
+   "endMs": 18330,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "three.",
+   "startMs": 18330,
+   "endMs": 18809,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "Ask",
+   "startMs": 19111,
+   "endMs": 19441,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "for",
+   "startMs": 19441,
+   "endMs": 19571,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "gifts",
+   "startMs": 19571,
+   "endMs": 19951,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "that",
+   "startMs": 19951,
+   "endMs": 20051,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "upgrade",
+   "startMs": 20051,
+   "endMs": 20491,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "his",
+   "startMs": 20491,
+   "endMs": 20671,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "day.",
+   "startMs": 20671,
+   "endMs": 21052,
+   "line": 6,
+   "emph": true
+  },
+  {
+   "text": "Or",
+   "startMs": 21375,
+   "endMs": 21575,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "time",
+   "startMs": 21575,
+   "endMs": 21885,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "together.",
+   "startMs": 21885,
+   "endMs": 22463,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "It",
+   "startMs": 22765,
+   "endMs": 22885,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "said:",
+   "startMs": 22885,
+   "endMs": 23055,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 23055,
+   "endMs": 23175,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "coffee",
+   "startMs": 23175,
+   "endMs": 23545,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "tasting.",
+   "startMs": 23545,
+   "endMs": 24109,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "For",
+   "startMs": 24389,
+   "endMs": 24479,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 24479,
+   "endMs": 24569,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "two",
+   "startMs": 24569,
+   "endMs": 24819,
+   "line": 7,
+   "emph": true
+  },
+  {
+   "text": "of",
+   "startMs": 24819,
+   "endMs": 24899,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "us.",
+   "startMs": 24899,
+   "endMs": 25179,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "Now",
+   "startMs": 25481,
+   "endMs": 25801,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "ask",
+   "startMs": 25801,
+   "endMs": 26051,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "it",
+   "startMs": 26051,
+   "endMs": 26121,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "one",
+   "startMs": 26121,
+   "endMs": 26341,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "more",
+   "startMs": 26341,
+   "endMs": 26591,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "thing.",
+   "startMs": 26591,
+   "endMs": 26953,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "What",
+   "startMs": 27255,
+   "endMs": 27445,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "would",
+   "startMs": 27445,
+   "endMs": 27575,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "he",
+   "startMs": 27575,
+   "endMs": 27675,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "never",
+   "startMs": 27675,
+   "endMs": 27965,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "buy",
+   "startMs": 27965,
+   "endMs": 28195,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "himself?",
+   "startMs": 28195,
+   "endMs": 28833,
+   "line": 8,
+   "emph": true
+  },
+  {
+   "text": "Oh",
+   "startMs": 29117,
+   "endMs": 29267,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "no.",
+   "startMs": 29267,
+   "endMs": 29693,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "That",
+   "startMs": 30016,
+   "endMs": 30096,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "one's",
+   "startMs": 30096,
+   "endMs": 30386,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "perfect.",
+   "startMs": 30386,
+   "endMs": 30933,
+   "line": 9,
+   "emph": true
+  },
+  {
+   "text": "Owned",
+   "startMs": 31236,
+   "endMs": 31516,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "list.",
+   "startMs": 31516,
+   "endMs": 32068,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "No",
+   "startMs": 32412,
+   "endMs": 32692,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "stuff.",
+   "startMs": 32692,
+   "endMs": 33223,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "Upgrade",
+   "startMs": 33545,
+   "endMs": 34095,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "or",
+   "startMs": 34095,
+   "endMs": 34275,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "together.",
+   "startMs": 34275,
+   "endMs": 34825,
+   "line": 10,
+   "emph": true
+  },
+  {
+   "text": "Dad",
+   "startMs": 35104,
+   "endMs": 35394,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "cried.",
+   "startMs": 35394,
+   "endMs": 35829,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "At",
+   "startMs": 36173,
+   "endMs": 36263,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 36263,
+   "endMs": 36383,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "photo",
+   "startMs": 36383,
+   "endMs": 36703,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "album.",
+   "startMs": 36703,
+   "endMs": 37133,
+   "line": 11,
+   "emph": true
+  },
+  {
+   "text": "My",
+   "startMs": 37456,
+   "endMs": 37646,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "dad!",
+   "startMs": 37646,
+   "endMs": 38053,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "Told",
+   "startMs": 38377,
+   "endMs": 38747,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "you.",
+   "startMs": 38747,
+   "endMs": 39167,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "Now.",
+   "startMs": 39489,
+   "endMs": 40001,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "Things",
+   "startMs": 40519,
+   "endMs": 40839,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "I",
+   "startMs": 40839,
+   "endMs": 40999,
+   "line": 12,
+   "emph": true
+  },
+  {
+   "text": "don't",
+   "startMs": 40999,
+   "endMs": 41199,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "have.",
+   "startMs": 41199,
+   "endMs": 41713,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "Long",
+   "startMs": 42036,
+   "endMs": 42316,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "list.",
+   "startMs": 42316,
+   "endMs": 42847,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "Follow",
+   "startMs": 43171,
+   "endMs": 43571,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "for",
+   "startMs": 43571,
+   "endMs": 43731,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "one",
+   "startMs": 43731,
+   "endMs": 43961,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "AI",
+   "startMs": 43961,
+   "endMs": 44361,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "trick",
+   "startMs": 44361,
+   "endMs": 44581,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 44581,
+   "endMs": 44651,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "day.",
+   "startMs": 44651,
+   "endMs": 45005,
+   "line": 13,
+   "emph": false
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "hero",
+   "start": 0.1,
+   "end": 2.873
+  },
+  {
+   "speaker": "bit",
+   "start": 3.093,
+   "end": 6.253
+  },
+  {
+   "speaker": "hero",
+   "start": 6.473,
+   "end": 8.372
+  },
+  {
+   "speaker": "bit",
+   "start": 8.592,
+   "end": 11.237
+  },
+  {
+   "speaker": "bit",
+   "start": 11.457,
+   "end": 15.364
+  },
+  {
+   "speaker": "bit",
+   "start": 15.584,
+   "end": 17.757
+  },
+  {
+   "speaker": "bit",
+   "start": 17.977,
+   "end": 22.545
+  },
+  {
+   "speaker": "hero",
+   "start": 22.765,
+   "end": 25.24
+  },
+  {
+   "speaker": "bit",
+   "start": 25.46,
+   "end": 28.876
+  },
+  {
+   "speaker": "hero",
+   "start": 29.096,
+   "end": 30.995
+  },
+  {
+   "speaker": "bit",
+   "start": 31.215,
+   "end": 34.884
+  },
+  {
+   "speaker": "hero",
+   "start": 35.104,
+   "end": 38.157
+  },
+  {
+   "speaker": "bit",
+   "start": 38.377,
+   "end": 42.929
+  },
+  {
+   "speaker": "bit",
+   "start": 43.149,
+   "end": 45.067
+  }
+ ],
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT"
+ },
+ "music": "audio/music.mp3",
+ "musicVolume": 0.15,
+ "shots": [
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "phone",
+     "expr": "sad",
+     "scale": 3.4,
+     "lift": -950
+    }
+   ],
+   "sfx": [
+    {
+     "type": "riser"
+    }
+   ],
+   "speaker": "hero",
+   "start": 0.0,
+   "end": 1.516
+  },
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "phone",
+     "expr": "sad",
+     "scale": 3.4,
+     "lift": -950,
+     "enter": "none"
+    }
+   ],
+   "sfx": [],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "speaker": "hero",
+   "start": 1.516,
+   "end": 3.033
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.12,
+     "pose": "sit",
+     "expr": "sad",
+     "scale": 1.45
+    },
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "smug",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "title",
+    "text": "HE HAS EVERYTHING",
+    "sub": "so tell AI what"
+   },
+   "sfx": [
+    {
+     "type": "ding"
+    }
+   ],
+   "speaker": "bit",
+   "start": 3.033,
+   "end": 6.413
+  },
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "shrug",
+     "expr": "neutral",
+     "scale": 3.4,
+     "lift": -950
+    }
+   ],
+   "speaker": "hero",
+   "start": 6.413,
+   "end": 8.532
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.12,
+     "pose": "sit",
+     "expr": "neutral",
+     "scale": 1.45
+    },
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "neutral",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "compare",
+    "bad": "Gift for a dad who has everything",
+    "good": "Here's what he owns. Skip all of it."
+   },
+   "sfx": [
+    {
+     "type": "ding"
+    }
+   ],
+   "speaker": "bit",
+   "start": 8.532,
+   "end": 11.397
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "think",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "list",
+    "title": "DAD OWNS",
+    "items": [
+     "Good coffee maker",
+     "Too many ties",
+     "Every gadget"
+    ]
+   },
+   "sfx": [
+    {
+     "type": "ding"
+    },
+    {
+     "type": "ding",
+     "at": 0.4
+    }
+   ],
+   "speaker": "bit",
+   "start": 11.397,
+   "end": 15.524
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "smug",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "step",
+    "n": 2,
+    "text": "Don't add more stuff."
+   },
+   "sfx": [
+    {
+     "type": "pop"
+    }
+   ],
+   "speaker": "bit",
+   "start": 15.524,
+   "end": 17.917
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "happy",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "chat",
+    "from": "hero",
+    "text": "Gift for my dad, 60. He has everything. Here's what he already owns: [list]. Budget $50. Don't add more stuff. Suggest 3 gifts that upgrade something he does every day, or an experience we can do together."
+   },
+   "sfx": [
+    {
+     "type": "tick"
+    }
+   ],
+   "speaker": "bit",
+   "start": 17.917,
+   "end": 22.705
+  },
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "point",
+     "expr": "happy",
+     "scale": 3.4,
+     "lift": -950
+    }
+   ],
+   "speaker": "hero",
+   "start": 22.705,
+   "end": 25.4
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "neutral",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "chat",
+    "from": "hero",
+    "text": "What would he never buy himself?",
+    "reply": "A pro photo scan of his old family albums."
+   },
+   "sfx": [
+    {
+     "type": "pop"
+    }
+   ],
+   "speaker": "bit",
+   "start": 25.4,
+   "end": 29.036
+  },
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "idle",
+     "expr": "shocked",
+     "scale": 3.4,
+     "lift": -950
+    }
+   ],
+   "sfx": [
+    {
+     "type": "hit"
+    }
+   ],
+   "speaker": "hero",
+   "start": 29.036,
+   "end": 31.155
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "happy",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "slots",
+    "title": "THE TRICK",
+    "items": [
+     {
+      "icon": "lines",
+      "label": "OWNS"
+     },
+     {
+      "icon": "cross",
+      "label": "NO STUFF"
+     },
+     {
+      "icon": "star",
+      "label": "TOGETHER"
+     }
+    ]
+   },
+   "speaker": "bit",
+   "start": 31.155,
+   "end": 35.044
+  },
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "cheer",
+     "expr": "grin",
+     "scale": 3.4,
+     "lift": -950
+    }
+   ],
+   "sfx": [
+    {
+     "type": "powerup"
+    }
+   ],
+   "speaker": "hero",
+   "start": 35.044,
+   "end": 36.68
+  },
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "cheer",
+     "expr": "grin",
+     "scale": 3.4,
+     "lift": -950,
+     "enter": "none"
+    }
+   ],
+   "sfx": [],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "speaker": "hero",
+   "start": 36.68,
+   "end": 38.317
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.12,
+     "pose": "sit",
+     "expr": "grin",
+     "scale": 1.45
+    },
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "smug",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "title",
+    "text": "BIT OWNS",
+    "sub": "nothing. hint hint."
+   },
+   "sfx": [
+    {
+     "type": "ding"
+    }
+   ],
+   "speaker": "bit",
+   "start": 38.317,
+   "end": 43.089
+  }
+ ],
+ "endStart": 43.089,
+ "endText": "1 AI TRICK A DAY",
+ "endSub": "Follow so you don't miss tomorrow's",
+ "look": "tips"
+}
