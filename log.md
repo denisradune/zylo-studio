@@ -123,3 +123,4 @@
 | 119 | 2026-12-04 | What If a Wave of Syrup Hit Your Street? 🍯 Part 1 #shorts | what-if: disaster (real history) (part1) | sources.md | https://youtube.com/shorts/GrbPdT57JUU |
 | 120 | 2026-12-06 | What If a Tank Was Painted to Hide Leaks? 🍯 Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/Mh7YD21CoB8 |
 | 121 | 2026-12-06 | What If Your Town Had to Use Candles? 🌑 Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/yp-ssZw9Qgw |
+| 122 | 2026-12-05 | Gift for Someone Who Has Everything? Ask AI This #shorts | tips: AI (prompting) (part1) | original fiction | https://youtube.com/shorts/5X9Fj7t538s |
