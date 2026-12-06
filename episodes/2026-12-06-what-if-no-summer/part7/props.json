@@ -1,0 +1,1573 @@
+{
+ "voiceover": "audio/voiceover.mp3",
+ "voiceoverSeconds": 50.028,
+ "tailSeconds": 0.8,
+ "words": [
+  {
+   "text": "Part",
+   "startMs": 143,
+   "endMs": 473,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "seven.",
+   "startMs": 473,
+   "endMs": 1103,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "A",
+   "startMs": 1508,
+   "endMs": 1638,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "crash.",
+   "startMs": 1638,
+   "endMs": 2169,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "In",
+   "startMs": 2553,
+   "endMs": 2733,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 2733,
+   "endMs": 2843,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "greenhouse.",
+   "startMs": 2843,
+   "endMs": 3791,
+   "line": 0,
+   "emph": true
+  },
+  {
+   "text": "A",
+   "startMs": 4112,
+   "endMs": 4312,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "branch.",
+   "startMs": 4312,
+   "endMs": 4859,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "Through",
+   "startMs": 5221,
+   "endMs": 5531,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 5531,
+   "endMs": 5631,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "glass.",
+   "startMs": 5631,
+   "endMs": 6267,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "Freezing",
+   "startMs": 6629,
+   "endMs": 7129,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "air",
+   "startMs": 7129,
+   "endMs": 7409,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "pours",
+   "startMs": 7409,
+   "endMs": 7769,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "in.",
+   "startMs": 7769,
+   "endMs": 8144,
+   "line": 1,
+   "emph": true
+  },
+  {
+   "text": "The",
+   "startMs": 8423,
+   "endMs": 8593,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "seedlings!",
+   "startMs": 8593,
+   "endMs": 9212,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "If",
+   "startMs": 9473,
+   "endMs": 9623,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "they",
+   "startMs": 9623,
+   "endMs": 9753,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "freeze",
+   "startMs": 9753,
+   "endMs": 10113,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "tonight,",
+   "startMs": 10113,
+   "endMs": 10643,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "it's",
+   "startMs": 10643,
+   "endMs": 10893,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "over.",
+   "startMs": 10893,
+   "endMs": 11287,
+   "line": 2,
+   "emph": true
+  },
+  {
+   "text": "Inside:",
+   "startMs": 11568,
+   "endMs": 12128,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "forty",
+   "startMs": 12128,
+   "endMs": 12478,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "degrees.",
+   "startMs": 12478,
+   "endMs": 13104,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "Dropping.",
+   "startMs": 13405,
+   "endMs": 14067,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "The",
+   "startMs": 14713,
+   "endMs": 14813,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "whole",
+   "startMs": 14813,
+   "endMs": 15103,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "town",
+   "startMs": 15103,
+   "endMs": 15583,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "runs",
+   "startMs": 15583,
+   "endMs": 16053,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "to",
+   "startMs": 16053,
+   "endMs": 16313,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 16313,
+   "endMs": 16403,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "gym.",
+   "startMs": 16403,
+   "endMs": 16783,
+   "line": 4,
+   "emph": true
+  },
+  {
+   "text": "Jackets.",
+   "startMs": 17125,
+   "endMs": 17872,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "Blankets.",
+   "startMs": 18213,
+   "endMs": 18981,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "Anything",
+   "startMs": 19323,
+   "endMs": 19823,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "that",
+   "startMs": 19823,
+   "endMs": 20053,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "keeps",
+   "startMs": 20053,
+   "endMs": 20393,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "out",
+   "startMs": 20393,
+   "endMs": 20613,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 20613,
+   "endMs": 20773,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "wind.",
+   "startMs": 20773,
+   "endMs": 21264,
+   "line": 5,
+   "emph": true
+  },
+  {
+   "text": "Mayor",
+   "startMs": 21585,
+   "endMs": 21985,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "Doyle",
+   "startMs": 21985,
+   "endMs": 22385,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "pulls",
+   "startMs": 22385,
+   "endMs": 22665,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "off",
+   "startMs": 22665,
+   "endMs": 22895,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "his",
+   "startMs": 22895,
+   "endMs": 23085,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "parka.",
+   "startMs": 23085,
+   "endMs": 23697,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "Over",
+   "startMs": 24039,
+   "endMs": 24389,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 24389,
+   "endMs": 24519,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "hole.",
+   "startMs": 24519,
+   "endMs": 25105,
+   "line": 6,
+   "emph": true
+  },
+  {
+   "text": "Summer",
+   "startMs": 25405,
+   "endMs": 25935,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "is",
+   "startMs": 25935,
+   "endMs": 26115,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 26115,
+   "endMs": 26375,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "state",
+   "startMs": 26375,
+   "endMs": 26655,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "of",
+   "startMs": 26655,
+   "endMs": 26745,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "mind.",
+   "startMs": 26745,
+   "endMs": 27389,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "I'll",
+   "startMs": 27691,
+   "endMs": 27921,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "be",
+   "startMs": 27921,
+   "endMs": 28211,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "fine.",
+   "startMs": 28211,
+   "endMs": 28885,
+   "line": 7,
+   "emph": true
+  },
+  {
+   "text": "He",
+   "startMs": 29231,
+   "endMs": 29341,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "is",
+   "startMs": 29341,
+   "endMs": 29491,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "not",
+   "startMs": 29491,
+   "endMs": 29861,
+   "line": 8,
+   "emph": true
+  },
+  {
+   "text": "fine.",
+   "startMs": 29861,
+   "endMs": 30468,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "He",
+   "startMs": 30809,
+   "endMs": 30889,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "is",
+   "startMs": 30889,
+   "endMs": 31119,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "in",
+   "startMs": 31119,
+   "endMs": 31269,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 31269,
+   "endMs": 31389,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "swimsuit.",
+   "startMs": 31389,
+   "endMs": 32217,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "Bit.",
+   "startMs": 32581,
+   "endMs": 33008,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "Can",
+   "startMs": 33312,
+   "endMs": 33372,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "you",
+   "startMs": 33372,
+   "endMs": 33552,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "make",
+   "startMs": 33552,
+   "endMs": 33752,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "heat?",
+   "startMs": 33752,
+   "endMs": 34144,
+   "line": 9,
+   "emph": true
+  },
+  {
+   "text": "Every",
+   "startMs": 34468,
+   "endMs": 34758,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "chip",
+   "startMs": 34758,
+   "endMs": 35028,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "at",
+   "startMs": 35028,
+   "endMs": 35118,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "full",
+   "startMs": 35118,
+   "endMs": 35358,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "power.",
+   "startMs": 35358,
+   "endMs": 35876,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "I'll",
+   "startMs": 36199,
+   "endMs": 36479,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "run",
+   "startMs": 36479,
+   "endMs": 36719,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "hot.",
+   "startMs": 36719,
+   "endMs": 37223,
+   "line": 10,
+   "emph": true
+  },
+  {
+   "text": "All",
+   "startMs": 37544,
+   "endMs": 37804,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "night,",
+   "startMs": 37804,
+   "endMs": 38124,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "Bit",
+   "startMs": 38124,
+   "endMs": 38334,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "hums.",
+   "startMs": 38334,
+   "endMs": 38952,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "Like",
+   "startMs": 39293,
+   "endMs": 39483,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 39483,
+   "endMs": 39613,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "tiny",
+   "startMs": 39613,
+   "endMs": 40123,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "heater.",
+   "startMs": 40123,
+   "endMs": 40680,
+   "line": 11,
+   "emph": true
+  },
+  {
+   "text": "Thirty-six.",
+   "startMs": 41023,
+   "endMs": 41919,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "Thirty-five.",
+   "startMs": 42260,
+   "endMs": 43199,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "Holding.",
+   "startMs": 43521,
+   "endMs": 44140,
+   "line": 12,
+   "emph": true
+  },
+  {
+   "text": "At",
+   "startMs": 44464,
+   "endMs": 44644,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "dawn,",
+   "startMs": 44644,
+   "endMs": 45084,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "Bit's",
+   "startMs": 45084,
+   "endMs": 45274,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "eyes",
+   "startMs": 45274,
+   "endMs": 45734,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "flicker.",
+   "startMs": 45734,
+   "endMs": 46256,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "And",
+   "startMs": 46619,
+   "endMs": 46839,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "go",
+   "startMs": 46839,
+   "endMs": 47119,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "dark.",
+   "startMs": 47119,
+   "endMs": 47664,
+   "line": 13,
+   "emph": true
+  },
+  {
+   "text": "Follow",
+   "startMs": 48028,
+   "endMs": 48468,
+   "line": 14,
+   "emph": false
+  },
+  {
+   "text": "so",
+   "startMs": 48468,
+   "endMs": 48638,
+   "line": 14,
+   "emph": false
+  },
+  {
+   "text": "you",
+   "startMs": 48638,
+   "endMs": 48738,
+   "line": 14,
+   "emph": false
+  },
+  {
+   "text": "don't",
+   "startMs": 48738,
+   "endMs": 48908,
+   "line": 14,
+   "emph": false
+  },
+  {
+   "text": "miss",
+   "startMs": 48908,
+   "endMs": 49168,
+   "line": 14,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 49168,
+   "endMs": 49308,
+   "line": 14,
+   "emph": false
+  },
+  {
+   "text": "finale.",
+   "startMs": 49308,
+   "endMs": 49991,
+   "line": 14,
+   "emph": false
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "start": 0.1,
+   "end": 3.828
+  },
+  {
+   "speaker": "narrator",
+   "start": 4.048,
+   "end": 8.203
+  },
+  {
+   "speaker": "friend",
+   "start": 8.423,
+   "end": 11.348
+  },
+  {
+   "speaker": "bit",
+   "start": 11.568,
+   "end": 14.451
+  },
+  {
+   "speaker": "narrator",
+   "start": 14.671,
+   "end": 16.863
+  },
+  {
+   "speaker": "narrator",
+   "start": 17.083,
+   "end": 21.323
+  },
+  {
+   "speaker": "narrator",
+   "start": 21.543,
+   "end": 25.164
+  },
+  {
+   "speaker": "boss",
+   "start": 25.384,
+   "end": 28.925
+  },
+  {
+   "speaker": "narrator",
+   "start": 29.145,
+   "end": 32.34
+  },
+  {
+   "speaker": "hero",
+   "start": 32.56,
+   "end": 34.227
+  },
+  {
+   "speaker": "bit",
+   "start": 34.447,
+   "end": 37.281
+  },
+  {
+   "speaker": "narrator",
+   "start": 37.501,
+   "end": 40.739
+  },
+  {
+   "speaker": "bit",
+   "start": 40.959,
+   "end": 44.201
+  },
+  {
+   "speaker": "narrator",
+   "start": 44.421,
+   "end": 47.744
+  },
+  {
+   "speaker": "narrator",
+   "start": 47.964,
+   "end": 50.028
+  }
+ ],
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO"
+ },
+ "music": "audio/music.mp3",
+ "musicVolume": 0.15,
+ "shots": [
+  {
+   "set": {
+    "type": "street",
+    "time": "night"
+   },
+   "cast": [],
+   "fx": [
+    {
+     "type": "rain"
+    },
+    {
+     "type": "vignette",
+     "color": "#000000"
+    }
+   ],
+   "speaker": "narrator",
+   "start": 0.0,
+   "end": 1.994
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "night"
+   },
+   "cast": [],
+   "fx": [
+    {
+     "type": "rain"
+    },
+    {
+     "type": "vignette",
+     "color": "#000000"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "sfx": [],
+   "speaker": "narrator",
+   "start": 1.994,
+   "end": 3.988
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [],
+   "fx": [
+    {
+     "type": "snow"
+    },
+    {
+     "type": "vignette",
+     "color": "#1E3A6B"
+    }
+   ],
+   "camera": {
+    "zoom": 1.05,
+    "y": 0.55,
+    "shake": 0.6
+   },
+   "speaker": "narrator",
+   "start": 3.988,
+   "end": 6.175
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [],
+   "fx": [
+    {
+     "type": "snow"
+    },
+    {
+     "type": "vignette",
+     "color": "#1E3A6B"
+    }
+   ],
+   "camera": {
+    "zoom": 1.37,
+    "y": 0.55,
+    "shake": 0.6,
+    "x": 0.5,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "sfx": [],
+   "speaker": "narrator",
+   "start": 6.175,
+   "end": 8.363
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "friend",
+     "x": 0.5,
+     "pose": "panic",
+     "expr": "scared",
+     "scale": 1.9
+    }
+   ],
+   "camera": {
+    "zoom": 1.1,
+    "y": 0.6
+   },
+   "speaker": "friend",
+   "start": 8.363,
+   "end": 9.935
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "friend",
+     "x": 0.5,
+     "pose": "panic",
+     "expr": "scared",
+     "scale": 1.9,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.43,
+    "y": 0.55,
+    "x": 0.5,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "friend",
+   "start": 9.935,
+   "end": 11.508
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "shocked",
+     "scale": 1.7
+    }
+   ],
+   "ui": {
+    "type": "counter",
+    "from": 40,
+    "to": 35,
+    "suffix": "\u00b0F",
+    "label": "GREENHOUSE"
+   },
+   "speaker": "bit",
+   "start": 11.508,
+   "end": 14.611
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "night"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.15,
+     "pose": "run",
+     "expr": "scared",
+     "depth": 0.5
+    },
+    {
+     "id": "friend",
+     "x": 0.38,
+     "pose": "run",
+     "expr": "scared",
+     "depth": 0.6
+    },
+    {
+     "id": "boss",
+     "x": 0.62,
+     "pose": "idle",
+     "expr": "scared",
+     "depth": 0.6
+    },
+    {
+     "id": "scientist",
+     "x": 0.85,
+     "pose": "run",
+     "expr": "scared",
+     "depth": 0.5
+    }
+   ],
+   "fx": [
+    {
+     "type": "rain"
+    },
+    {
+     "type": "speedLines"
+    }
+   ],
+   "speaker": "narrator",
+   "start": 14.611,
+   "end": 17.023
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.15,
+     "pose": "idle",
+     "expr": "neutral",
+     "depth": 0.5
+    },
+    {
+     "id": "friend",
+     "x": 0.38,
+     "pose": "idle",
+     "expr": "neutral",
+     "depth": 0.6
+    },
+    {
+     "id": "boss",
+     "x": 0.62,
+     "pose": "idle",
+     "expr": "neutral",
+     "depth": 0.6
+    },
+    {
+     "id": "scientist",
+     "x": 0.85,
+     "pose": "idle",
+     "expr": "neutral",
+     "depth": 0.5
+    }
+   ],
+   "fx": [
+    {
+     "type": "snow"
+    },
+    {
+     "type": "vignette",
+     "color": "#1E3A6B"
+    }
+   ],
+   "speaker": "narrator",
+   "start": 17.023,
+   "end": 19.253
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.15,
+     "pose": "idle",
+     "expr": "neutral",
+     "depth": 0.5,
+     "enter": "none"
+    },
+    {
+     "id": "friend",
+     "x": 0.38,
+     "pose": "idle",
+     "expr": "neutral",
+     "depth": 0.6,
+     "enter": "none"
+    },
+    {
+     "id": "boss",
+     "x": 0.62,
+     "pose": "idle",
+     "expr": "neutral",
+     "depth": 0.6,
+     "enter": "none"
+    },
+    {
+     "id": "scientist",
+     "x": 0.85,
+     "pose": "idle",
+     "expr": "neutral",
+     "depth": 0.5,
+     "enter": "none"
+    }
+   ],
+   "fx": [
+    {
+     "type": "snow"
+    },
+    {
+     "type": "vignette",
+     "color": "#1E3A6B"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "sfx": [],
+   "speaker": "narrator",
+   "start": 19.253,
+   "end": 21.483
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0.5,
+     "pose": "throw",
+     "expr": "angry",
+     "scale": 1.8
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh"
+    }
+   ],
+   "speaker": "narrator",
+   "start": 21.483,
+   "end": 23.404
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0.5,
+     "pose": "throw",
+     "expr": "angry",
+     "scale": 1.8,
+     "enter": "none"
+    }
+   ],
+   "sfx": [],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "speaker": "narrator",
+   "start": 23.404,
+   "end": 25.324
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0.5,
+     "pose": "cheer",
+     "expr": "grin",
+     "scale": 1.9
+    }
+   ],
+   "camera": {
+    "zoom": 1.1,
+    "y": 0.6
+   },
+   "speaker": "boss",
+   "start": 25.324,
+   "end": 27.205
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0.5,
+     "pose": "cheer",
+     "expr": "grin",
+     "scale": 1.9,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.43,
+    "y": 0.55,
+    "x": 0.5,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "boss",
+   "start": 27.205,
+   "end": 29.085
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0.5,
+     "pose": "panic",
+     "expr": "scared",
+     "scale": 1.9
+    }
+   ],
+   "fx": [
+    {
+     "type": "snow"
+    },
+    {
+     "type": "vignette",
+     "color": "#1E3A6B"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "ding"
+    }
+   ],
+   "speaker": "narrator",
+   "start": 29.085,
+   "end": 30.793
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0.5,
+     "pose": "panic",
+     "expr": "scared",
+     "scale": 1.9,
+     "enter": "none"
+    }
+   ],
+   "fx": [
+    {
+     "type": "snow"
+    },
+    {
+     "type": "vignette",
+     "color": "#1E3A6B"
+    }
+   ],
+   "sfx": [],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "speaker": "narrator",
+   "start": 30.793,
+   "end": 32.5
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.3,
+     "pose": "point",
+     "expr": "scared",
+     "scale": 1.4
+    },
+    {
+     "id": "bit",
+     "x": 0.74,
+     "expr": "think",
+     "scale": 0.9
+    }
+   ],
+   "speaker": "hero",
+   "start": 32.5,
+   "end": 34.387
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "angry",
+     "scale": 1.7
+    }
+   ],
+   "fx": [
+    {
+     "type": "glow",
+     "x": 540,
+     "y": 900,
+     "r": 300
+    }
+   ],
+   "sfx": [
+    {
+     "type": "powerup"
+    }
+   ],
+   "speaker": "bit",
+   "start": 34.387,
+   "end": 35.914
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "angry",
+     "scale": 1.7,
+     "enter": "none"
+    }
+   ],
+   "fx": [
+    {
+     "type": "glow",
+     "x": 540,
+     "y": 900,
+     "r": 300
+    }
+   ],
+   "sfx": [],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "speaker": "bit",
+   "start": 35.914,
+   "end": 37.441
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "dim",
+     "scale": 1.4
+    }
+   ],
+   "fx": [
+    {
+     "type": "glow",
+     "x": 540,
+     "y": 1000,
+     "r": 260
+    }
+   ],
+   "speaker": "narrator",
+   "start": 37.441,
+   "end": 39.17
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "dim",
+     "scale": 1.4,
+     "enter": "none"
+    }
+   ],
+   "fx": [
+    {
+     "type": "glow",
+     "x": 540,
+     "y": 1000,
+     "r": 260
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "sfx": [],
+   "speaker": "narrator",
+   "start": 39.17,
+   "end": 40.899
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "dim",
+     "scale": 1.6
+    }
+   ],
+   "ui": {
+    "type": "counter",
+    "from": 35,
+    "to": 36,
+    "suffix": "\u00b0F",
+    "label": "GREENHOUSE"
+   },
+   "speaker": "bit",
+   "start": 40.899,
+   "end": 44.361
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "off",
+     "scale": 1.6
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "color": "#000000"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "powerdown"
+    },
+    {
+     "type": "hit",
+     "at": 0.6
+    }
+   ],
+   "speaker": "narrator",
+   "start": 44.361,
+   "end": 46.132
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "off",
+     "scale": 1.6,
+     "enter": "none"
+    }
+   ],
+   "fx": [
+    {
+     "type": "vignette",
+     "color": "#000000"
+    }
+   ],
+   "sfx": [],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "speaker": "narrator",
+   "start": 46.132,
+   "end": 47.904
+  }
+ ],
+ "endStart": 47.904,
+ "endText": "PART 8",
+ "endSub": "Follow \u2014 it drops in 2 days",
+ "partLabel": "PART 7/8"
+}
