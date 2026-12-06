@@ -1,0 +1,2919 @@
+{
+ "title": "What If Summer Never Came?",
+ "rubric": "what-if: disaster (real history)",
+ "mood": "wonder",
+ "seed": 8400,
+ "every": 2,
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO"
+ },
+ "finale": {
+  "text": "THE END",
+  "sub": "Follow for a new What if every day"
+ },
+ "parts": [
+  {
+   "title": "Snow in June",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "What if summer just... never *came*?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "shocked",
+        "scale": 1.4
+       }
+      ],
+      "fx": [
+       {
+        "type": "snow"
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "June sixth. School's out. Beach day *tomorrow*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "cheer",
+        "expr": "happy",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "cheer",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "cheer",
+        "expr": "happy",
+        "depth": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Forecast says sunny. Eighty degrees. Pack the *sunscreen*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "happy",
+        "scale": 1.7
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 70,
+       "to": 80,
+       "suffix": "°F",
+       "label": "FORECAST"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Jay wakes up the next morning. And *freezes*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "shocked",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Snow. In *June*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "snow"
+       }
+      ],
+      "sfx": [
+       {
+        "type": "hit"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "Bit. Is this a *prank*?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.3,
+        "pose": "point",
+        "expr": "shocked",
+        "scale": 1.4
+       },
+       {
+        "id": "bit",
+        "x": 0.74,
+        "expr": "shocked",
+        "scale": 0.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "snow"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Thirty-four degrees. No storm. No *reason*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "glitch",
+        "scale": 1.7
+       }
+      ],
+      "fx": [
+       {
+        "type": "snow"
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 80,
+       "to": 34,
+       "suffix": "°F",
+       "label": "JUNE 7, 8 A.M."
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "The town chat *explodes*.",
+     "shot": {
+      "set": {
+       "type": "phone",
+       "time": "night",
+       "screen": {
+        "title": "TOWN CHAT",
+        "sub": "312 members",
+        "clock": "21:14",
+        "msgs": [
+         {
+          "from": "them",
+          "name": "Dave",
+          "text": "SNOW?? IN JUNE??"
+         },
+         {
+          "from": "them",
+          "name": "Kim",
+          "text": "my roses are wearing hats"
+         }
+        ]
+       }
+      },
+      "cast": [],
+      "sfx": [
+       {
+        "type": "ding"
+       },
+       {
+        "type": "ding",
+        "at": 0.4
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Mayor Doyle posts *one* message.",
+     "shot": {
+      "set": {
+       "type": "phone",
+       "time": "night",
+       "screen": {
+        "title": "TOWN CHAT",
+        "sub": "312 members",
+        "clock": "21:14",
+        "msgs": [
+         {
+          "from": "them",
+          "name": "Mayor Doyle",
+          "text": "Beach festival is NOT cancelled."
+         }
+        ]
+       }
+      },
+      "cast": [],
+      "sfx": [
+       {
+        "type": "ding"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "friend",
+     "say": "He's going to the beach. In the *snow*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "facepalm",
+        "expr": "angry",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "snow"
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Grandpa Ezra looks out the window. Very *quiet*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "neutral",
+        "scale": 1.7
+       }
+      ],
+      "fx": [
+       {
+        "type": "snow"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Snow on June sixth. That's happened *before*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "shocked",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "kid",
+     "say": "When, Grandpa?",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "scared",
+        "scale": 1.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Eighteen sixteen. The year without a *summer*.",
+     "shot": {
+      "set": {
+       "type": "sky",
+       "time": "dusk"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "snow"
+       },
+       {
+        "type": "vignette",
+        "color": "#1E3A6B"
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "1816",
+       "sub": "THE YEAR WITHOUT A SUMMER",
+       "color": "#2F7BFF"
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part two.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "1816",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part two. Snow in June. Just like *1816*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "snow"
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "scientist",
+     "say": "June sixth, 1816. Snow in New York. Snow in *Maine*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "JUNE 6, 1816: SNOW"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "shocked",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Quebec got almost a foot of *it*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "neutral",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "snow"
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "QUEBEC, JUNE 1816",
+       "sub": "ALMOST A FOOT OF SNOW",
+       "color": "#2F7BFF"
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "People called it eighteen hundred and froze to *death*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "sad",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "kid",
+     "say": "But *why*?",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "scared",
+        "scale": 1.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Searching. Found it. A volcano. A year *earlier*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "think",
+        "scale": 1.7
+       }
+      ],
+      "sfx": [
+       {
+        "type": "tick"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Mount Tambora, Indonesia. April 1815.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "APRIL 1815: TAMBORA ERUPTS"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "shocked",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "The biggest eruption in recorded *history*.",
+     "shot": {
+      "set": {
+       "type": "sky",
+       "time": "red"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "vignette",
+        "color": "#3A1A00"
+       }
+      ],
+      "sfx": [
+       {
+        "type": "boom"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "People heard it twenty-six hundred kilometers *away*.",
+     "shot": {
+      "set": {
+       "type": "sky",
+       "time": "red"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "shocked",
+        "scale": 1.6
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 0,
+       "to": 2600,
+       "suffix": " KM",
+       "label": "HEARD THIS FAR AWAY"
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Tens of thousands of people on those islands *died*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "sad",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "vignette",
+        "color": "#000000"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "The room is *quiet*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "But Bit. There was no volcano *this* year.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "neutral",
+        "scale": 1.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "No. But there was one *last* year.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "smug",
+        "scale": 1.7
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Bit pulls up a headline everyone *forgot*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "LAST YEAR: EMPTY ISLAND VOLCANO ERUPTS"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "think",
+        "scale": 0.9
+       }
+      ],
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part three.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "The Sunshade",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part three. A volcano last year. Snow *this* June.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "snow"
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "narrator",
+     "say": "Mount Kela. An empty island. Nobody lives *there*.",
+     "shot": {
+      "set": {
+       "type": "sky",
+       "time": "red"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "vignette",
+        "color": "#3A1A00"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "It erupted last summer. It made the news for one *day*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "MOUNT KELA ERUPTS. NO ONE HURT."
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "neutral",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "One volcano. And the *whole* sky changes?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "shocked",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "snow"
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "It's not the blast. It's the *gas*.",
+     "shot": {
+      "set": {
+       "type": "sky",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "think",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "clouds",
+        "y": 500,
+        "color": "#8A8FA8"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "A cloud rises way up high. Above the *weather*.",
+     "shot": {
+      "set": {
+       "type": "sky",
+       "time": "dusk"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "clouds",
+        "y": 420,
+        "color": "#9AA0B8"
+       }
+      ],
+      "sfx": [
+       {
+        "type": "whoosh"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "It spreads around the world. Like a thin *sunshade*.",
+     "shot": {
+      "set": {
+       "type": "sky",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "clouds",
+        "y": 380,
+        "color": "#B8BCCB"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "In 1816, the whole world cooled less than one *degree*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "neutral",
+        "scale": 1.8
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "1816",
+       "sub": "WORLD: UNDER 1°C COOLER",
+       "color": "#2F7BFF"
+      }
+     }
+    },
+    {
+     "speaker": "friend",
+     "say": "Less than one degree? That's *nothing*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "neutral",
+        "scale": 1.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "One degree, on average. But some nights *froze*. Right when crops grow.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "sad",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "snow"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Meanwhile, at the beach, Mayor Doyle opens the *festival*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "cheer",
+        "expr": "happy",
+        "scale": 1.7
+       }
+      ],
+      "fx": [
+       {
+        "type": "snow"
+       }
+      ],
+      "sfx": [
+       {
+        "type": "ding"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Swimsuit. Over a *parka*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "smug",
+        "scale": 1.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "snow"
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "MAYOR'S OUTFIT",
+       "sub": "SWIMSUIT + PARKA",
+       "color": "#FF8A3D"
+      },
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "See? Summer is a *state of mind*!",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "cheer",
+        "expr": "grin",
+        "scale": 1.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "snow"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Then Nia gets a call. From her mom. On the *farm*.",
+     "shot": {
+      "set": {
+       "type": "phone",
+       "time": "night",
+       "screen": {
+        "title": "TOWN CHAT",
+        "sub": "312 members",
+        "clock": "21:14",
+        "msgs": [
+         {
+          "from": "them",
+          "name": "Mom",
+          "text": "Come home. The corn."
+         }
+        ]
+       }
+      },
+      "cast": [],
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part four.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "The Corn",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part four. A call from the farm. *The corn*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "snow"
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "narrator",
+     "say": "Nia's family farm. Rows of baby *corn*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "run",
+        "expr": "scared",
+        "scale": 1.4
+       }
+      ],
+      "fx": [
+       {
+        "type": "speedLines"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Every leaf is black. *Frozen* overnight.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "snow"
+       },
+       {
+        "type": "vignette",
+        "color": "#1E3A6B"
+       }
+      ],
+      "sfx": [
+       {
+        "type": "hit"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "friend",
+     "say": "We planted these in *May*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "sit",
+        "expr": "sad",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "That's what 1816 really *was*. Not the snow. The *food*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "sad",
+        "scale": 1.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Crops failed. Food got *expensive*. People went hungry.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1816: CROPS FAIL"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "sad",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "A week later, the grocery store looks like *this*.",
+     "shot": {
+      "set": {
+       "type": "store"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "sad",
+        "scale": 1.4
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "PRODUCE",
+       "sub": "SOLD OUT",
+       "color": "#FF4A3D"
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Tomatoes cost six dollars. *Each*.",
+     "shot": {
+      "set": {
+       "type": "store"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "shocked",
+        "scale": 1.7
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 1,
+       "to": 6,
+       "prefix": "$",
+       "label": "ONE TOMATO"
+      }
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "Then we grow food where it's *warm*. Inside.",
+     "shot": {
+      "set": {
+       "type": "store"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "A greenhouse. For a whole *town*?",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "think",
+        "scale": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "The old gym has a glass *roof*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "grin",
+        "scale": 1.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Grandpa Ezra opens an old metal box. *Seeds*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "sit",
+        "expr": "happy",
+        "scale": 1.6
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "My father kept these. For a bad *year*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "happy",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Then the town's gas pumps go *dry*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "snow"
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "GAS STATION",
+       "sub": "EMPTY",
+       "color": "#FF4A3D"
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part five.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "No Horses",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part five. No crops. No gas. A box of *seeds*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "snow"
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "narrator",
+     "say": "No gas means no trucks. No trucks means no *glass*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "facepalm",
+        "expr": "sad",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "snow"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "1816 had the same problem. With *horses*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1816: OATS TOO EXPENSIVE"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "think",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Oats got so expensive, people couldn't feed their *horses*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "sad",
+        "scale": 1.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "In 1817, a German inventor, Karl Drais, built a machine with no *horse*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "grin",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "kid",
+     "say": "What was *it*?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "happy",
+        "scale": 1.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Two wheels. No pedals. You pushed with your *feet*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "run",
+        "expr": "grin",
+        "scale": 1.6
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "1817",
+       "sub": "THE FIRST BICYCLE",
+       "color": "#2FBF71"
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Some historians think the cold year may have *helped* invent it.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "happy",
+        "scale": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "Then we use *bikes*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "cheer",
+        "expr": "grin",
+        "scale": 1.9
+       }
+      ],
+      "sfx": [
+       {
+        "type": "powerup"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "The whole town hauls glass. By *bike*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.3,
+        "pose": "run",
+        "expr": "happy",
+        "scale": 1.2
+       },
+       {
+        "id": "friend",
+        "x": 0.6,
+        "pose": "run",
+        "expr": "happy",
+        "scale": 1.2
+       }
+      ],
+      "fx": [
+       {
+        "type": "snow"
+       },
+       {
+        "type": "speedLines"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Mayor Doyle joins. On a *tricycle*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "run",
+        "expr": "grin",
+        "scale": 1.7
+       }
+      ],
+      "fx": [
+       {
+        "type": "snow"
+       }
+      ],
+      "sfx": [
+       {
+        "type": "ding"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "It's very *stable*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "smug",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Then the sky goes dark. And it starts to *pour*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "rain"
+       },
+       {
+        "type": "vignette",
+        "color": "#000000"
+       }
+      ],
+      "camera": {
+       "zoom": 1.05,
+       "y": 0.55,
+       "shake": 0.6
+      },
+      "sfx": [
+       {
+        "type": "boom"
+       },
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part six.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "Ghost Stories",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part six. A cold storm. Everyone *stuck* inside.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "rain"
+       },
+       {
+        "type": "vignette",
+        "color": "#000000"
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "narrator",
+     "say": "Three days of rain. Nobody can work on the *greenhouse*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "rain"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "kid",
+     "say": "This is the most *boring* summer ever.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "sit",
+        "expr": "sad",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Funny. That's exactly what some *writers* said. In 1816.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "sit",
+        "expr": "grin",
+        "scale": 1.6
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Mary Shelley. Stuck in a house on Lake *Geneva*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1816: LAKE GENEVA"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "think",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Cold. Rainy. So Lord Byron said: let's write ghost *stories*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "grin",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "glow",
+        "x": 540,
+        "y": 1250,
+        "r": 90
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Mary's story became *Frankenstein*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "happy",
+        "scale": 1.8
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "1816",
+       "sub": "FRANKENSTEIN IS BORN",
+       "color": "#2FBF71"
+      },
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "kid",
+     "say": "A *monster* story? Because of a volcano?",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "shocked",
+        "scale": 1.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "Okay. Ghost story contest. *Now*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "grin",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "glow",
+        "x": 540,
+        "y": 1250,
+        "r": 90
+       }
+      ],
+      "sfx": [
+       {
+        "type": "ding"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Nia's story has a *haunted* tractor.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "grin",
+        "scale": 1.7
+       }
+      ],
+      "fx": [
+       {
+        "type": "glow",
+        "x": 540,
+        "y": 1250,
+        "r": 90
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "The mayor's story is about a beach. In *snow*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "happy",
+        "scale": 1.7
+       }
+      ],
+      "fx": [
+       {
+        "type": "glow",
+        "x": 540,
+        "y": 1250,
+        "r": 90
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Milo's story is about a robot that *feels* cold.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.35,
+        "pose": "point",
+        "expr": "neutral",
+        "scale": 1.3
+       },
+       {
+        "id": "bit",
+        "x": 0.7,
+        "expr": "sad",
+        "scale": 0.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "glow",
+        "x": 540,
+        "y": 1250,
+        "r": 90
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "That's... actually about *me*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "sad",
+        "scale": 1.7
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Then a crash. From the gym. The glass *roof*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "rain"
+       },
+       {
+        "type": "vignette",
+        "color": "#000000"
+       },
+       {
+        "type": "glitch"
+       }
+      ],
+      "camera": {
+       "zoom": 1.05,
+       "y": 0.55,
+       "shake": 0.6
+      },
+      "sfx": [
+       {
+        "type": "hit"
+       },
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part seven.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "The Coldest Night",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part seven. A crash. In the *greenhouse*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "rain"
+       },
+       {
+        "type": "vignette",
+        "color": "#000000"
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "narrator",
+     "say": "A branch. Through the glass. Freezing air pours *in*.",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "snow"
+       },
+       {
+        "type": "vignette",
+        "color": "#1E3A6B"
+       }
+      ],
+      "camera": {
+       "zoom": 1.05,
+       "y": 0.55,
+       "shake": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "friend",
+     "say": "The seedlings! If they freeze tonight, it's *over*.",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "panic",
+        "expr": "scared",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Inside: forty degrees. Dropping.",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "shocked",
+        "scale": 1.7
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 40,
+       "to": 35,
+       "suffix": "°F",
+       "label": "GREENHOUSE"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "The whole town runs to the *gym*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "run",
+        "expr": "scared",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "run",
+        "expr": "scared",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "scared",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "run",
+        "expr": "scared",
+        "depth": 0.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "rain"
+       },
+       {
+        "type": "speedLines"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Jackets. Blankets. Anything that keeps out the *wind*.",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "idle",
+        "expr": "neutral",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "idle",
+        "expr": "neutral",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "neutral",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "idle",
+        "expr": "neutral",
+        "depth": 0.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "snow"
+       },
+       {
+        "type": "vignette",
+        "color": "#1E3A6B"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Mayor Doyle pulls off his parka. Over the *hole*.",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "throw",
+        "expr": "angry",
+        "scale": 1.8
+       }
+      ],
+      "sfx": [
+       {
+        "type": "whoosh"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "Summer is a state of mind. I'll be *fine*.",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "cheer",
+        "expr": "grin",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "He is *not* fine. He is in a swimsuit.",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "panic",
+        "expr": "scared",
+        "scale": 1.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "snow"
+       },
+       {
+        "type": "vignette",
+        "color": "#1E3A6B"
+       }
+      ],
+      "sfx": [
+       {
+        "type": "ding"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "Bit. Can you make *heat*?",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.3,
+        "pose": "point",
+        "expr": "scared",
+        "scale": 1.4
+       },
+       {
+        "id": "bit",
+        "x": 0.74,
+        "expr": "think",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Every chip at full power. I'll run *hot*.",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "angry",
+        "scale": 1.7
+       }
+      ],
+      "fx": [
+       {
+        "type": "glow",
+        "x": 540,
+        "y": 900,
+        "r": 300
+       }
+      ],
+      "sfx": [
+       {
+        "type": "powerup"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "All night, Bit hums. Like a tiny *heater*.",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "dim",
+        "scale": 1.4
+       }
+      ],
+      "fx": [
+       {
+        "type": "glow",
+        "x": 540,
+        "y": 1000,
+        "r": 260
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Thirty-six. Thirty-five. *Holding*.",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "dim",
+        "scale": 1.6
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 35,
+       "to": 36,
+       "suffix": "°F",
+       "label": "GREENHOUSE"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "At dawn, Bit's eyes flicker. And go *dark*.",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "off",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "vignette",
+        "color": "#000000"
+       }
+      ],
+      "sfx": [
+       {
+        "type": "powerdown"
+       },
+       {
+        "type": "hit",
+        "at": 0.6
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss the finale.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "A Real June",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Final part. The seedlings lived. But Bit went *dark*.",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "off",
+        "scale": 1.6
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "hero",
+     "say": "Bit? *Bit*!",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "panic",
+        "expr": "scared",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Milo puts the robot by the window. In the first *sun* in weeks.",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "sad",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "glow",
+        "x": 540,
+        "y": 700,
+        "r": 300
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "A beep. Then *two*.",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "dim",
+        "scale": 1.6
+       }
+      ],
+      "sfx": [
+       {
+        "type": "ding"
+       },
+       {
+        "type": "ding",
+        "at": 0.4
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "I was just *resting*. Overheating is hard work.",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "smug",
+        "scale": 1.7
+       }
+      ],
+      "sfx": [
+       {
+        "type": "powerup"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Every seedling *survived*.",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "cheer",
+        "expr": "grin",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "cheer",
+        "expr": "grin",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "grin",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "cheer",
+        "expr": "grin",
+        "depth": 0.5
+       }
+      ],
+      "sfx": [
+       {
+        "type": "ding"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "All summer, the gym grows tomatoes. Beans. *Corn*.",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "cheer",
+        "expr": "happy",
+        "scale": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "1816 ended. 1817 got better. And so will *we*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "happy",
+        "scale": 1.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "And one year later, the sky is *clear*.",
+     "shot": {
+      "set": {
+       "type": "sky",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "glow",
+        "x": 760,
+        "y": 300,
+        "r": 260
+       }
+      ],
+      "sfx": [
+       {
+        "type": "powerup"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Eighty-five degrees. A *real* June.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "cheer",
+        "expr": "grin",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "cheer",
+        "expr": "grin",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "grin",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "cheer",
+        "expr": "grin",
+        "depth": 0.5
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 60,
+       "to": 85,
+       "suffix": "°F",
+       "label": "JUNE 6, NEXT YEAR"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "The beach festival. With actual *sun*.",
+     "shot": {
+      "set": {
+       "type": "harbor",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.3,
+        "pose": "cheer",
+        "expr": "grin",
+        "scale": 1.3
+       },
+       {
+        "id": "friend",
+        "x": 0.6,
+        "pose": "cheer",
+        "expr": "happy",
+        "scale": 1.3
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Mayor Doyle arrives. Swimsuit. And... a *parka*.",
+     "shot": {
+      "set": {
+       "type": "harbor",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "wave",
+        "expr": "smug",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      },
+      "sfx": [
+       {
+        "type": "ding"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "Just in *case*.",
+     "shot": {
+      "set": {
+       "type": "harbor",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "grin",
+        "scale": 1.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "My new rule. When a volcano makes the news, *buy seeds*.",
+     "shot": {
+      "set": {
+       "type": "harbor",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "smug",
+        "scale": 1.7
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "BIT'S NEW RULE",
+       "sub": "VOLCANO IN THE NEWS? BUY SEEDS.",
+       "color": "#2F7BFF"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow for a new What if every day.",
+     "end": true
+    }
+   ]
+  }
+ ]
+}
