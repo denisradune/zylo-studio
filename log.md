@@ -124,3 +124,7 @@
 | 120 | 2026-12-06 | What If a Tank Was Painted to Hide Leaks? 🍯 Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/Mh7YD21CoB8 |
 | 121 | 2026-12-06 | What If Your Town Had to Use Candles? 🌑 Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/yp-ssZw9Qgw |
 | 122 | 2026-12-05 | Gift for Someone Who Has Everything? Ask AI This #shorts | tips: AI (prompting) (part1) | original fiction | https://youtube.com/shorts/5X9Fj7t538s |
+| 123 | 2026-12-06 | What If It Snowed in June? ❄️ Part 1 #shorts | what-if: disaster (real history) (part1) | sources.md | https://youtube.com/shorts/hh2yCkJm5Wg |
+| 124 | 2026-12-08 | What If Syrup Moved at 35 MPH? 🍯 Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/0qJWkFlrV3U |
+| 125 | 2026-12-08 | What If a Volcano Stole Summer? ❄️ Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/D-xw3bLMI-o |
+| 126 | 2026-12-08 | What If the Darkness Was Smoke? 🌑 Part 4 #shorts | what-if: disaster (real history) (part4) | sources.md | https://youtube.com/shorts/jMSnSsAIJi0 |
