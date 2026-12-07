@@ -128,3 +128,4 @@
 | 124 | 2026-12-08 | What If Syrup Moved at 35 MPH? 🍯 Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/0qJWkFlrV3U |
 | 125 | 2026-12-08 | What If a Volcano Stole Summer? ❄️ Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/D-xw3bLMI-o |
 | 126 | 2026-12-08 | What If the Darkness Was Smoke? 🌑 Part 4 #shorts | what-if: disaster (real history) (part4) | sources.md | https://youtube.com/shorts/jMSnSsAIJi0 |
+| 127 | 2026-12-07 | AI Wrote a Cringe Christmas Card? Fix It Like This #shorts | tips: AI (prompting) (part1) | original fiction | https://youtube.com/shorts/wgX3FAwLFss |
