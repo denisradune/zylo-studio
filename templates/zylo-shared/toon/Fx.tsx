@@ -35,7 +35,10 @@ export type FxSpec =
   | { type: 'tank'; x?: number; scale?: number; label?: string; streaks?: boolean; painted?: boolean; bulge?: number; burst?: boolean; back?: boolean }
   /** Brown syrup over the bottom of the frame up to `level` (y). `wave` = a tall wave sweeps in from the left
    *  during the shot; `rise` = seconds to rise from the bottom; `color` override. */
-  | { type: 'flood'; level?: number; wave?: boolean; rise?: number; color?: string; back?: boolean };
+  | { type: 'flood'; level?: number; wave?: boolean; rise?: number; color?: string; back?: boolean }
+  /** A pine forest on the ground line. `fallen` = every tree knocked flat, pointing away from `center` (x);
+   *  trees within `poles` px of the center stand stripped like telegraph poles. `burnt` darkens it. */
+  | { type: 'forest'; fallen?: boolean; center?: number; poles?: number; burnt?: boolean; y?: number; back?: boolean };
 
 /** Camera shake offset for a shot that contains an impact (or `shake: true`). */
 export const shakeAt = (t: number, fps: number, startSec: number, strength = 1) => {
@@ -377,6 +380,42 @@ export const FxLayer: React.FC<{ fx: FxSpec[]; f: number; fps: number; layer?: '
                   <path d={`M -300 ${r - 560} C -150 ${r - 700}, 60 ${r - 740}, 160 ${r - 640}`} stroke="#8A4A1C" strokeWidth={20} fill="none" strokeLinecap="round" opacity={0.8} />
                 </g>
               )}
+            </g>
+          );
+        }
+        case 'forest': {
+          const base = e.y ?? FLOOR_Y;
+          const cxf = e.center ?? 540;
+          const green = e.burnt ? '#3B3A2E' : '#2E7D3A';
+          const dark = e.burnt ? '#24231C' : '#1F5A29';
+          const trunk = e.burnt ? '#2A1E14' : '#6B4426';
+          return (
+            <g key={i}>
+              {Array.from({ length: 14 }).map((_, k) => {
+                const x = -40 + k * 85 + rnd(k + 3) * 30;
+                const h = 260 + rnd(k + 17) * 140;
+                const near = Math.abs(x - cxf) < (e.poles ?? 0);
+                if (e.fallen && !near) {
+                  const dir = x < cxf ? -1 : 1;
+                  return (
+                    <g key={k} transform={`translate(${x} ${base - 10}) rotate(${dir * (84 + rnd(k) * 8)})`}>
+                      <rect x={-9} y={-h} width={18} height={h} fill={trunk} stroke={INK} strokeWidth={4} />
+                      {[0.15, 0.35, 0.55].map((q, j) => <line key={j} x1={0} y1={-h * (1 - q)} x2={dir * -30} y2={-h * (1 - q) + 30} stroke={trunk} strokeWidth={6} />)}
+                    </g>
+                  );
+                }
+                if (e.fallen && near) {
+                  return <rect key={k} x={x - 9} y={base - h} width={18} height={h} fill={trunk} stroke={INK} strokeWidth={4} />;
+                }
+                const sway = Math.sin(f / 20 + k) * 2;
+                return (
+                  <g key={k} transform={`translate(${x} ${base}) rotate(${sway})`}>
+                    <rect x={-10} y={-60} width={20} height={60} fill={trunk} stroke={INK} strokeWidth={4} />
+                    <path d={`M 0 ${-h} L ${-70} ${-60} L 70 -60 Z`} fill={k % 2 ? green : dark} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+                    <path d={`M 0 ${-h} L ${-50} ${-h * 0.55} L 50 ${-h * 0.55} Z`} fill={k % 2 ? dark : green} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+                  </g>
+                );
+              })}
             </g>
           );
         }
