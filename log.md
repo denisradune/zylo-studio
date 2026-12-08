@@ -129,3 +129,8 @@
 | 125 | 2026-12-08 | What If a Volcano Stole Summer? ❄️ Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/D-xw3bLMI-o |
 | 126 | 2026-12-08 | What If the Darkness Was Smoke? 🌑 Part 4 #shorts | what-if: disaster (real history) (part4) | sources.md | https://youtube.com/shorts/jMSnSsAIJi0 |
 | 127 | 2026-12-07 | AI Wrote a Cringe Christmas Card? Fix It Like This #shorts | tips: AI (prompting) (part1) | original fiction | https://youtube.com/shorts/wgX3FAwLFss |
+| 128 | 2026-12-08 | What If the Sky Exploded Over Your Town? ☄️ Part 1 #shorts | what-if: disaster (real history) (part1) | sources.md | https://youtube.com/shorts/OGKtoKxbYx0 |
+| 129 | 2026-12-10 | What If Two Million Gallons Broke Loose? 🍯 Part 4 #shorts | what-if: disaster (real history) (part4) | sources.md | https://youtube.com/shorts/Li0-frE6Ueg |
+| 130 | 2026-12-10 | What If One Degree Changed Everything? ❄️ Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/HB0Uhb5GAe0 |
+| 131 | 2026-12-10 | What If 80 Million Trees Fell at Once? ☄️ Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/SNaa7FnmkAM |
+| 132 | 2026-12-10 | What If a Fire 500 Miles Away Hid the Sun? 🌑 Part 5 #shorts | what-if: disaster (real history) (part5) | sources.md | https://youtube.com/shorts/dlfOpgF6VIM |
