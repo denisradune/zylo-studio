@@ -1,0 +1,1389 @@
+{
+ "voiceover": "audio/voiceover.mp3",
+ "voiceoverSeconds": 51.167,
+ "tailSeconds": 0.8,
+ "words": [
+  {
+   "text": "Final",
+   "startMs": 164,
+   "endMs": 634,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "part.",
+   "startMs": 634,
+   "endMs": 1231,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "The",
+   "startMs": 1700,
+   "endMs": 1780,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "mayor's",
+   "startMs": 1780,
+   "endMs": 2300,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "phone",
+   "startMs": 2300,
+   "endMs": 2690,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "rings.",
+   "startMs": 2690,
+   "endMs": 3215,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "It's",
+   "startMs": 3556,
+   "endMs": 3796,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "NASA.",
+   "startMs": 3796,
+   "endMs": 4473,
+   "line": 0,
+   "emph": true
+  },
+  {
+   "text": "They",
+   "startMs": 4795,
+   "endMs": 4995,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "want",
+   "startMs": 4995,
+   "endMs": 5335,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 5335,
+   "endMs": 5485,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "dust.",
+   "startMs": 5485,
+   "endMs": 6032,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "And",
+   "startMs": 6395,
+   "endMs": 6595,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "Milo's",
+   "startMs": 6595,
+   "endMs": 7115,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "map.",
+   "startMs": 7115,
+   "endMs": 7653,
+   "line": 1,
+   "emph": true
+  },
+  {
+   "text": "Milo...",
+   "startMs": 7953,
+   "endMs": 8828,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "drew",
+   "startMs": 9129,
+   "endMs": 9439,
+   "line": 2,
+   "emph": true
+  },
+  {
+   "text": "a",
+   "startMs": 9439,
+   "endMs": 9609,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "map?",
+   "startMs": 9609,
+   "endMs": 10175,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "Of",
+   "startMs": 10456,
+   "endMs": 10586,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 10586,
+   "endMs": 10696,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "center.",
+   "startMs": 10696,
+   "endMs": 11288,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "With",
+   "startMs": 11632,
+   "endMs": 11772,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 11772,
+   "endMs": 11852,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "poles.",
+   "startMs": 11852,
+   "endMs": 12528,
+   "line": 3,
+   "emph": true
+  },
+  {
+   "text": "And",
+   "startMs": 12831,
+   "endMs": 12991,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "Jay",
+   "startMs": 12991,
+   "endMs": 13381,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "finally",
+   "startMs": 13381,
+   "endMs": 13851,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "asks",
+   "startMs": 13851,
+   "endMs": 14231,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "his",
+   "startMs": 14231,
+   "endMs": 14471,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "question.",
+   "startMs": 14471,
+   "endMs": 15049,
+   "line": 4,
+   "emph": true
+  },
+  {
+   "text": "Can",
+   "startMs": 15328,
+   "endMs": 15398,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "you",
+   "startMs": 15398,
+   "endMs": 15568,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "stop",
+   "startMs": 15568,
+   "endMs": 15758,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 15758,
+   "endMs": 15878,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "space",
+   "startMs": 15878,
+   "endMs": 16178,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "rock",
+   "startMs": 16178,
+   "endMs": 16498,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "before",
+   "startMs": 16498,
+   "endMs": 16858,
+   "line": 5,
+   "emph": true
+  },
+  {
+   "text": "it",
+   "startMs": 16858,
+   "endMs": 16918,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "hits?",
+   "startMs": 16908,
+   "endMs": 17291,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "Real",
+   "startMs": 17593,
+   "endMs": 17943,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "answer.",
+   "startMs": 17943,
+   "endMs": 18532,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "In",
+   "startMs": 18833,
+   "endMs": 18993,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "2022,",
+   "startMs": 18993,
+   "endMs": 20453,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "NASA",
+   "startMs": 20453,
+   "endMs": 20913,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "crashed",
+   "startMs": 20913,
+   "endMs": 21253,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 21253,
+   "endMs": 21313,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "spacecraft",
+   "startMs": 21273,
+   "endMs": 21893,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "into",
+   "startMs": 21893,
+   "endMs": 22113,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "an",
+   "startMs": 22113,
+   "endMs": 22193,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "asteroid.",
+   "startMs": 22193,
+   "endMs": 22887,
+   "line": 6,
+   "emph": true
+  },
+  {
+   "text": "On",
+   "startMs": 23191,
+   "endMs": 23391,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "purpose.",
+   "startMs": 23391,
+   "endMs": 24065,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "The",
+   "startMs": 24344,
+   "endMs": 24444,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "mission",
+   "startMs": 24444,
+   "endMs": 24804,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "was",
+   "startMs": 24804,
+   "endMs": 24994,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "called",
+   "startMs": 24994,
+   "endMs": 25304,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "DART.",
+   "startMs": 25304,
+   "endMs": 25816,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "And",
+   "startMs": 26160,
+   "endMs": 26370,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "it",
+   "startMs": 26370,
+   "endMs": 26500,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "worked.",
+   "startMs": 26500,
+   "endMs": 27099,
+   "line": 7,
+   "emph": true
+  },
+  {
+   "text": "The",
+   "startMs": 27399,
+   "endMs": 27559,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "asteroid's",
+   "startMs": 27559,
+   "endMs": 28099,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "orbit",
+   "startMs": 28099,
+   "endMs": 28499,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "got",
+   "startMs": 28499,
+   "endMs": 28689,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "shorter.",
+   "startMs": 28689,
+   "endMs": 29297,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "By",
+   "startMs": 29641,
+   "endMs": 29921,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "thirty-two",
+   "startMs": 29921,
+   "endMs": 30451,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "minutes.",
+   "startMs": 30451,
+   "endMs": 30964,
+   "line": 8,
+   "emph": true
+  },
+  {
+   "text": "So",
+   "startMs": 31264,
+   "endMs": 31424,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "we",
+   "startMs": 31424,
+   "endMs": 31534,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "can",
+   "startMs": 31534,
+   "endMs": 31704,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "nudge",
+   "startMs": 31704,
+   "endMs": 31954,
+   "line": 9,
+   "emph": true
+  },
+  {
+   "text": "them",
+   "startMs": 31954,
+   "endMs": 32094,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "now?",
+   "startMs": 32094,
+   "endMs": 32501,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "We",
+   "startMs": 32761,
+   "endMs": 32941,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "can",
+   "startMs": 32941,
+   "endMs": 33111,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "start",
+   "startMs": 33111,
+   "endMs": 33501,
+   "line": 10,
+   "emph": true
+  },
+  {
+   "text": "to.",
+   "startMs": 33501,
+   "endMs": 33913,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "And",
+   "startMs": 34236,
+   "endMs": 34376,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "it",
+   "startMs": 34376,
+   "endMs": 34466,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "starts",
+   "startMs": 34466,
+   "endMs": 34886,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "with",
+   "startMs": 34886,
+   "endMs": 35056,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "people",
+   "startMs": 35056,
+   "endMs": 35376,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "who",
+   "startMs": 35376,
+   "endMs": 35526,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "look.",
+   "startMs": 35526,
+   "endMs": 35921,
+   "line": 10,
+   "emph": true
+  },
+  {
+   "text": "June",
+   "startMs": 36245,
+   "endMs": 36615,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "thirtieth",
+   "startMs": 36615,
+   "endMs": 37075,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "is",
+   "startMs": 37075,
+   "endMs": 37315,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "Asteroid",
+   "startMs": 37315,
+   "endMs": 37885,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "Day",
+   "startMs": 37885,
+   "endMs": 38125,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "now.",
+   "startMs": 38125,
+   "endMs": 39083,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "Because",
+   "startMs": 39405,
+   "endMs": 39755,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "of",
+   "startMs": 39755,
+   "endMs": 39935,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "Tunguska.",
+   "startMs": 39935,
+   "endMs": 41176,
+   "line": 11,
+   "emph": true
+  },
+  {
+   "text": "Milo's",
+   "startMs": 41479,
+   "endMs": 41919,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "jar",
+   "startMs": 41919,
+   "endMs": 42319,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "goes",
+   "startMs": 42319,
+   "endMs": 42709,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "on",
+   "startMs": 42709,
+   "endMs": 42949,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 42949,
+   "endMs": 43009,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "town",
+   "startMs": 42979,
+   "endMs": 43309,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "hall",
+   "startMs": 43309,
+   "endMs": 43649,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "shelf.",
+   "startMs": 43649,
+   "endMs": 43975,
+   "line": 12,
+   "emph": true
+  },
+  {
+   "text": "Labeled.",
+   "startMs": 44401,
+   "endMs": 45127,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "My",
+   "startMs": 45448,
+   "endMs": 45718,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "new",
+   "startMs": 45718,
+   "endMs": 45918,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "rule.",
+   "startMs": 45918,
+   "endMs": 46408,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "If",
+   "startMs": 46731,
+   "endMs": 46891,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 46891,
+   "endMs": 47011,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "sky",
+   "startMs": 47011,
+   "endMs": 47321,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "makes",
+   "startMs": 47321,
+   "endMs": 47531,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 47531,
+   "endMs": 47651,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "second",
+   "startMs": 47651,
+   "endMs": 47981,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "sun,",
+   "startMs": 47981,
+   "endMs": 48331,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "duck.",
+   "startMs": 48331,
+   "endMs": 48757,
+   "line": 13,
+   "emph": true
+  },
+  {
+   "text": "Follow",
+   "startMs": 49103,
+   "endMs": 49463,
+   "line": 14,
+   "emph": false
+  },
+  {
+   "text": "for",
+   "startMs": 49463,
+   "endMs": 49693,
+   "line": 14,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 49693,
+   "endMs": 49813,
+   "line": 14,
+   "emph": false
+  },
+  {
+   "text": "new",
+   "startMs": 49813,
+   "endMs": 50113,
+   "line": 14,
+   "emph": false
+  },
+  {
+   "text": "What",
+   "startMs": 50113,
+   "endMs": 50263,
+   "line": 14,
+   "emph": false
+  },
+  {
+   "text": "if",
+   "startMs": 50263,
+   "endMs": 50453,
+   "line": 14,
+   "emph": false
+  },
+  {
+   "text": "every",
+   "startMs": 50453,
+   "endMs": 50743,
+   "line": 14,
+   "emph": false
+  },
+  {
+   "text": "day.",
+   "startMs": 50743,
+   "endMs": 51129,
+   "line": 14,
+   "emph": false
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "start": 0.1,
+   "end": 4.532
+  },
+  {
+   "speaker": "narrator",
+   "start": 4.752,
+   "end": 7.733
+  },
+  {
+   "speaker": "boss",
+   "start": 7.953,
+   "end": 10.236
+  },
+  {
+   "speaker": "kid",
+   "start": 10.456,
+   "end": 12.568
+  },
+  {
+   "speaker": "narrator",
+   "start": 12.788,
+   "end": 15.108
+  },
+  {
+   "speaker": "hero",
+   "start": 15.328,
+   "end": 17.373
+  },
+  {
+   "speaker": "bit",
+   "start": 17.593,
+   "end": 24.124
+  },
+  {
+   "speaker": "bit",
+   "start": 24.344,
+   "end": 27.157
+  },
+  {
+   "speaker": "bit",
+   "start": 27.377,
+   "end": 31.023
+  },
+  {
+   "speaker": "friend",
+   "start": 31.243,
+   "end": 32.541
+  },
+  {
+   "speaker": "bit",
+   "start": 32.761,
+   "end": 35.961
+  },
+  {
+   "speaker": "scientist",
+   "start": 36.181,
+   "end": 41.216
+  },
+  {
+   "speaker": "narrator",
+   "start": 41.436,
+   "end": 45.185
+  },
+  {
+   "speaker": "bit",
+   "start": 45.405,
+   "end": 48.797
+  },
+  {
+   "speaker": "narrator",
+   "start": 49.017,
+   "end": 51.167
+  }
+ ],
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO"
+ },
+ "music": "audio/music.mp3",
+ "musicVolume": 0.15,
+ "shots": [
+  {
+   "set": {
+    "type": "phone",
+    "time": "night",
+    "screen": {
+     "kind": "lock",
+     "clock": "06:12",
+     "sub": "Tuesday",
+     "notes": [
+      {
+       "app": "UNKNOWN",
+       "text": "NASA Planetary Defense is calling"
+      }
+     ]
+    }
+   },
+   "cast": [],
+   "speaker": "narrator",
+   "start": 0.0,
+   "end": 2.346
+  },
+  {
+   "set": {
+    "type": "phone",
+    "time": "night",
+    "screen": {
+     "kind": "lock",
+     "clock": "06:12",
+     "sub": "Tuesday",
+     "notes": [
+      {
+       "app": "UNKNOWN",
+       "text": "NASA Planetary Defense is calling"
+      }
+     ]
+    }
+   },
+   "cast": [],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "narrator",
+   "start": 2.346,
+   "end": 4.692
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0.5,
+     "pose": "phone",
+     "expr": "shocked",
+     "scale": 1.8
+    }
+   ],
+   "speaker": "narrator",
+   "start": 4.692,
+   "end": 6.293
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0.5,
+     "pose": "phone",
+     "expr": "shocked",
+     "scale": 1.8,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "narrator",
+   "start": 6.293,
+   "end": 7.893
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0.5,
+     "pose": "shrug",
+     "expr": "shocked",
+     "scale": 1.9
+    }
+   ],
+   "camera": {
+    "zoom": 1.1,
+    "y": 0.6
+   },
+   "speaker": "boss",
+   "start": 7.893,
+   "end": 10.396
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.5,
+     "pose": "point",
+     "expr": "smug",
+     "scale": 1.9
+    }
+   ],
+   "ui": {
+    "type": "card",
+    "text": "MILO'S MAP",
+    "sub": "GROUND ZERO, MARKED X",
+    "color": "#2FBF71"
+   },
+   "speaker": "kid",
+   "start": 10.396,
+   "end": 12.728
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "phone",
+     "expr": "neutral",
+     "scale": 1.8
+    }
+   ],
+   "speaker": "narrator",
+   "start": 12.728,
+   "end": 15.268
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "phone",
+     "expr": "neutral",
+     "scale": 1.9
+    }
+   ],
+   "camera": {
+    "zoom": 1.1,
+    "y": 0.6
+   },
+   "speaker": "hero",
+   "start": 15.268,
+   "end": 17.533
+  },
+  {
+   "set": {
+    "type": "space"
+   },
+   "cast": [],
+   "fx": [
+    {
+     "type": "meteor",
+     "x": 700,
+     "y": 600,
+     "hitAt": 1.6
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh"
+    }
+   ],
+   "speaker": "bit",
+   "start": 17.533,
+   "end": 20.909
+  },
+  {
+   "set": {
+    "type": "space"
+   },
+   "cast": [],
+   "fx": [],
+   "sfx": [],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "speaker": "bit",
+   "start": 20.909,
+   "end": 24.284
+  },
+  {
+   "set": {
+    "type": "news",
+    "headline": "2022: NASA'S DART HITS ASTEROID"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.8,
+     "expr": "happy",
+     "scale": 0.9
+    }
+   ],
+   "sfx": [
+    {
+     "type": "powerup"
+    }
+   ],
+   "speaker": "bit",
+   "start": 24.284,
+   "end": 25.8
+  },
+  {
+   "set": {
+    "type": "news",
+    "headline": "2022: NASA'S DART HITS ASTEROID"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.8,
+     "expr": "happy",
+     "scale": 0.9,
+     "enter": "none"
+    }
+   ],
+   "sfx": [],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.8,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "speaker": "bit",
+   "start": 25.8,
+   "end": 27.317
+  },
+  {
+   "set": {
+    "type": "space"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "smug",
+     "scale": 1.6
+    }
+   ],
+   "ui": {
+    "type": "counter",
+    "from": 0,
+    "to": 32,
+    "suffix": " MIN",
+    "label": "ORBIT CHANGED BY"
+   },
+   "speaker": "bit",
+   "start": 27.317,
+   "end": 31.183
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "friend",
+     "x": 0.5,
+     "pose": "cheer",
+     "expr": "grin",
+     "scale": 1.8
+    }
+   ],
+   "speaker": "friend",
+   "start": 31.183,
+   "end": 32.701
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "happy",
+     "scale": 1.7
+    }
+   ],
+   "speaker": "bit",
+   "start": 32.701,
+   "end": 34.411
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "happy",
+     "scale": 1.7,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "bit",
+   "start": 34.411,
+   "end": 36.121
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "pose": "point",
+     "expr": "happy",
+     "scale": 1.8
+    }
+   ],
+   "ui": {
+    "type": "card",
+    "text": "JUNE 30",
+    "sub": "INTERNATIONAL ASTEROID DAY",
+    "color": "#2F7BFF"
+   },
+   "speaker": "scientist",
+   "start": 36.121,
+   "end": 41.376
+  },
+  {
+   "set": {
+    "type": "room",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.5,
+     "pose": "cheer",
+     "expr": "grin",
+     "scale": 1.8
+    }
+   ],
+   "ui": {
+    "type": "card",
+    "text": "SPACE CRUMBS",
+    "sub": "FOUND BY MILO",
+    "color": "#FFD400"
+   },
+   "speaker": "narrator",
+   "start": 41.376,
+   "end": 45.345
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "smug",
+     "scale": 1.7
+    }
+   ],
+   "ui": {
+    "type": "card",
+    "text": "BIT'S NEW RULE",
+    "sub": "SECOND SUN? DUCK.",
+    "color": "#2F7BFF"
+   },
+   "speaker": "bit",
+   "start": 45.345,
+   "end": 48.957
+  }
+ ],
+ "endStart": 48.957,
+ "endText": "THE END",
+ "endSub": "Follow for a new What if every day",
+ "partLabel": "PART 8/8"
+}

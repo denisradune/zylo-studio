@@ -1,0 +1,358 @@
+{
+ "mood": "mystery",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO"
+ },
+ "title": "What If the Sky Exploded Over Your Town? (Part 4)",
+ "seed": 8604,
+ "partLabel": "PART 4/8",
+ "end": {
+  "text": "PART 5",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part four. Milo went north. *Alone*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "glow",
+      "x": 540,
+      "y": 500,
+      "r": 420
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "hero",
+   "say": "Bit. Track him. *Now*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.3,
+      "pose": "point",
+      "expr": "angry",
+      "scale": 1.4
+     },
+     {
+      "id": "bit",
+      "x": 0.74,
+      "expr": "angry",
+      "scale": 0.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "glow",
+      "x": 540,
+      "y": 500,
+      "r": 420
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Jay, Nia and Bit grab bikes. And *ride*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.3,
+      "pose": "run",
+      "expr": "angry",
+      "scale": 1.2
+     },
+     {
+      "id": "friend",
+      "x": 0.6,
+      "pose": "run",
+      "expr": "angry",
+      "scale": 1.2
+     }
+    ],
+    "fx": [
+     {
+      "type": "speedLines"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The forest starts *normal*. Green. Tall.",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "forest",
+      "back": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "In 1908, nobody went to look. Not for *nineteen years*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "1927: FIRST EXPEDITION"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "think",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "A scientist named Leonid Kulik finally got there. In *1927*.",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "neutral",
+      "scale": 1.6
+     }
+    ],
+    "fx": [
+     {
+      "type": "forest",
+      "back": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "friend",
+   "say": "Nineteen years? We've got nineteen *minutes*.",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "run",
+      "expr": "scared",
+      "scale": 1.6
+     }
+    ],
+    "fx": [
+     {
+      "type": "forest",
+      "back": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Ten miles in, the trees start to *lean*.",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "dusk"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "forest",
+      "back": true,
+      "burnt": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Twenty miles in, they're *down*.",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "dusk"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "forest",
+      "back": true,
+      "fallen": true,
+      "center": 1400,
+      "burnt": true
+     }
+    ],
+    "sfx": [
+     {
+      "type": "hit"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Thousands of them. Lying flat like *matches*.",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "dusk"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "forest",
+      "back": true,
+      "fallen": true,
+      "center": 540,
+      "poles": 110
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    }
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "Milo! *MILO*!",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "panic",
+      "expr": "scared",
+      "scale": 1.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "forest",
+      "back": true,
+      "fallen": true,
+      "center": 540,
+      "poles": 110
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Signal's close. Fifty meters. *Thirty*.",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "shocked",
+      "scale": 1.6
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 50,
+     "to": 30,
+     "suffix": " M",
+     "label": "MILO'S SIGNAL"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Then they hear it. Digging. And a small voice, *singing*.",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "sit",
+      "expr": "happy",
+      "scale": 1.4
+     }
+    ],
+    "fx": [
+     {
+      "type": "forest",
+      "back": true,
+      "fallen": true,
+      "center": 540,
+      "poles": 110
+     }
+    ],
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part five.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}
