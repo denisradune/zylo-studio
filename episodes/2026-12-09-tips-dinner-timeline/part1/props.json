@@ -1,0 +1,1349 @@
+{
+ "voiceover": "audio/voiceover.mp3",
+ "voiceoverSeconds": 45.72,
+ "tailSeconds": 0.8,
+ "words": [
+  {
+   "text": "Bit.",
+   "startMs": 121,
+   "endMs": 548,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "Six",
+   "startMs": 852,
+   "endMs": 1132,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "people.",
+   "startMs": 1132,
+   "endMs": 1641,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "One",
+   "startMs": 1964,
+   "endMs": 2234,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "turkey.",
+   "startMs": 2234,
+   "endMs": 2711,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "One",
+   "startMs": 3033,
+   "endMs": 3263,
+   "line": 0,
+   "emph": true
+  },
+  {
+   "text": "oven.",
+   "startMs": 3263,
+   "endMs": 3695,
+   "line": 0,
+   "emph": true
+  },
+  {
+   "text": "Dinner's",
+   "startMs": 4039,
+   "endMs": 4269,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "at",
+   "startMs": 4269,
+   "endMs": 4409,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "six.",
+   "startMs": 4409,
+   "endMs": 4849,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "And",
+   "startMs": 5195,
+   "endMs": 5365,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "your",
+   "startMs": 5365,
+   "endMs": 5525,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "plan",
+   "startMs": 5525,
+   "endMs": 5875,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "is?",
+   "startMs": 5875,
+   "endMs": 6261,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "I",
+   "startMs": 6540,
+   "endMs": 6720,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "asked",
+   "startMs": 6720,
+   "endMs": 6950,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "AI",
+   "startMs": 6950,
+   "endMs": 7360,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "for",
+   "startMs": 7360,
+   "endMs": 7510,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 7510,
+   "endMs": 7600,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "recipe",
+   "startMs": 7600,
+   "endMs": 7900,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "list.",
+   "startMs": 7900,
+   "endMs": 8225,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "It",
+   "startMs": 8612,
+   "endMs": 8692,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "gave",
+   "startMs": 8692,
+   "endMs": 8852,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "me",
+   "startMs": 8852,
+   "endMs": 9052,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "twelve",
+   "startMs": 9052,
+   "endMs": 9322,
+   "line": 2,
+   "emph": true
+  },
+  {
+   "text": "tabs.",
+   "startMs": 9322,
+   "endMs": 9828,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "Don't",
+   "startMs": 10131,
+   "endMs": 10431,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "ask",
+   "startMs": 10431,
+   "endMs": 10771,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "for",
+   "startMs": 10771,
+   "endMs": 10901,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "recipes.",
+   "startMs": 10901,
+   "endMs": 11667,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "Ask",
+   "startMs": 11971,
+   "endMs": 12301,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "for",
+   "startMs": 12301,
+   "endMs": 12411,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 12411,
+   "endMs": 12491,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "timeline.",
+   "startMs": 12491,
+   "endMs": 13208,
+   "line": 3,
+   "emph": true
+  },
+  {
+   "text": "Backwards.",
+   "startMs": 13531,
+   "endMs": 14277,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "Step",
+   "startMs": 14601,
+   "endMs": 14961,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "one.",
+   "startMs": 14961,
+   "endMs": 15433,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "The",
+   "startMs": 15735,
+   "endMs": 15905,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "serve",
+   "startMs": 15905,
+   "endMs": 16215,
+   "line": 4,
+   "emph": true
+  },
+  {
+   "text": "time.",
+   "startMs": 16215,
+   "endMs": 16737,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "Everything",
+   "startMs": 17081,
+   "endMs": 17601,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "counts",
+   "startMs": 17601,
+   "endMs": 17991,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "back",
+   "startMs": 17991,
+   "endMs": 18271,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "from",
+   "startMs": 18271,
+   "endMs": 18481,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "it.",
+   "startMs": 18481,
+   "endMs": 18745,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "Step",
+   "startMs": 19029,
+   "endMs": 19389,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "two.",
+   "startMs": 19389,
+   "endMs": 19776,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "Every",
+   "startMs": 20099,
+   "endMs": 20419,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "dish.",
+   "startMs": 20419,
+   "endMs": 20909,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "And",
+   "startMs": 21251,
+   "endMs": 21501,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "your",
+   "startMs": 21501,
+   "endMs": 21701,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "gear.",
+   "startMs": 21701,
+   "endMs": 22189,
+   "line": 5,
+   "emph": true
+  },
+  {
+   "text": "Why",
+   "startMs": 22489,
+   "endMs": 22629,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "does",
+   "startMs": 22629,
+   "endMs": 22719,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "it",
+   "startMs": 22719,
+   "endMs": 22899,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "care",
+   "startMs": 22899,
+   "endMs": 23089,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "about",
+   "startMs": 23089,
+   "endMs": 23269,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "my",
+   "startMs": 23269,
+   "endMs": 23459,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "oven?",
+   "startMs": 23459,
+   "endMs": 23897,
+   "line": 6,
+   "emph": true
+  },
+  {
+   "text": "Because",
+   "startMs": 24221,
+   "endMs": 24531,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "pie",
+   "startMs": 24531,
+   "endMs": 24881,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "and",
+   "startMs": 24881,
+   "endMs": 24961,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "potatoes",
+   "startMs": 24961,
+   "endMs": 25581,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "can't",
+   "startMs": 25581,
+   "endMs": 25851,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "share",
+   "startMs": 25851,
+   "endMs": 26091,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "it",
+   "startMs": 26091,
+   "endMs": 26201,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "at",
+   "startMs": 26201,
+   "endMs": 26281,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 26281,
+   "endMs": 26361,
+   "line": 7,
+   "emph": true
+  },
+  {
+   "text": "same",
+   "startMs": 26361,
+   "endMs": 26671,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "time.",
+   "startMs": 26671,
+   "endMs": 27101,
+   "line": 7,
+   "emph": true
+  },
+  {
+   "text": "Make",
+   "startMs": 27403,
+   "endMs": 27673,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "it",
+   "startMs": 27673,
+   "endMs": 27803,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "flag",
+   "startMs": 27803,
+   "endMs": 28093,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "clashes.",
+   "startMs": 28093,
+   "endMs": 28789,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "All",
+   "startMs": 29092,
+   "endMs": 29352,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "together.",
+   "startMs": 29352,
+   "endMs": 29967,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "Then",
+   "startMs": 30269,
+   "endMs": 30529,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 30529,
+   "endMs": 30619,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "trick.",
+   "startMs": 30619,
+   "endMs": 31165,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "Ask",
+   "startMs": 31488,
+   "endMs": 31868,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "what",
+   "startMs": 31868,
+   "endMs": 32068,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "can",
+   "startMs": 32068,
+   "endMs": 32168,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "be",
+   "startMs": 32168,
+   "endMs": 32278,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "done",
+   "startMs": 32278,
+   "endMs": 32498,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "today.",
+   "startMs": 32498,
+   "endMs": 32981,
+   "line": 9,
+   "emph": true
+  },
+  {
+   "text": "The",
+   "startMs": 33284,
+   "endMs": 33394,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "turkey",
+   "startMs": 33394,
+   "endMs": 33684,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "rests?",
+   "startMs": 33684,
+   "endMs": 34159,
+   "line": 10,
+   "emph": true
+  },
+  {
+   "text": "I",
+   "startMs": 34524,
+   "endMs": 34614,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "was",
+   "startMs": 34614,
+   "endMs": 34714,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "gonna",
+   "startMs": 34714,
+   "endMs": 34934,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "carve",
+   "startMs": 34934,
+   "endMs": 35144,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "it",
+   "startMs": 35144,
+   "endMs": 35334,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "straight",
+   "startMs": 35334,
+   "endMs": 35604,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "out.",
+   "startMs": 35604,
+   "endMs": 35932,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "Serve",
+   "startMs": 36299,
+   "endMs": 36639,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "time.",
+   "startMs": 36639,
+   "endMs": 37216,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "Menu.",
+   "startMs": 37539,
+   "endMs": 38221,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "Oven.",
+   "startMs": 38821,
+   "endMs": 39355,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "Day-before",
+   "startMs": 39675,
+   "endMs": 40225,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "list.",
+   "startMs": 40225,
+   "endMs": 40763,
+   "line": 11,
+   "emph": true
+  },
+  {
+   "text": "Six",
+   "startMs": 41065,
+   "endMs": 41335,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "on",
+   "startMs": 41335,
+   "endMs": 41565,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 41565,
+   "endMs": 41695,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "dot.",
+   "startMs": 41695,
+   "endMs": 41961,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "Mom",
+   "startMs": 42263,
+   "endMs": 42543,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "asked",
+   "startMs": 42543,
+   "endMs": 42803,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "who",
+   "startMs": 42803,
+   "endMs": 42963,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "catered",
+   "startMs": 42963,
+   "endMs": 43233,
+   "line": 12,
+   "emph": true
+  },
+  {
+   "text": "it.",
+   "startMs": 43233,
+   "endMs": 43543,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "Follow",
+   "startMs": 43824,
+   "endMs": 44224,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "for",
+   "startMs": 44224,
+   "endMs": 44384,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "one",
+   "startMs": 44384,
+   "endMs": 44614,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "AI",
+   "startMs": 44614,
+   "endMs": 45014,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "trick",
+   "startMs": 45014,
+   "endMs": 45234,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 45234,
+   "endMs": 45304,
+   "line": 13,
+   "emph": false
+  },
+  {
+   "text": "day.",
+   "startMs": 45304,
+   "endMs": 45659,
+   "line": 13,
+   "emph": false
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "hero",
+   "start": 0.1,
+   "end": 4.932
+  },
+  {
+   "speaker": "bit",
+   "start": 5.152,
+   "end": 6.32
+  },
+  {
+   "speaker": "hero",
+   "start": 6.54,
+   "end": 9.889
+  },
+  {
+   "speaker": "bit",
+   "start": 10.109,
+   "end": 14.36
+  },
+  {
+   "speaker": "bit",
+   "start": 14.58,
+   "end": 18.788
+  },
+  {
+   "speaker": "bit",
+   "start": 19.008,
+   "end": 22.269
+  },
+  {
+   "speaker": "hero",
+   "start": 22.489,
+   "end": 24.001
+  },
+  {
+   "speaker": "bit",
+   "start": 24.221,
+   "end": 28.851
+  },
+  {
+   "speaker": "bit",
+   "start": 29.071,
+   "end": 30.028
+  },
+  {
+   "speaker": "bit",
+   "start": 30.248,
+   "end": 33.043
+  },
+  {
+   "speaker": "hero",
+   "start": 33.263,
+   "end": 36.057
+  },
+  {
+   "speaker": "bit",
+   "start": 36.277,
+   "end": 40.824
+  },
+  {
+   "speaker": "hero",
+   "start": 41.044,
+   "end": 43.583
+  },
+  {
+   "speaker": "bit",
+   "start": 43.803,
+   "end": 45.72
+  }
+ ],
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT"
+ },
+ "music": "audio/music.mp3",
+ "musicVolume": 0.15,
+ "shots": [
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "panic",
+     "expr": "scared",
+     "scale": 3.4,
+     "lift": -950
+    }
+   ],
+   "sfx": [
+    {
+     "type": "riser"
+    }
+   ],
+   "speaker": "hero",
+   "start": 0.0,
+   "end": 2.546
+  },
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "panic",
+     "expr": "scared",
+     "scale": 3.4,
+     "lift": -950,
+     "enter": "none"
+    }
+   ],
+   "sfx": [],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "speaker": "hero",
+   "start": 2.546,
+   "end": 5.092
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.12,
+     "pose": "sit",
+     "expr": "scared",
+     "scale": 1.45
+    },
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "smug",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "title",
+    "text": "\"WING IT\"",
+    "sub": "classic last words"
+   },
+   "sfx": [
+    {
+     "type": "ding"
+    }
+   ],
+   "speaker": "bit",
+   "start": 5.092,
+   "end": 6.48
+  },
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "phone",
+     "expr": "sad",
+     "scale": 3.4,
+     "lift": -950
+    }
+   ],
+   "speaker": "hero",
+   "start": 6.48,
+   "end": 8.264
+  },
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "phone",
+     "expr": "sad",
+     "scale": 3.4,
+     "lift": -950,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "hero",
+   "start": 8.264,
+   "end": 10.049
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "think",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "compare",
+    "bad": "give me recipes",
+    "good": "plan back from 6 pm"
+   },
+   "sfx": [
+    {
+     "type": "tick"
+    }
+   ],
+   "speaker": "bit",
+   "start": 10.049,
+   "end": 14.52
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "neutral",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "stat",
+    "label": "SERVE AT",
+    "value": 6,
+    "suffix": " PM",
+    "sub": "the finish line"
+   },
+   "sfx": [
+    {
+     "type": "tick"
+    }
+   ],
+   "speaker": "bit",
+   "start": 14.52,
+   "end": 18.948
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "think",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "list",
+    "title": "THE MENU",
+    "items": [
+     "Turkey, 5 kg",
+     "Potatoes",
+     "Stuffing",
+     "Gravy + pie"
+    ]
+   },
+   "sfx": [
+    {
+     "type": "ding"
+    },
+    {
+     "type": "ding",
+     "at": 0.4
+    }
+   ],
+   "speaker": "bit",
+   "start": 18.948,
+   "end": 22.429
+  },
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "shrug",
+     "expr": "shocked",
+     "scale": 3.4,
+     "lift": -950
+    }
+   ],
+   "speaker": "hero",
+   "start": 22.429,
+   "end": 24.161
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "smug",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "title",
+    "text": "1 OVEN",
+    "sub": "flag every clash"
+   },
+   "sfx": [
+    {
+     "type": "ding"
+    }
+   ],
+   "speaker": "bit",
+   "start": 24.161,
+   "end": 29.011
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "happy",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "chat",
+    "from": "hero",
+    "text": "I'm hosting Christmas dinner. Serve at 6 pm. Turkey 5 kg, roast potatoes, stuffing, gravy, pie. ONE oven. Build a backwards timeline from 6 pm and flag any oven clashes."
+   },
+   "sfx": [
+    {
+     "type": "tick"
+    }
+   ],
+   "speaker": "bit",
+   "start": 29.011,
+   "end": 30.188
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "happy",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "chat",
+    "from": "hero",
+    "text": "What can I make the day before?",
+    "reply": "Pie and stuffing. Bake both tonight, reheat while the turkey rests."
+   },
+   "sfx": [
+    {
+     "type": "pop"
+    }
+   ],
+   "speaker": "bit",
+   "start": 30.188,
+   "end": 33.203
+  },
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "point",
+     "expr": "shocked",
+     "scale": 3.4,
+     "lift": -950
+    }
+   ],
+   "speaker": "hero",
+   "start": 33.203,
+   "end": 34.71
+  },
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "point",
+     "expr": "shocked",
+     "scale": 3.4,
+     "lift": -950,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "hero",
+   "start": 34.71,
+   "end": 36.217
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "happy",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "slots",
+    "title": "THE TRICK",
+    "items": [
+     {
+      "icon": "star",
+      "label": "SERVE TIME"
+     },
+     {
+      "icon": "chat",
+      "label": "MENU"
+     },
+     {
+      "icon": "cross",
+      "label": "1 OVEN"
+     },
+     {
+      "icon": "check",
+      "label": "DAY BEFORE"
+     }
+    ]
+   },
+   "speaker": "bit",
+   "start": 36.217,
+   "end": 40.984
+  },
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "cheer",
+     "expr": "grin",
+     "scale": 3.4,
+     "lift": -950
+    }
+   ],
+   "sfx": [
+    {
+     "type": "powerup"
+    }
+   ],
+   "speaker": "hero",
+   "start": 40.984,
+   "end": 43.743
+  }
+ ],
+ "endStart": 43.743,
+ "endText": "1 AI TRICK A DAY",
+ "endSub": "Follow so you don't miss tomorrow's",
+ "look": "tips"
+}
