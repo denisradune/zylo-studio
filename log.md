@@ -134,3 +134,4 @@
 | 130 | 2026-12-10 | What If One Degree Changed Everything? ❄️ Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/HB0Uhb5GAe0 |
 | 131 | 2026-12-10 | What If 80 Million Trees Fell at Once? ☄️ Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/SNaa7FnmkAM |
 | 132 | 2026-12-10 | What If a Fire 500 Miles Away Hid the Sun? 🌑 Part 5 #shorts | what-if: disaster (real history) (part5) | sources.md | https://youtube.com/shorts/dlfOpgF6VIM |
+| 133 | 2026-12-09 | Hosting Christmas Dinner? Ask AI This #shorts | tips: AI (prompting) (part1) | original fiction | https://youtube.com/shorts/jZKjDLGfF1M |
