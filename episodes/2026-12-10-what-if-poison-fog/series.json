@@ -1,0 +1,2868 @@
+{
+ "title": "What If a Poison Fog Sat on Your Town?",
+ "rubric": "what-if: disaster (real history)",
+ "mood": "tension",
+ "seed": 8700,
+ "every": 2,
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO"
+ },
+ "finale": {
+  "text": "THE END",
+  "sub": "Follow for a new What if every day"
+ },
+ "parts": [
+  {
+   "title": "Yellow Morning",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "What if a *poison fog* sat on your town? For five days?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.75,
+        "lamps": [
+         [
+          180,
+          560
+         ],
+         [
+          900,
+          520
+         ]
+        ],
+        "thicken": 2.5
+       }
+      ],
+      "sfx": [
+       {
+        "type": "riser"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Friday morning. Jay opens the door. It's *yellow*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "shocked",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.45
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "It smells like *rotten eggs*. And chimneys.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "facepalm",
+        "expr": "sad",
+        "scale": 1.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.4
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "He holds out his hand. He can barely see his *fingers*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "wave",
+        "expr": "scared",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Visibility: four meters. And *dropping*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "shocked",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.5
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 40,
+       "to": 4,
+       "suffix": " M",
+       "label": "YOU CAN SEE"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "The school bus crawls in. A man walks in front with a *flare*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.7,
+        "lamps": [
+         [
+          540,
+          900
+         ]
+        ]
+       }
+      ],
+      "sfx": [
+       {
+        "type": "whoosh"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "friend",
+     "say": "Is this a *movie*? Is someone filming?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "shocked",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.4
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "The town chat is just *coughing*.",
+     "shot": {
+      "set": {
+       "type": "phone",
+       "time": "night",
+       "screen": {
+        "title": "TOWN CHAT",
+        "sub": "312 members",
+        "clock": "21:14",
+        "msgs": [
+         {
+          "from": "them",
+          "name": "Dave",
+          "text": "cant see my own car"
+         },
+         {
+          "from": "them",
+          "name": "Kim",
+          "text": "my white cat is grey now"
+         }
+        ]
+       }
+      },
+      "cast": [],
+      "sfx": [
+       {
+        "type": "ding"
+       },
+       {
+        "type": "ding",
+        "at": 0.4
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "Folks, it's *fog*. Schools stay open!",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "smug",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "But Grandpa Ezra doesn't move from the *window*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "scared",
+        "scale": 1.7
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.3
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "Grandpa? You okay?",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "neutral",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.3
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "I've seen this fog before. London. 1952. I was *seven*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "sad",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      },
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.3
+       }
+      ],
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part two.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "London 1952",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part two. Grandpa Ezra saw this fog. In *1952*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "sad",
+        "scale": 1.7
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.3
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "scientist",
+     "say": "December fifth, 1952. London was *freezing*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "DECEMBER 5, 1952: LONDON"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "think",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "So every home burned more *coal*. Millions of chimneys.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "dusk"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.45,
+        "lamps": [
+         [
+          180,
+          560
+         ],
+         [
+          900,
+          520
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "And the air just *stopped*. No wind. Nothing.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "neutral",
+        "scale": 1.7
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "The Met Office says: a thousand tonnes of smoke *a day*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "shocked",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.4
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 0,
+       "to": 1000,
+       "suffix": " T",
+       "label": "SMOKE PER DAY"
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "In places, you couldn't see five *yards*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.85,
+        "lamps": [
+         [
+          540,
+          700
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "My mum held my hand. I couldn't see *her*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "sad",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.55
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Buses crept along behind men holding *flares*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1952: BUS LED BY A FLARE"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "shocked",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "kid",
+     "say": "Why didn't they just take the *subway*?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "neutral",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Some did. The Underground kept *running*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "happy",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "Ezra, with respect. That was *London*. This is us.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Bit runs an air test. The number goes *red*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "glitch",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.4
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "AIR QUALITY",
+       "sub": "OFF THE CHART",
+       "color": "#FF4A3D"
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part three.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "The Lid",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part three. The air test went *red*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "glitch",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.4
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "hero",
+     "say": "Bit. Why won't it just blow *away*?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "angry",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.4
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Because there's a *lid*.",
+     "shot": {
+      "set": {
+       "type": "sky",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "think",
+        "scale": 1.4
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.45
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Warm air on top. Cold air *trapped* underneath.",
+     "shot": {
+      "set": {
+       "type": "sky",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.5
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "THE LID",
+       "sub": "WARM AIR ON TOP",
+       "color": "#FF8A3D"
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Scientists call it an *inversion*. Smoke goes up, hits the lid, comes *back down*.",
+     "shot": {
+      "set": {
+       "type": "sky",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "neutral",
+        "scale": 1.4
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.55
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "friend",
+     "say": "So it's a *pot*. And we're the soup.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "facepalm",
+        "expr": "sad",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.4
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "And every chimney in town is still *going*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "dusk"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.6,
+        "lamps": [
+         [
+          180,
+          560
+         ],
+         [
+          900,
+          520
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Friday night. Movie night at the town *cinema*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.25
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Twenty minutes in, nobody can see the *screen*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "idle",
+        "expr": "shocked",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "idle",
+        "expr": "shocked",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "shocked",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "idle",
+        "expr": "shocked",
+        "depth": 0.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Same in 1952. At an opera, the smog got *inside*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1952: OPERA STOPPED, SMOG IN THEATRE"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "sad",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "They stopped *La Traviata*. The audience couldn't see the stage.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "sad",
+        "scale": 1.7
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.55
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "kid",
+     "say": "The fog went *inside*? Through the *walls*?",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "panic",
+        "expr": "scared",
+        "scale": 1.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.5
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Then, from the back row, a cough. And *another*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.7
+       }
+      ],
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part four.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "Grey Snow",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part four. Even inside, the fog *got in*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.6
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "narrator",
+     "say": "Saturday. The town's winter fair goes ahead. *Of course*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "idle",
+        "expr": "neutral",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "idle",
+        "expr": "neutral",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "neutral",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "idle",
+        "expr": "neutral",
+        "depth": 0.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.45,
+        "lamps": [
+         [
+          180,
+          560
+         ],
+         [
+          900,
+          520
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "Best goat wins a *trophy*!",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "cheer",
+        "expr": "grin",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.4
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "But the animals don't want to *eat*. They're *wheezing*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "sad",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "1952 again. London's big cattle show. Same *week*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1952: CATTLE SHOW IN THE SMOG"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "sad",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "About a hundred and sixty animals needed a *vet*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "sad",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.45
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 0,
+       "to": 160,
+       "label": "NEEDED A VET"
+      }
+     }
+    },
+    {
+     "speaker": "kid",
+     "say": "Then my goat is going *home*. Right now.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.4
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Milo walks his goat home. With a scarf over its *nose*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "walk",
+        "expr": "smug",
+        "scale": 1.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.45
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "friend",
+     "say": "Jay. Look at the *snow*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "shocked",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.4
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "It's not white. It's *grey*. Like ash.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "snow"
+       },
+       {
+        "type": "smog",
+        "density": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Soot. It's falling *out* of the air. And into *lungs*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "angry",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "snow"
+       },
+       {
+        "type": "smog",
+        "density": 0.45
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "We need to go to the *mayor*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.4
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "But Grandpa Ezra is sitting down. And he can't stop *coughing*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "sit",
+        "expr": "sad",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35
+       }
+      ],
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part five.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "Out of Flowers",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part five. Grandpa Ezra can't stop *coughing*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "sit",
+        "expr": "sad",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "hero",
+     "say": "Grandpa. Doctor. *Now*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "panic",
+        "expr": "scared",
+        "scale": 1.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.3
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "The clinic is *full*. Old people. Babies. All *coughing*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.45,
+        "lamps": [
+         [
+          180,
+          560
+         ],
+         [
+          900,
+          520
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "I'm fine. It's just like *last time*. Nobody believed it.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "sit",
+        "expr": "neutral",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "In 1952, fog was *normal*. So the government shrugged.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1952: 'JUST ANOTHER FOG'"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "angry",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "friend",
+     "say": "Then how did anyone *notice*?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "scared",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "The undertakers ran out of *coffins*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "sad",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.55
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "And the florists ran out of *flowers*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.6,
+        "lamps": [
+         [
+          540,
+          760
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Nobody in the waiting room says a *word*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.45
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "The official count back then: about four *thousand* people.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "sad",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.4
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 0,
+       "to": 4000,
+       "label": "OFFICIAL COUNT, 1952"
+      }
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "Four thousand. From *fog*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "shocked",
+        "scale": 1.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Jay. That was the *official* number. It's *wrong*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "shocked",
+        "scale": 1.7
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.4
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part six.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "Acid Fog",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part six. The official number was *wrong*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "shocked",
+        "scale": 1.7
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.4
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "bit",
+     "say": "Later researchers went back through the *records*.",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "think",
+        "scale": 1.4
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Their estimate: around twelve *thousand*.",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "sad",
+        "scale": 1.4
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 4000,
+       "to": 12000,
+       "label": "LATER ESTIMATE"
+      }
+     }
+    },
+    {
+     "speaker": "friend",
+     "say": "Three times *more*?",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "shocked",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "But fog is just *water*. Why was it so *deadly*?",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "angry",
+        "scale": 1.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Coal smoke has *sulphur* in it. Mixed with fog, it turns to *acid*.",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "think",
+        "scale": 1.5
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "SMOKE + FOG",
+       "sub": "= ACID",
+       "color": "#FF4A3D"
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Reports say: three hundred seventy tonnes of sulphur dioxide. Into eight hundred tonnes of *acid*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "370 T SULPHUR DIOXIDE -> 800 T ACID"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "shocked",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "kid",
+     "say": "So London was breathing *acid fog*?",
+     "shot": {
+      "set": {
+       "type": "lab"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "panic",
+        "expr": "scared",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "And how exactly it formed? Scientists only cracked that in *2016*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "2016: SMOG MYSTERY SOLVED"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "happy",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "Bit. How many chimneys are burning in our town. *Right now*?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.4
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Mapping. Every home stove. And one very old *power plant*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "think",
+        "scale": 1.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.55,
+        "lamps": [
+         [
+          180,
+          560
+         ],
+         [
+          900,
+          520
+         ]
+        ]
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "BIGGEST SOURCE",
+       "sub": "THE OLD COAL PLANT",
+       "color": "#FF4A3D"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Jay prints the map. And they walk into the fog. To *town hall*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.3,
+        "pose": "walk",
+        "expr": "angry",
+        "scale": 1.2
+       },
+       {
+        "id": "friend",
+        "x": 0.6,
+        "pose": "walk",
+        "expr": "angry",
+        "scale": 1.2
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.55,
+        "lamps": [
+         [
+          180,
+          560
+         ],
+         [
+          900,
+          520
+         ]
+        ]
+       }
+      ],
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part seven.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "The Map",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part seven. Jay has a map. And a *mayor* to convince.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "walk",
+        "expr": "angry",
+        "scale": 1.4
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.55,
+        "lamps": [
+         [
+          180,
+          560
+         ],
+         [
+          900,
+          520
+         ]
+        ]
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "narrator",
+     "say": "Town hall. The fog is *inside* here too.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "neutral",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.45
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "Kids, I'm busy. I can't even find my *desk*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "facepalm",
+        "expr": "angry",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "Mayor. The fog isn't *weather*. It's *us*. Look.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.4
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "The map. Every chimney. And the plant, glowing *red*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "THE MAP",
+       "sub": "SHUT THE PLANT FOR A WEEK",
+       "color": "#FF4A3D"
+      }
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "Shut the plant? The whole town will freeze. *Who* says this works?",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "angry",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.4
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "The door opens. Grandpa Ezra. Out of breath. In a *scarf*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "angry",
+        "scale": 1.7
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.4
+       }
+      ],
+      "sfx": [
+       {
+        "type": "ding"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "London says. After 1952, they passed the *Clean Air Act*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1956: CLEAN AIR ACT"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "happy",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Smoke control zones. Only *smokeless* fuel allowed.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "SMOKE CONTROL ZONE",
+       "sub": "SMOKELESS FUEL ONLY",
+       "color": "#2FBF71"
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "It took them *four years*. You've got *one night*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "The mayor looks at the map. Then out the window. At *nothing*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "sad",
+        "scale": 1.7
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.45
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "Bit. Get me the power plant. And the *radio*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "phone",
+        "expr": "angry",
+        "scale": 1.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.4
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part eight.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "The Wind",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Final part. The mayor grabs the *radio*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "phone",
+        "expr": "angry",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.4
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "boss",
+     "say": "Plant off. Stoves off. Heaters on. *Everyone*, tonight.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "MAYOR: SMOKE-FREE TONIGHT"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "happy",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "One by one, the chimneys go *quiet*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.55,
+        "lamps": [
+         [
+          180,
+          560
+         ],
+         [
+          900,
+          520
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Sunday. Monday. The fog *stays*. Everyone's waiting.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.5,
+        "lamps": [
+         [
+          180,
+          560
+         ],
+         [
+          900,
+          520
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "In 1952, it ended on day five. When the wind *came back*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "DECEMBER 9, 1952: THE WIND RETURNS"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "think",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Tuesday morning. A breeze. Then a *wind*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.5
+       }
+      ],
+      "sfx": [
+       {
+        "type": "whoosh"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "And for the first time in five days, the town sees the *sun*.",
+     "shot": {
+      "set": {
+       "type": "sky",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "cheer",
+        "expr": "happy",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "cheer",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "cheer",
+        "expr": "happy",
+        "depth": 0.5
+       }
+      ],
+      "sfx": [
+       {
+        "type": "powerup"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "In 1952, I couldn't see my mum's hand. Today I can see *all of you*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "wave",
+        "expr": "happy",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "Bit. Is this just an *old* problem?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "neutral",
+        "scale": 1.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "No. In 2022, the World Health Organization checked the whole *planet*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "think",
+        "scale": 1.6
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Ninety-nine percent of people breathe air worse than its *guidelines*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "sad",
+        "scale": 1.6
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 0,
+       "to": 99,
+       "suffix": "%",
+       "label": "BREATHE AIR ABOVE WHO LIMITS"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "The mayor signs it. Our town's first smoke control *zone*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "cheer",
+        "expr": "grin",
+        "scale": 1.8
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "SMOKE CONTROL ZONE",
+       "sub": "SIGNED",
+       "color": "#2FBF71"
+      }
+     }
+    },
+    {
+     "speaker": "kid",
+     "say": "And my goat gets a *trophy*. For surviving.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "cheer",
+        "expr": "grin",
+        "scale": 1.8
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "BEST GOAT",
+       "sub": "SURVIVED THE FOG",
+       "color": "#FFD400"
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "My new rule. If the fog smells like eggs, it's not *fog*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "smug",
+        "scale": 1.7
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "BIT'S NEW RULE",
+       "sub": "EGG FOG? NOT FOG.",
+       "color": "#2F7BFF"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow for a new What if every day.",
+     "end": true
+    }
+   ]
+  }
+ ]
+}

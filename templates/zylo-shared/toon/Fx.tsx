@@ -38,7 +38,11 @@ export type FxSpec =
   | { type: 'flood'; level?: number; wave?: boolean; rise?: number; color?: string; back?: boolean }
   /** A pine forest on the ground line. `fallen` = every tree knocked flat, pointing away from `center` (x);
    *  trees within `poles` px of the center stand stripped like telegraph poles. `burnt` darkens it. */
-  | { type: 'forest'; fallen?: boolean; center?: number; poles?: number; burnt?: boolean; y?: number; back?: boolean };
+  | { type: 'forest'; fallen?: boolean; center?: number; poles?: number; burnt?: boolean; y?: number; back?: boolean }
+  /** Thick yellow-grey coal smog over the whole frame. `density` 0..1 (1 = you can barely see the cast),
+   *  `thicken` = seconds to grow from 0 to `density`, `lamps` = [x, y] points that glow through it (street lamps, flares),
+   *  `color` override. Drawn in front of the cast unless `back: true`. */
+  | { type: 'smog'; density?: number; thicken?: number; lamps?: [number, number][]; color?: string; back?: boolean };
 
 /** Camera shake offset for a shot that contains an impact (or `shake: true`). */
 export const shakeAt = (t: number, fps: number, startSec: number, strength = 1) => {
@@ -416,6 +420,30 @@ export const FxLayer: React.FC<{ fx: FxSpec[]; f: number; fps: number; layer?: '
                   </g>
                 );
               })}
+            </g>
+          );
+        }
+        case 'smog': {
+          const col = e.color ?? '#9A8A5C';
+          const dn = (e.density ?? 0.6) * (e.thicken ? interpolate(f, [0, e.thicken * fps], [0.15, 1], clamp) : 1);
+          return (
+            <g key={i}>
+              <defs>
+                <radialGradient id={`lamp${i}`}>
+                  <stop offset="0" stopColor="rgba(255,226,140,0.95)" />
+                  <stop offset="0.25" stopColor="rgba(255,210,110,0.55)" />
+                  <stop offset="1" stopColor="rgba(255,200,100,0)" />
+                </radialGradient>
+              </defs>
+              <rect width={W} height={H} fill={col} opacity={Math.min(0.88, dn * 0.78)} />
+              {Array.from({ length: 12 }).map((_, k) => (
+                <ellipse key={k} cx={((k * 210 + f * (0.6 + rnd(k + 3) * 0.9)) % (W + 600)) - 300}
+                  cy={150 + rnd(k + 11) * (H - 300)} rx={260 + rnd(k + 7) * 220} ry={120 + rnd(k + 2) * 90}
+                  fill={col} opacity={Math.min(0.9, dn * (0.35 + rnd(k + 17) * 0.3))} />
+              ))}
+              {(e.lamps ?? []).map(([lx, ly], k) => (
+                <circle key={`l${k}`} cx={lx} cy={ly} r={150 * (1 + Math.sin(f / 6 + k) * 0.04)} fill={`url(#lamp${i})`} />
+              ))}
             </g>
           );
         }

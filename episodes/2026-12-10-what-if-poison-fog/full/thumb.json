@@ -1,0 +1,52 @@
+{
+ "text": "*POISON* FOG?!",
+ "badge": "FULL STORY",
+ "cropY": 880,
+ "set": {
+  "type": "street",
+  "time": "dusk"
+ },
+ "fx": [
+  {
+   "type": "smog",
+   "density": 0.55,
+   "lamps": [
+    [
+     300,
+     1050
+    ],
+    [
+     760,
+     1000
+    ]
+   ],
+   "back": true
+  }
+ ],
+ "cast": [
+  {
+   "id": "scientist",
+   "x": 0.93,
+   "pose": "idle",
+   "expr": "scared",
+   "scale": 1.0,
+   "y": 1640,
+   "facing": -1
+  },
+  {
+   "id": "hero",
+   "x": 0.72,
+   "pose": "facepalm",
+   "expr": "shocked",
+   "scale": 1.3,
+   "y": 1760
+  },
+  {
+   "id": "bit",
+   "x": 0.56,
+   "expr": "glitch",
+   "scale": 0.55,
+   "y": 1215
+  }
+ ]
+}
