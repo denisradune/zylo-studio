@@ -435,7 +435,7 @@ export const FxLayer: React.FC<{ fx: FxSpec[]; f: number; fps: number; layer?: '
                   <stop offset="1" stopColor="rgba(255,200,100,0)" />
                 </radialGradient>
               </defs>
-              <rect width={W} height={H} fill={col} opacity={Math.min(0.88, dn * 0.78)} />
+              <rect width={W} height={H} fill={col} opacity={Math.min(0.9, dn * 1.05)} />
               {Array.from({ length: 12 }).map((_, k) => (
                 <ellipse key={k} cx={((k * 210 + f * (0.6 + rnd(k + 3) * 0.9)) % (W + 600)) - 300}
                   cy={150 + rnd(k + 11) * (H - 300)} rx={260 + rnd(k + 7) * 220} ry={120 + rnd(k + 2) * 90}
