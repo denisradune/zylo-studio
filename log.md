@@ -135,3 +135,9 @@
 | 131 | 2026-12-10 | What If 80 Million Trees Fell at Once? ☄️ Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/SNaa7FnmkAM |
 | 132 | 2026-12-10 | What If a Fire 500 Miles Away Hid the Sun? 🌑 Part 5 #shorts | what-if: disaster (real history) (part5) | sources.md | https://youtube.com/shorts/dlfOpgF6VIM |
 | 133 | 2026-12-09 | Hosting Christmas Dinner? Ask AI This #shorts | tips: AI (prompting) (part1) | original fiction | https://youtube.com/shorts/jZKjDLGfF1M |
+| 134 | 2026-12-10 | What If a Poison Fog Sat on Your Town? 🌫️ Part 1 #shorts | what-if: disaster (real history) (part1) | sources.md | https://youtube.com/shorts/4e_403izT9M |
+| 135 | 2026-12-12 | What If the Cold Made It a Trap? 🍯 Part 5 #shorts | what-if: disaster (real history) (part5) | sources.md | https://youtube.com/shorts/Viju1us-khc |
+| 136 | 2026-12-12 | What If Summer Froze Your Food? ❄️ Part 4 #shorts | what-if: disaster (real history) (part4) | sources.md | https://youtube.com/shorts/IRGSx-Y5yMk |
+| 137 | 2026-12-12 | What If Night Never Came? ☄️ Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/vddw1dz_d60 |
+| 138 | 2026-12-12 | What If a Kid Got Lost in the Dark? 🌑 Part 6 #shorts | what-if: disaster (real history) (part6) | sources.md | https://youtube.com/shorts/XWzur7H1Xk8 |
+| 139 | 2026-12-12 | What If You Couldn't See Your Own Hand? 🌫️ Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/sgS1Oemgsig |
