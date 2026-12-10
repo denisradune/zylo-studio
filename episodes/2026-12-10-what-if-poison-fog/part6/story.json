@@ -1,0 +1,329 @@
+{
+ "mood": "tension",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO"
+ },
+ "title": "What If a Poison Fog Sat on Your Town? (Part 6)",
+ "seed": 8706,
+ "partLabel": "PART 6/8",
+ "end": {
+  "text": "PART 7",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part six. The official number was *wrong*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "shocked",
+      "scale": 1.7
+     }
+    ],
+    "fx": [
+     {
+      "type": "smog",
+      "density": 0.4
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "bit",
+   "say": "Later researchers went back through the *records*.",
+   "shot": {
+    "set": {
+     "type": "lab"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "think",
+      "scale": 1.4
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Their estimate: around twelve *thousand*.",
+   "shot": {
+    "set": {
+     "type": "lab"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "sad",
+      "scale": 1.4
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 4000,
+     "to": 12000,
+     "label": "LATER ESTIMATE"
+    }
+   }
+  },
+  {
+   "speaker": "friend",
+   "say": "Three times *more*?",
+   "shot": {
+    "set": {
+     "type": "lab"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "shocked",
+      "scale": 1.8
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "But fog is just *water*. Why was it so *deadly*?",
+   "shot": {
+    "set": {
+     "type": "lab"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "shrug",
+      "expr": "angry",
+      "scale": 1.8
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Coal smoke has *sulphur* in it. Mixed with fog, it turns to *acid*.",
+   "shot": {
+    "set": {
+     "type": "lab"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "think",
+      "scale": 1.5
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "SMOKE + FOG",
+     "sub": "= ACID",
+     "color": "#FF4A3D"
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Reports say: three hundred seventy tonnes of sulphur dioxide. Into eight hundred tonnes of *acid*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "370 T SULPHUR DIOXIDE -> 800 T ACID"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "shocked",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "kid",
+   "say": "So London was breathing *acid fog*?",
+   "shot": {
+    "set": {
+     "type": "lab"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "panic",
+      "expr": "scared",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "And how exactly it formed? Scientists only cracked that in *2016*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "2016: SMOG MYSTERY SOLVED"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "happy",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "Bit. How many chimneys are burning in our town. *Right now*?",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "angry",
+      "scale": 1.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "smog",
+      "density": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Mapping. Every home stove. And one very old *power plant*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "think",
+      "scale": 1.5
+     }
+    ],
+    "fx": [
+     {
+      "type": "smog",
+      "density": 0.55,
+      "lamps": [
+       [
+        180,
+        560
+       ],
+       [
+        900,
+        520
+       ]
+      ]
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "BIGGEST SOURCE",
+     "sub": "THE OLD COAL PLANT",
+     "color": "#FF4A3D"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Jay prints the map. And they walk into the fog. To *town hall*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.3,
+      "pose": "walk",
+      "expr": "angry",
+      "scale": 1.2
+     },
+     {
+      "id": "friend",
+      "x": 0.6,
+      "pose": "walk",
+      "expr": "angry",
+      "scale": 1.2
+     }
+    ],
+    "fx": [
+     {
+      "type": "smog",
+      "density": 0.55,
+      "lamps": [
+       [
+        180,
+        560
+       ],
+       [
+        900,
+        520
+       ]
+      ]
+     }
+    ],
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part seven.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}

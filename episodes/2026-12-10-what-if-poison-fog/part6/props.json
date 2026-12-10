@@ -1,0 +1,1375 @@
+{
+ "voiceover": "audio/voiceover.mp3",
+ "voiceoverSeconds": 46.799,
+ "tailSeconds": 0.8,
+ "words": [
+  {
+   "text": "Part",
+   "startMs": 164,
+   "endMs": 484,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "six.",
+   "startMs": 484,
+   "endMs": 1060,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "The",
+   "startMs": 1423,
+   "endMs": 1583,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "official",
+   "startMs": 1583,
+   "endMs": 1993,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "number",
+   "startMs": 1993,
+   "endMs": 2413,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "was",
+   "startMs": 2413,
+   "endMs": 2643,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "wrong.",
+   "startMs": 2643,
+   "endMs": 3172,
+   "line": 0,
+   "emph": true
+  },
+  {
+   "text": "Later",
+   "startMs": 3451,
+   "endMs": 3851,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "researchers",
+   "startMs": 3851,
+   "endMs": 4451,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "went",
+   "startMs": 4451,
+   "endMs": 4681,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "back",
+   "startMs": 4681,
+   "endMs": 4941,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "through",
+   "startMs": 4941,
+   "endMs": 5091,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 5091,
+   "endMs": 5191,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "records.",
+   "startMs": 5191,
+   "endMs": 5861,
+   "line": 1,
+   "emph": true
+  },
+  {
+   "text": "Their",
+   "startMs": 6145,
+   "endMs": 6325,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "estimate:",
+   "startMs": 6325,
+   "endMs": 6895,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "around",
+   "startMs": 6895,
+   "endMs": 7325,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "twelve",
+   "startMs": 7325,
+   "endMs": 7575,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "thousand.",
+   "startMs": 7575,
+   "endMs": 8215,
+   "line": 2,
+   "emph": true
+  },
+  {
+   "text": "Three",
+   "startMs": 8496,
+   "endMs": 8696,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "times",
+   "startMs": 8696,
+   "endMs": 9036,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "more?",
+   "startMs": 9036,
+   "endMs": 9435,
+   "line": 3,
+   "emph": true
+  },
+  {
+   "text": "But",
+   "startMs": 9716,
+   "endMs": 9876,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "fog",
+   "startMs": 9876,
+   "endMs": 10116,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "is",
+   "startMs": 10116,
+   "endMs": 10246,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "just",
+   "startMs": 10246,
+   "endMs": 10416,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "water.",
+   "startMs": 10416,
+   "endMs": 10889,
+   "line": 4,
+   "emph": true
+  },
+  {
+   "text": "Why",
+   "startMs": 11255,
+   "endMs": 11485,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "was",
+   "startMs": 11485,
+   "endMs": 11595,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "it",
+   "startMs": 11595,
+   "endMs": 11655,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "so",
+   "startMs": 11635,
+   "endMs": 11785,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "deadly?",
+   "startMs": 11785,
+   "endMs": 12321,
+   "line": 4,
+   "emph": true
+  },
+  {
+   "text": "Coal",
+   "startMs": 12645,
+   "endMs": 13025,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "smoke",
+   "startMs": 13025,
+   "endMs": 13385,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "has",
+   "startMs": 13385,
+   "endMs": 13625,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "sulphur",
+   "startMs": 13625,
+   "endMs": 13995,
+   "line": 5,
+   "emph": true
+  },
+  {
+   "text": "in",
+   "startMs": 13995,
+   "endMs": 14055,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "it.",
+   "startMs": 14035,
+   "endMs": 14309,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "Mixed",
+   "startMs": 14613,
+   "endMs": 14933,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "with",
+   "startMs": 14933,
+   "endMs": 15063,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "fog,",
+   "startMs": 15063,
+   "endMs": 15453,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "it",
+   "startMs": 15453,
+   "endMs": 15593,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "turns",
+   "startMs": 15593,
+   "endMs": 15933,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "to",
+   "startMs": 15933,
+   "endMs": 16043,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "acid.",
+   "startMs": 16043,
+   "endMs": 16555,
+   "line": 5,
+   "emph": true
+  },
+  {
+   "text": "Reports",
+   "startMs": 16857,
+   "endMs": 17327,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "say:",
+   "startMs": 17327,
+   "endMs": 17877,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "three",
+   "startMs": 17877,
+   "endMs": 18147,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "hundred",
+   "startMs": 18147,
+   "endMs": 18427,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "seventy",
+   "startMs": 18427,
+   "endMs": 18777,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "tonnes",
+   "startMs": 18777,
+   "endMs": 19157,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "of",
+   "startMs": 19157,
+   "endMs": 19247,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "sulphur",
+   "startMs": 19247,
+   "endMs": 19637,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "dioxide.",
+   "startMs": 19637,
+   "endMs": 20377,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "Into",
+   "startMs": 20660,
+   "endMs": 20920,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "eight",
+   "startMs": 20920,
+   "endMs": 21190,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "hundred",
+   "startMs": 21190,
+   "endMs": 21510,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "tonnes",
+   "startMs": 21510,
+   "endMs": 21860,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "of",
+   "startMs": 21860,
+   "endMs": 21930,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "acid.",
+   "startMs": 21930,
+   "endMs": 22473,
+   "line": 6,
+   "emph": true
+  },
+  {
+   "text": "So",
+   "startMs": 22776,
+   "endMs": 22996,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "London",
+   "startMs": 22996,
+   "endMs": 23596,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "was",
+   "startMs": 23596,
+   "endMs": 23936,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "breathing",
+   "startMs": 23936,
+   "endMs": 24496,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "acid",
+   "startMs": 24496,
+   "endMs": 24896,
+   "line": 7,
+   "emph": true
+  },
+  {
+   "text": "fog?",
+   "startMs": 24896,
+   "endMs": 25400,
+   "line": 7,
+   "emph": true
+  },
+  {
+   "text": "And",
+   "startMs": 25684,
+   "endMs": 25844,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "how",
+   "startMs": 25844,
+   "endMs": 26034,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "exactly",
+   "startMs": 26034,
+   "endMs": 26594,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "it",
+   "startMs": 26594,
+   "endMs": 26694,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "formed?",
+   "startMs": 26694,
+   "endMs": 27241,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "Scientists",
+   "startMs": 27628,
+   "endMs": 28218,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "only",
+   "startMs": 28218,
+   "endMs": 28488,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "cracked",
+   "startMs": 28488,
+   "endMs": 28858,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "that",
+   "startMs": 28858,
+   "endMs": 29008,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "in",
+   "startMs": 29008,
+   "endMs": 29198,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "2016.",
+   "startMs": 29198,
+   "endMs": 30529,
+   "line": 8,
+   "emph": true
+  },
+  {
+   "text": "Bit.",
+   "startMs": 30813,
+   "endMs": 31240,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "How",
+   "startMs": 31544,
+   "endMs": 31674,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "many",
+   "startMs": 31674,
+   "endMs": 31904,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "chimneys",
+   "startMs": 31904,
+   "endMs": 32224,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "are",
+   "startMs": 32224,
+   "endMs": 32384,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "burning",
+   "startMs": 32384,
+   "endMs": 32704,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "in",
+   "startMs": 32704,
+   "endMs": 32794,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "our",
+   "startMs": 32794,
+   "endMs": 32944,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "town.",
+   "startMs": 32944,
+   "endMs": 33379,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "Right",
+   "startMs": 33808,
+   "endMs": 34038,
+   "line": 9,
+   "emph": true
+  },
+  {
+   "text": "now?",
+   "startMs": 34038,
+   "endMs": 34469,
+   "line": 9,
+   "emph": true
+  },
+  {
+   "text": "Mapping.",
+   "startMs": 34796,
+   "endMs": 35436,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "Every",
+   "startMs": 36017,
+   "endMs": 36357,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "home",
+   "startMs": 36357,
+   "endMs": 36617,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "stove.",
+   "startMs": 36617,
+   "endMs": 37212,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "And",
+   "startMs": 37535,
+   "endMs": 37695,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "one",
+   "startMs": 37695,
+   "endMs": 37965,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "very",
+   "startMs": 37965,
+   "endMs": 38265,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "old",
+   "startMs": 38265,
+   "endMs": 38525,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "power",
+   "startMs": 38525,
+   "endMs": 38825,
+   "line": 10,
+   "emph": true
+  },
+  {
+   "text": "plant.",
+   "startMs": 38825,
+   "endMs": 39284,
+   "line": 10,
+   "emph": true
+  },
+  {
+   "text": "Jay",
+   "startMs": 39568,
+   "endMs": 40048,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "prints",
+   "startMs": 40048,
+   "endMs": 40378,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 40378,
+   "endMs": 40478,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "map.",
+   "startMs": 40478,
+   "endMs": 40976,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "And",
+   "startMs": 41341,
+   "endMs": 41481,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "they",
+   "startMs": 41481,
+   "endMs": 41641,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "walk",
+   "startMs": 41641,
+   "endMs": 41991,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "into",
+   "startMs": 41991,
+   "endMs": 42201,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 42201,
+   "endMs": 42341,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "fog.",
+   "startMs": 42341,
+   "endMs": 42920,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "To",
+   "startMs": 43283,
+   "endMs": 43473,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "town",
+   "startMs": 43473,
+   "endMs": 43873,
+   "line": 11,
+   "emph": true
+  },
+  {
+   "text": "hall.",
+   "startMs": 43873,
+   "endMs": 44435,
+   "line": 11,
+   "emph": true
+  },
+  {
+   "text": "Follow",
+   "startMs": 44841,
+   "endMs": 45261,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "so",
+   "startMs": 45261,
+   "endMs": 45451,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "you",
+   "startMs": 45451,
+   "endMs": 45521,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "don't",
+   "startMs": 45521,
+   "endMs": 45691,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "miss",
+   "startMs": 45691,
+   "endMs": 45901,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "part",
+   "startMs": 45901,
+   "endMs": 46191,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "seven.",
+   "startMs": 46191,
+   "endMs": 46740,
+   "line": 12,
+   "emph": false
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "start": 0.1,
+   "end": 3.231
+  },
+  {
+   "speaker": "bit",
+   "start": 3.451,
+   "end": 5.904
+  },
+  {
+   "speaker": "bit",
+   "start": 6.124,
+   "end": 8.255
+  },
+  {
+   "speaker": "friend",
+   "start": 8.475,
+   "end": 9.496
+  },
+  {
+   "speaker": "hero",
+   "start": 9.716,
+   "end": 12.404
+  },
+  {
+   "speaker": "bit",
+   "start": 12.624,
+   "end": 16.616
+  },
+  {
+   "speaker": "bit",
+   "start": 16.836,
+   "end": 22.535
+  },
+  {
+   "speaker": "kid",
+   "start": 22.755,
+   "end": 25.443
+  },
+  {
+   "speaker": "bit",
+   "start": 25.663,
+   "end": 30.572
+  },
+  {
+   "speaker": "hero",
+   "start": 30.792,
+   "end": 34.533
+  },
+  {
+   "speaker": "bit",
+   "start": 34.753,
+   "end": 39.327
+  },
+  {
+   "speaker": "narrator",
+   "start": 39.547,
+   "end": 44.536
+  },
+  {
+   "speaker": "narrator",
+   "start": 44.756,
+   "end": 46.799
+  }
+ ],
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO"
+ },
+ "music": "audio/music.mp3",
+ "musicVolume": 0.15,
+ "shots": [
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "shocked",
+     "scale": 1.7
+    }
+   ],
+   "fx": [
+    {
+     "type": "smog",
+     "density": 0.4
+    }
+   ],
+   "speaker": "narrator",
+   "start": 0.0,
+   "end": 1.696
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "shocked",
+     "scale": 1.7,
+     "enter": "none"
+    }
+   ],
+   "fx": [
+    {
+     "type": "smog",
+     "density": 0.4
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "sfx": [],
+   "speaker": "narrator",
+   "start": 1.696,
+   "end": 3.391
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "think",
+     "scale": 1.4
+    }
+   ],
+   "speaker": "bit",
+   "start": 3.391,
+   "end": 6.064
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "sad",
+     "scale": 1.4
+    }
+   ],
+   "ui": {
+    "type": "counter",
+    "from": 4000,
+    "to": 12000,
+    "label": "LATER ESTIMATE"
+   },
+   "speaker": "bit",
+   "start": 6.064,
+   "end": 8.415
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "friend",
+     "x": 0.5,
+     "pose": "idle",
+     "expr": "shocked",
+     "scale": 1.8
+    }
+   ],
+   "camera": {
+    "zoom": 1.1,
+    "y": 0.6
+   },
+   "speaker": "friend",
+   "start": 8.415,
+   "end": 9.656
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "shrug",
+     "expr": "angry",
+     "scale": 1.8
+    }
+   ],
+   "speaker": "hero",
+   "start": 9.656,
+   "end": 12.564
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "think",
+     "scale": 1.5
+    }
+   ],
+   "ui": {
+    "type": "card",
+    "text": "SMOKE + FOG",
+    "sub": "= ACID",
+    "color": "#FF4A3D"
+   },
+   "speaker": "bit",
+   "start": 12.564,
+   "end": 16.776
+  },
+  {
+   "set": {
+    "type": "news",
+    "headline": "370 T SULPHUR DIOXIDE -> 800 T ACID"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.8,
+     "expr": "shocked",
+     "scale": 0.9
+    }
+   ],
+   "speaker": "bit",
+   "start": 16.776,
+   "end": 19.736
+  },
+  {
+   "set": {
+    "type": "news",
+    "headline": "370 T SULPHUR DIOXIDE -> 800 T ACID"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.8,
+     "expr": "shocked",
+     "scale": 0.9,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.8,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "bit",
+   "start": 19.736,
+   "end": 22.695
+  },
+  {
+   "set": {
+    "type": "lab"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.5,
+     "pose": "panic",
+     "expr": "scared",
+     "scale": 1.9
+    }
+   ],
+   "camera": {
+    "zoom": 1.1,
+    "y": 0.6
+   },
+   "speaker": "kid",
+   "start": 22.695,
+   "end": 25.603
+  },
+  {
+   "set": {
+    "type": "news",
+    "headline": "2016: SMOG MYSTERY SOLVED"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.8,
+     "expr": "happy",
+     "scale": 0.9
+    }
+   ],
+   "speaker": "bit",
+   "start": 25.603,
+   "end": 28.168
+  },
+  {
+   "set": {
+    "type": "news",
+    "headline": "2016: SMOG MYSTERY SOLVED"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.8,
+     "expr": "happy",
+     "scale": 0.9,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.8,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "bit",
+   "start": 28.168,
+   "end": 30.732
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "point",
+     "expr": "angry",
+     "scale": 1.8
+    }
+   ],
+   "fx": [
+    {
+     "type": "smog",
+     "density": 0.4
+    }
+   ],
+   "speaker": "hero",
+   "start": 30.732,
+   "end": 32.712
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "point",
+     "expr": "angry",
+     "scale": 1.8,
+     "enter": "none"
+    }
+   ],
+   "fx": [
+    {
+     "type": "smog",
+     "density": 0.4
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "sfx": [],
+   "speaker": "hero",
+   "start": 32.712,
+   "end": 34.693
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "dusk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "think",
+     "scale": 1.5
+    }
+   ],
+   "fx": [
+    {
+     "type": "smog",
+     "density": 0.55,
+     "lamps": [
+      [
+       180,
+       560
+      ],
+      [
+       900,
+       520
+      ]
+     ]
+    }
+   ],
+   "ui": {
+    "type": "card",
+    "text": "BIGGEST SOURCE",
+    "sub": "THE OLD COAL PLANT",
+    "color": "#FF4A3D"
+   },
+   "speaker": "bit",
+   "start": 34.693,
+   "end": 39.487
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "night"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.3,
+     "pose": "walk",
+     "expr": "angry",
+     "scale": 1.2
+    },
+    {
+     "id": "friend",
+     "x": 0.6,
+     "pose": "walk",
+     "expr": "angry",
+     "scale": 1.2
+    }
+   ],
+   "fx": [
+    {
+     "type": "smog",
+     "density": 0.55,
+     "lamps": [
+      [
+       180,
+       560
+      ],
+      [
+       900,
+       520
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "riser"
+    },
+    {
+     "type": "hit",
+     "at": 0.9
+    }
+   ],
+   "speaker": "narrator",
+   "start": 39.487,
+   "end": 42.091
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "night"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.3,
+     "pose": "walk",
+     "expr": "angry",
+     "scale": 1.2,
+     "enter": "none"
+    },
+    {
+     "id": "friend",
+     "x": 0.6,
+     "pose": "walk",
+     "expr": "angry",
+     "scale": 1.2,
+     "enter": "none"
+    }
+   ],
+   "fx": [
+    {
+     "type": "smog",
+     "density": 0.55,
+     "lamps": [
+      [
+       180,
+       560
+      ],
+      [
+       900,
+       520
+      ]
+     ]
+    }
+   ],
+   "sfx": [],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "speaker": "narrator",
+   "start": 42.091,
+   "end": 44.696
+  }
+ ],
+ "endStart": 44.696,
+ "endText": "PART 7",
+ "endSub": "Follow \u2014 it drops in 2 days",
+ "partLabel": "PART 6/8"
+}
