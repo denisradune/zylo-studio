@@ -141,3 +141,4 @@
 | 137 | 2026-12-12 | What If Night Never Came? ☄️ Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/vddw1dz_d60 |
 | 138 | 2026-12-12 | What If a Kid Got Lost in the Dark? 🌑 Part 6 #shorts | what-if: disaster (real history) (part6) | sources.md | https://youtube.com/shorts/XWzur7H1Xk8 |
 | 139 | 2026-12-12 | What If You Couldn't See Your Own Hand? 🌫️ Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/sgS1Oemgsig |
+| 140 | 2026-12-11 | 10 Gifts, $100 Total? Ask AI This #shorts | tips: AI (prompting) (part1) | original fiction | https://youtube.com/shorts/mp0dlzGxhFY |
