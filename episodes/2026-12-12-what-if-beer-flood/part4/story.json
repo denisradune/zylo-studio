@@ -1,0 +1,379 @@
+{
+ "mood": "tension",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO"
+ },
+ "title": "What If a Root Beer Tsunami Hit Your Town? (Part 4)",
+ "seed": 8804,
+ "partLabel": "PART 4/8",
+ "end": {
+  "text": "PART 5",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part four. Milo's gone. His phone is still *recording*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1480,
+      "color": "#3A1A0B",
+      "foam": true
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "hero",
+   "say": "Milo! *MILO*!",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "panic",
+      "expr": "scared",
+      "scale": 1.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1500,
+      "color": "#3A1A0B",
+      "foam": true
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Jay and Nia wade in. Waist *deep*. It's *sticky*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.3,
+      "pose": "walk",
+      "expr": "angry",
+      "scale": 1.2
+     },
+     {
+      "id": "friend",
+      "x": 0.6,
+      "pose": "walk",
+      "expr": "angry",
+      "scale": 1.2
+     }
+    ],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1380,
+      "color": "#3A1A0B",
+      "foam": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "1814. Workers inside the brewery were trapped *waist-deep*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "1814: WORKERS RESCUED WAIST-DEEP"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "sad",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Three were pulled out. Another was dug out of the rubble. *Alive*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "neutral",
+      "scale": 1.7
+     }
+    ],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1600,
+      "color": "#3A1A0B",
+      "foam": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Thermal scan. Small heat signal. Top of the *lemonade stand*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "think",
+      "scale": 1.5
+     }
+    ],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1480,
+      "color": "#3A1A0B",
+      "foam": true
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "SIGNAL",
+     "sub": "LEMONADE STAND ROOF",
+     "color": "#2FBF71"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "And there he is. On the roof. Holding a *cup*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "cheer",
+      "expr": "grin",
+      "scale": 1.5
+     }
+    ],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1500,
+      "color": "#3A1A0B",
+      "foam": true
+     }
+    ],
+    "sfx": [
+     {
+      "type": "ding"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "kid",
+   "say": "Guys. It's the best float I've ever *had*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "sit",
+      "expr": "grin",
+      "scale": 1.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1500,
+      "color": "#3A1A0B",
+      "foam": true
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "friend",
+   "say": "You scared us to *death*!",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "angry",
+      "scale": 1.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1500,
+      "color": "#3A1A0B",
+      "foam": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Everyone is out. Sticky. Foamy. But *safe*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.15,
+      "pose": "idle",
+      "expr": "happy",
+      "depth": 0.5
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "idle",
+      "expr": "happy",
+      "depth": 0.6
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "idle",
+      "expr": "happy",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "idle",
+      "expr": "happy",
+      "depth": 0.5
+     }
+    ],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1620,
+      "color": "#3A1A0B",
+      "foam": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Then Grandpa Ezra says the thing nobody wants to *hear*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "sad",
+      "scale": 1.7
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "In 1814, not everyone got *out*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "sad",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part five.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}
