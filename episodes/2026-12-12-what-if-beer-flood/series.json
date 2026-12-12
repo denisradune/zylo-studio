@@ -1,0 +1,2698 @@
+{
+ "title": "What If a Root Beer Tsunami Hit Your Town?",
+ "rubric": "what-if: disaster (real history)",
+ "mood": "tension",
+ "seed": 8800,
+ "every": 2,
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO"
+ },
+ "finale": {
+  "text": "THE END",
+  "sub": "Follow for a new What if every day"
+ },
+ "parts": [
+  {
+   "title": "The Big Float",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "What if a *root beer tsunami* hit your town?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.3,
+        "pose": "panic",
+        "expr": "shocked",
+        "scale": 1.3
+       }
+      ],
+      "fx": [
+       {
+        "type": "tank",
+        "wood": true,
+        "x": 760,
+        "scale": 0.8,
+        "label": "BIG FLOAT",
+        "back": true,
+        "fluid": "#3A1A0B",
+        "burst": true
+       },
+       {
+        "type": "flood",
+        "level": 1520,
+        "color": "#3A1A0B",
+        "foam": true,
+        "wave": true
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "whoosh",
+        "at": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Saturday. Winter fair. And the mayor's big *idea*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "tank",
+        "wood": true,
+        "x": 800,
+        "scale": 0.6,
+        "label": "BIG FLOAT",
+        "back": true,
+        "fluid": "#3A1A0B"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "The world's biggest root beer *float*. Right here!",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.3,
+        "pose": "cheer",
+        "expr": "grin",
+        "scale": 1.4
+       }
+      ],
+      "fx": [
+       {
+        "type": "tank",
+        "wood": true,
+        "x": 760,
+        "scale": 0.8,
+        "label": "BIG FLOAT",
+        "back": true,
+        "fluid": "#3A1A0B"
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "A wooden vat. Seven meters tall. Held by iron *hoops*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "tank",
+        "wood": true,
+        "x": 540,
+        "scale": 1.1,
+        "label": "BIG FLOAT",
+        "back": true,
+        "fluid": "#3A1A0B"
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "THE BIG FLOAT",
+       "sub": "7 M WOODEN VAT",
+       "color": "#2F7BFF"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Milo hears it first. A *creak*. Then a *clank*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.25,
+        "pose": "idle",
+        "expr": "shocked",
+        "scale": 1.3
+       }
+      ],
+      "fx": [
+       {
+        "type": "tank",
+        "wood": true,
+        "x": 740,
+        "scale": 0.8,
+        "label": "BIG FLOAT",
+        "back": true,
+        "fluid": "#3A1A0B",
+        "slip": true
+       }
+      ],
+      "sfx": [
+       {
+        "type": "hit"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "kid",
+     "say": "Mister! One of the rings just *slid down*!",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.25,
+        "pose": "point",
+        "expr": "scared",
+        "scale": 1.4
+       }
+      ],
+      "fx": [
+       {
+        "type": "tank",
+        "wood": true,
+        "x": 740,
+        "scale": 0.8,
+        "label": "BIG FLOAT",
+        "back": true,
+        "fluid": "#3A1A0B",
+        "slip": true
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "The worker on the ladder doesn't even *look*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "tank",
+        "wood": true,
+        "x": 540,
+        "scale": 1.1,
+        "label": "BIG FLOAT",
+        "back": true,
+        "fluid": "#3A1A0B",
+        "slip": true
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "He said, quote: it's *nothing*, kid. Happens all the time.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.3,
+        "expr": "angry",
+        "scale": 1.2
+       }
+      ],
+      "fx": [
+       {
+        "type": "tank",
+        "wood": true,
+        "x": 760,
+        "scale": 0.8,
+        "label": "BIG FLOAT",
+        "back": true,
+        "fluid": "#3A1A0B",
+        "slip": true
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Milo films it anyway. Just in *case*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.3,
+        "pose": "phone",
+        "expr": "smug",
+        "scale": 1.4
+       }
+      ],
+      "fx": [
+       {
+        "type": "tank",
+        "wood": true,
+        "x": 760,
+        "scale": 0.8,
+        "label": "BIG FLOAT",
+        "back": true,
+        "fluid": "#3A1A0B",
+        "slip": true
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "But Grandpa Ezra has gone very, very *quiet*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "scared",
+        "scale": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "A wooden vat. A slipped hoop. That's London. *1814*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.3,
+        "pose": "point",
+        "expr": "scared",
+        "scale": 1.4
+       }
+      ],
+      "fx": [
+       {
+        "type": "tank",
+        "wood": true,
+        "x": 760,
+        "scale": 0.8,
+        "label": "BIG FLOAT",
+        "back": true,
+        "fluid": "#3A1A0B",
+        "slip": true,
+        "bulge": 0.3
+       }
+      ],
+      "camera": {
+       "zoom": 1.05,
+       "y": 0.55,
+       "shake": 0.6
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part two.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "1814",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part two. A slipped hoop. Just like *1814*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "tank",
+        "wood": true,
+        "x": 540,
+        "scale": 1.1,
+        "label": "BIG FLOAT",
+        "back": true,
+        "fluid": "#3A1A0B",
+        "slip": true
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "scientist",
+     "say": "London, 1814. Breweries made *porter*. A dark beer.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1814: LONDON'S PORTER BREWERIES"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "think",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "And brewers loved one thing. *Giant* vats.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "neutral",
+        "scale": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Records say one Meux vat held twenty thousand *barrels*. The biggest in London.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "shocked",
+        "scale": 1.6
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 0,
+       "to": 20000,
+       "label": "BARRELS IN ONE VAT"
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "October seventeenth. The Horse Shoe Brewery. A vat twenty-two feet *tall*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "OCT 17, 1814: HORSE SHOE BREWERY"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "neutral",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "An iron hoop slipped. A worker was told it was *nothing*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "sad",
+        "scale": 1.7
+       }
+      ],
+      "fx": [
+       {
+        "type": "tank",
+        "wood": true,
+        "x": 760,
+        "scale": 0.8,
+        "label": "BIG FLOAT",
+        "back": true,
+        "fluid": "#3A1A0B",
+        "slip": true
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "About an hour later, the vat *burst*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "scared",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "An *hour*? How long has ours been slipping?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "panic",
+        "expr": "scared",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "kid",
+     "say": "My video says... fifty-*two* minutes.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "phone",
+        "expr": "scared",
+        "scale": 1.8
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 0,
+       "to": 52,
+       "suffix": " MIN",
+       "label": "SINCE THE HOOP SLIPPED"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Jay runs to the stage. The mayor has the *microphone*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.3,
+        "pose": "run",
+        "expr": "angry",
+        "scale": 1.2
+       },
+       {
+        "id": "boss",
+        "x": 0.7,
+        "pose": "cheer",
+        "expr": "grin",
+        "scale": 1.2
+       }
+      ],
+      "fx": [
+       {
+        "type": "speedLines"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "Everybody! Countdown to the *float*! Three! Two!",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "cheer",
+        "expr": "grin",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "*CRACK*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "tank",
+        "wood": true,
+        "x": 540,
+        "scale": 1.1,
+        "label": "BIG FLOAT",
+        "back": true,
+        "fluid": "#3A1A0B",
+        "slip": true,
+        "bulge": 1
+       }
+      ],
+      "camera": {
+       "zoom": 1.05,
+       "y": 0.55,
+       "shake": 0.6
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "boom",
+        "at": 0.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part three.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "The Wave",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part three. Three, two... *crack*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "tank",
+        "wood": true,
+        "x": 540,
+        "scale": 1.1,
+        "label": "BIG FLOAT",
+        "back": true,
+        "fluid": "#3A1A0B",
+        "bulge": 1
+       }
+      ],
+      "camera": {
+       "zoom": 1.05,
+       "y": 0.55,
+       "shake": 0.6
+      }
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "narrator",
+     "say": "The vat splits *open*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "tank",
+        "wood": true,
+        "x": 540,
+        "scale": 1.1,
+        "label": "BIG FLOAT",
+        "back": true,
+        "fluid": "#3A1A0B",
+        "burst": true
+       }
+      ],
+      "camera": {
+       "zoom": 1.05,
+       "y": 0.55,
+       "shake": 0.6
+      },
+      "sfx": [
+       {
+        "type": "boom"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "A brown wall of root beer pours *out*. With foam on *top*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "tank",
+        "wood": true,
+        "x": 760,
+        "scale": 0.8,
+        "label": "BIG FLOAT",
+        "back": true,
+        "fluid": "#3A1A0B",
+        "burst": true
+       },
+       {
+        "type": "flood",
+        "level": 1500,
+        "color": "#3A1A0B",
+        "foam": true,
+        "wave": true
+       }
+      ],
+      "sfx": [
+       {
+        "type": "whoosh"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "1814. The burst vat smashed into the *others*. Like dominoes.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1814: ONE VAT BREAKS THE NEXT"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "shocked",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Three thousand five hundred fifty barrels. More than a million *pints*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "shocked",
+        "scale": 1.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1550,
+        "color": "#3A1A0B",
+        "foam": true
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 0,
+       "to": 1000000,
+       "label": "PINTS OF PORTER"
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "A wave of beer about fifteen feet *high*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1450,
+        "color": "#3A1A0B",
+        "foam": true,
+        "wave": true
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "THE WAVE",
+       "sub": "ABOUT 15 FEET HIGH",
+       "color": "#FF4A3D"
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "It smashed walls. It filled the streets of St Giles. Packed with *homes*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "sad",
+        "scale": 1.7
+       }
+      ],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1580,
+        "color": "#3A1A0B",
+        "foam": true
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "At the fair, it hits the stalls. The bouncy castle *floats*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "panic",
+        "expr": "scared",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "panic",
+        "expr": "scared",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "scared",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "panic",
+        "expr": "scared",
+        "depth": 0.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1450,
+        "color": "#3A1A0B",
+        "foam": true,
+        "rise": 1.2
+       }
+      ],
+      "camera": {
+       "zoom": 1.05,
+       "y": 0.55,
+       "shake": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "friend",
+     "say": "Jay! The kids' corner is *downhill*!",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "scared",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1560,
+        "color": "#3A1A0B",
+        "foam": true
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Jay looks for Milo. His spot is *empty*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "panic",
+        "expr": "scared",
+        "scale": 1.7
+       }
+      ],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1520,
+        "color": "#3A1A0B",
+        "foam": true
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Just foam. And a phone. *Still recording*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1480,
+        "color": "#3A1A0B",
+        "foam": true
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part four.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "Waist Deep",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part four. Milo's gone. His phone is still *recording*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1480,
+        "color": "#3A1A0B",
+        "foam": true
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "hero",
+     "say": "Milo! *MILO*!",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "panic",
+        "expr": "scared",
+        "scale": 1.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1500,
+        "color": "#3A1A0B",
+        "foam": true
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Jay and Nia wade in. Waist *deep*. It's *sticky*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.3,
+        "pose": "walk",
+        "expr": "angry",
+        "scale": 1.2
+       },
+       {
+        "id": "friend",
+        "x": 0.6,
+        "pose": "walk",
+        "expr": "angry",
+        "scale": 1.2
+       }
+      ],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1380,
+        "color": "#3A1A0B",
+        "foam": true
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "1814. Workers inside the brewery were trapped *waist-deep*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1814: WORKERS RESCUED WAIST-DEEP"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "sad",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Three were pulled out. Another was dug out of the rubble. *Alive*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "neutral",
+        "scale": 1.7
+       }
+      ],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1600,
+        "color": "#3A1A0B",
+        "foam": true
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Thermal scan. Small heat signal. Top of the *lemonade stand*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "think",
+        "scale": 1.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1480,
+        "color": "#3A1A0B",
+        "foam": true
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "SIGNAL",
+       "sub": "LEMONADE STAND ROOF",
+       "color": "#2FBF71"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "And there he is. On the roof. Holding a *cup*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "cheer",
+        "expr": "grin",
+        "scale": 1.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1500,
+        "color": "#3A1A0B",
+        "foam": true
+       }
+      ],
+      "sfx": [
+       {
+        "type": "ding"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "kid",
+     "say": "Guys. It's the best float I've ever *had*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "sit",
+        "expr": "grin",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1500,
+        "color": "#3A1A0B",
+        "foam": true
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "friend",
+     "say": "You scared us to *death*!",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1500,
+        "color": "#3A1A0B",
+        "foam": true
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Everyone is out. Sticky. Foamy. But *safe*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1620,
+        "color": "#3A1A0B",
+        "foam": true
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Then Grandpa Ezra says the thing nobody wants to *hear*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "sad",
+        "scale": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "In 1814, not everyone got *out*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "sad",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part five.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "Nobody's Fault",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part five. In 1814, not everyone got *out*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "sad",
+        "scale": 1.7
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "scientist",
+     "say": "The beer hit homes next to the brewery. Fast. Without *warning*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1500,
+        "color": "#3A1A0B",
+        "foam": true
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Eight people died. Women and *children*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1814: EIGHT LIVES LOST"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "sad",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "From *beer*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "shocked",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "From a hoop. That someone *saw*. An hour before.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "angry",
+        "scale": 1.6
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "THE WARNING",
+       "sub": "1 HOUR BEFORE",
+       "color": "#FF4A3D"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Back at the fair, the cleanup *starts*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1700,
+        "color": "#3A1A0B",
+        "foam": true
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Basements flooded. Cars brown. The whole town smells like *soda*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1650,
+        "color": "#3A1A0B",
+        "foam": true
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "A bee lands on Nia. Then *forty* more.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "panic",
+        "expr": "scared",
+        "scale": 1.8
+       }
+      ],
+      "sfx": [
+       {
+        "type": "alarm"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Then the mayor steps up. In a clean *suit*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "neutral",
+        "scale": 1.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "Folks, this was an *accident*. Nobody's *fault*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "smug",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "Just bad luck. An act of *nature*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "smug",
+        "scale": 1.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Jay. That's *exactly* what they said in 1814.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "angry",
+        "scale": 1.7
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part six.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "Act of God",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part six. Nobody's fault? They said that in *1814*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "angry",
+        "scale": 1.7
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "scientist",
+     "say": "Two days after the flood, there was an *inquest*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "OCT 19, 1814: THE INQUEST"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "think",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "The verdict: they died casually. Accidentally. By *misfortune*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "sad",
+        "scale": 1.7
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "VERDICT",
+       "sub": "BY MISFORTUNE",
+       "color": "#FF4A3D"
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Basically, an *act of God*. So the brewery paid no *compensation*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "angry",
+        "scale": 1.6
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "friend",
+     "say": "The families got *nothing*?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "angry",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "And the brewery? It got a tax *refund*. On the lost beer.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "angry",
+        "scale": 1.6
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "TAX REFUND",
+       "sub": "FOR THE LOST BEER",
+       "color": "#FFD400"
+      }
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "They got money back. For the beer that *killed* people.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "facepalm",
+        "expr": "angry",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "It saved them from going *bankrupt*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "sad",
+        "scale": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Nia looks at the mayor. Then at the *vat*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "angry",
+        "scale": 1.7
+       }
+      ],
+      "fx": [
+       {
+        "type": "tank",
+        "wood": true,
+        "x": 760,
+        "scale": 0.8,
+        "label": "BIG FLOAT",
+        "back": true,
+        "fluid": "#3A1A0B",
+        "burst": true
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "friend",
+     "say": "Who even *built* that thing?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Milo raises his hand. Sticky. Holding his *phone*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "phone",
+        "expr": "smug",
+        "scale": 1.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "kid",
+     "say": "I don't know. But I've got a video of the *hoop*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "smug",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part seven.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "The Video",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part seven. Milo has a *video*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "phone",
+        "expr": "smug",
+        "scale": 1.8
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "narrator",
+     "say": "Town hall. Monday night. Every seat *taken*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "idle",
+        "expr": "angry",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "idle",
+        "expr": "angry",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "angry",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "idle",
+        "expr": "angry",
+        "depth": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "Again. It was an act of *nature*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "smug",
+        "scale": 1.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Milo plugs in his phone. The screen goes *big*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "phone",
+        "expr": "neutral",
+        "scale": 1.6
+       }
+      ],
+      "sfx": [
+       {
+        "type": "ding"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "The hoop *slides*. Clank. A kid's voice: mister!",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "tank",
+        "wood": true,
+        "x": 540,
+        "scale": 1.1,
+        "label": "BIG FLOAT",
+        "back": true,
+        "fluid": "#3A1A0B",
+        "slip": true
+       }
+      ],
+      "sfx": [
+       {
+        "type": "hit"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "And a man's voice: it's *nothing*, kid.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "tank",
+        "wood": true,
+        "x": 540,
+        "scale": 1.1,
+        "label": "BIG FLOAT",
+        "back": true,
+        "fluid": "#3A1A0B",
+        "slip": true
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Fifty-two minutes later: *crack*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "tank",
+        "wood": true,
+        "x": 540,
+        "scale": 1.1,
+        "label": "BIG FLOAT",
+        "back": true,
+        "fluid": "#3A1A0B",
+        "burst": true
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 0,
+       "to": 52,
+       "suffix": " MIN",
+       "label": "WARNING IGNORED FOR"
+      },
+      "camera": {
+       "zoom": 1.05,
+       "y": 0.55,
+       "shake": 0.6
+      },
+      "sfx": [
+       {
+        "type": "boom"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "The room goes *silent*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "idle",
+        "expr": "shocked",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "idle",
+        "expr": "shocked",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "shocked",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "idle",
+        "expr": "shocked",
+        "depth": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "In 1814, there was no video. Just a worker's *word*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "sad",
+        "scale": 1.6
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "And the brewery lost about twenty-three thousand pounds. *Their* loss got counted.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.7
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "1814 BREWERY LOSS",
+       "sub": "ABOUT GBP 23,000",
+       "color": "#FF8A3D"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "The mayor stares at the screen. Then at Milo. Then at his *shoes*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "sad",
+        "scale": 1.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "Okay. It wasn't nature. It was *us*. And we'll pay.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "facepalm",
+        "expr": "sad",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part eight.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "Run",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Final part. The mayor says: *we'll pay*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "facepalm",
+        "expr": "sad",
+        "scale": 1.8
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "narrator",
+     "say": "Every flooded basement. Every brown car. Every *bee sting*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.5
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "TOWN FUND",
+       "sub": "EVERY BASEMENT PAID",
+       "color": "#2FBF71"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "And a new rule: every big tank gets checked. By someone who *listens*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "neutral",
+        "scale": 1.8
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "NEW RULE",
+       "sub": "CHECK EVERY TANK",
+       "color": "#2F7BFF"
+      }
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "Grandpa. What happened to the brewery in *London*?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "neutral",
+        "scale": 1.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "It kept brewing. For another hundred years.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "neutral",
+        "scale": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Today a theater stands on that spot. The *Dominion Theatre*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "TODAY: THE DOMINION THEATRE"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "happy",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "friend",
+     "say": "People watch musicals. Where the beer *wave* started?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "shocked",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Most of them have no idea. Now *you* do.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "smug",
+        "scale": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "One week later. The fair opens *again*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "cheer",
+        "expr": "happy",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "cheer",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "cheer",
+        "expr": "happy",
+        "depth": 0.5
+       }
+      ],
+      "sfx": [
+       {
+        "type": "powerup"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "No giant vat. Just one normal float. Per *person*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "cheer",
+        "expr": "grin",
+        "scale": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "kid",
+     "say": "I'm keeping the *mustache*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "grin",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "And Milo gets a medal. For *noticing*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "cheer",
+        "expr": "grin",
+        "scale": 1.8
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "MEDAL",
+       "sub": "FOR NOTICING",
+       "color": "#FFD400"
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "My new rule. If the hoop slips, don't count down. *Run*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "smug",
+        "scale": 1.7
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "BIT'S NEW RULE",
+       "sub": "HOOP SLIPS? RUN.",
+       "color": "#2F7BFF"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow for a new What if every day.",
+     "end": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "text": "*BEER* TSUNAMI?!",
+ "badge": "FULL STORY",
+ "cropY": 880,
+ "set": {
+  "type": "street",
+  "time": "day"
+ },
+ "fx": [
+  {
+   "type": "tank",
+   "wood": true,
+   "x": 380,
+   "scale": 0.9,
+   "burst": true,
+   "label": "BIG FLOAT",
+   "fluid": "#3A1A0B"
+  },
+  {
+   "type": "flood",
+   "level": 1330,
+   "color": "#3A1A0B",
+   "foam": true
+  }
+ ],
+ "cast": [
+  {
+   "id": "kid",
+   "x": 0.93,
+   "pose": "cheer",
+   "expr": "grin",
+   "scale": 1.0,
+   "y": 1640,
+   "facing": -1
+  },
+  {
+   "id": "hero",
+   "x": 0.72,
+   "pose": "panic",
+   "expr": "shocked",
+   "scale": 1.3,
+   "y": 1760
+  },
+  {
+   "id": "bit",
+   "x": 0.56,
+   "expr": "shocked",
+   "scale": 0.55,
+   "y": 1215
+  }
+ ]
+}

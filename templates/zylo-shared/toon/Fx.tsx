@@ -32,10 +32,12 @@ export type FxSpec =
   /** A giant riveted storage tank standing on the floor at x. `streaks` = brown leak streaks down the seams,
    *  `painted` = the streaks painted over (darker brown bands), `bulge` 0..1 = the sides swell and tremble,
    *  `burst` = the side splits and brown syrup gushes out. `back: true` draws it behind the cast. */
-  | { type: 'tank'; x?: number; scale?: number; label?: string; streaks?: boolean; painted?: boolean; bulge?: number; burst?: boolean; back?: boolean }
+  | { type: 'tank'; x?: number; scale?: number; label?: string; streaks?: boolean; painted?: boolean; bulge?: number; burst?: boolean; back?: boolean;
+      /** `wood` = a wooden vat: vertical staves held by iron hoops, no rivets; `slip` = one hoop has slid down and tilted. */
+      wood?: boolean; slip?: boolean; fluid?: string }
   /** Brown syrup over the bottom of the frame up to `level` (y). `wave` = a tall wave sweeps in from the left
    *  during the shot; `rise` = seconds to rise from the bottom; `color` override. */
-  | { type: 'flood'; level?: number; wave?: boolean; rise?: number; color?: string; back?: boolean }
+  | { type: 'flood'; level?: number; wave?: boolean; rise?: number; color?: string; back?: boolean; foam?: boolean }
   /** A pine forest on the ground line. `fallen` = every tree knocked flat, pointing away from `center` (x);
    *  trees within `poles` px of the center stand stripped like telegraph poles. `burnt` darkens it. */
   | { type: 'forest'; fallen?: boolean; center?: number; poles?: number; burnt?: boolean; y?: number; back?: boolean }
@@ -320,10 +322,19 @@ export const FxLayer: React.FC<{ fx: FxSpec[]; f: number; fps: number; layer?: '
             <g key={i} transform={`translate(${cx + jit} 0)`}>
               <ellipse cx={0} cy={FLOOR_Y + 6} rx={bw * 0.62} ry={34 * sc} fill="rgba(0,0,0,0.3)" />
               <g transform={`translate(0 ${FLOOR_Y}) scale(${sx} 1) translate(0 ${-FLOOR_Y})`}>
-                <path d={`M ${-bw / 2} ${top} L ${-bw / 2} ${FLOOR_Y} L ${bw / 2} ${FLOOR_Y} L ${bw / 2} ${top} Z`} fill={steel} stroke={INK} strokeWidth={9} />
+                <path d={`M ${-bw / 2} ${top} L ${-bw / 2} ${FLOOR_Y} L ${bw / 2} ${FLOOR_Y} L ${bw / 2} ${top} Z`} fill={e.wood ? '#A0652E' : steel} stroke={INK} strokeWidth={9} />
                 <rect x={-bw / 2} y={top} width={bw * 0.18} height={bh} fill="#FFFFFF" opacity={0.18} />
                 <rect x={bw * 0.28} y={top} width={bw * 0.22} height={bh} fill="#000000" opacity={0.14} />
-                {seams.map((k) => (
+                {e.wood && Array.from({ length: 9 }).map((_, k) => (
+                  <line key={`st${k}`} x1={-bw / 2 + (k + 1) * (bw / 10)} y1={top} x2={-bw / 2 + (k + 1) * (bw / 10)} y2={FLOOR_Y} stroke="#6B3E18" strokeWidth={4} />
+                ))}
+                {e.wood && seams.map((k, j) => {
+                  const slipped = e.slip && j === 1;
+                  const y = top + bh * k + (slipped ? bh * 0.09 : 0);
+                  const tilt = slipped ? 34 * sc * (1 + 0.15 * Math.sin(f / 3)) : 0;
+                  return <path key={`h${k}`} d={`M ${-bw / 2 - 8} ${y - tilt} L ${bw / 2 + 8} ${y + tilt}`} stroke="#3A3F47" strokeWidth={22 * sc} strokeLinecap="round" />;
+                })}
+                {!e.wood && seams.map((k) => (
                   <g key={k}>
                     <line x1={-bw / 2} y1={top + bh * k} x2={bw / 2} y2={top + bh * k} stroke={INK} strokeWidth={5} />
                     {Array.from({ length: 12 }).map((_, r) => (
@@ -342,7 +353,7 @@ export const FxLayer: React.FC<{ fx: FxSpec[]; f: number; fps: number; layer?: '
                     <rect key={j} x={bw * k - 40} y={top + bh * (0.15 + j * 0.2)} width={110} height={bh * 0.32} rx={14} fill="#6B4226" opacity={0.95} />
                   ))}
                 {/* roof */}
-                <path d={`M ${-bw / 2 - 10} ${top} L 0 ${top - 110 * sc} L ${bw / 2 + 10} ${top} Z`} fill="#7D8896" stroke={INK} strokeWidth={9} strokeLinejoin="round" />
+                <path d={`M ${-bw / 2 - 10} ${top} L 0 ${top - 110 * sc} L ${bw / 2 + 10} ${top} Z`} fill={e.wood ? '#7A4A20' : '#7D8896'} stroke={INK} strokeWidth={9} strokeLinejoin="round" />
                 {e.label && (
                   <g>
                     <rect x={-bw * 0.36} y={top + bh * 0.05} width={bw * 0.72} height={70 * sc} rx={10} fill="#FFD400" stroke={INK} strokeWidth={6} />
@@ -355,7 +366,7 @@ export const FxLayer: React.FC<{ fx: FxSpec[]; f: number; fps: number; layer?: '
                     {Array.from({ length: 6 }).map((_, j) => {
                       const y = top + bh * (0.35 + j * 0.1);
                       const reach = interpolate(f, [0, 18], [0, 380 + j * 40], clamp) * sc;
-                      return <path key={j} d={`M ${bw * 0.05} ${y} q ${reach * 0.6} ${-60 + j * 6} ${reach} ${120 + j * 30}`} stroke="#4A230A" strokeWidth={(46 - j * 3) * sc} fill="none" strokeLinecap="round" />;
+                      return <path key={j} d={`M ${bw * 0.05} ${y} q ${reach * 0.6} ${-60 + j * 6} ${reach} ${120 + j * 30}`} stroke={e.fluid ?? '#4A230A'} strokeWidth={(46 - j * 3) * sc} fill="none" strokeLinecap="round" />;
                     })}
                   </g>
                 )}
@@ -375,12 +386,16 @@ export const FxLayer: React.FC<{ fx: FxSpec[]; f: number; fps: number; layer?: '
           return (
             <g key={i}>
               <path d={d} fill={col} stroke={INK} strokeWidth={7} />
+              {e.foam && Array.from({ length: 16 }).map((_, k) => (
+                <circle key={`fo${k}`} cx={k * 72 + 20} cy={r + wav(k * 72 + 20) + 6} r={34 + rnd(k + 41) * 22} fill="#F4E9D8" stroke={INK} strokeWidth={4} />
+              ))}
               {Array.from({ length: 7 }).map((_, k) => (
                 <ellipse key={k} cx={((k * 173 + f * 2) % (W + 100)) - 50} cy={r + 60 + (k % 3) * 70} rx={60} ry={10} fill="#8A4A1C" opacity={0.6} />
               ))}
               {e.wave && (
                 <g transform={`translate(${wx} 0)`}>
                   <path d={`M -900 ${H} L -900 ${r - 40} C -500 ${r - 60}, -250 ${r - 700}, 0 ${r - 760} C 160 ${r - 790}, 300 ${r - 640}, 230 ${r - 520} C 160 ${r - 420}, 60 ${r - 560}, 110 ${r - 300} L 200 ${H} Z`} fill={col} stroke={INK} strokeWidth={9} strokeLinejoin="round" />
+                  {e.foam && <path d={`M -500 ${r - 300} C -250 ${r - 650}, 0 ${r - 790}, 150 ${r - 700} C 260 ${r - 630}, 250 ${r - 520}, 190 ${r - 480}`} stroke="#F4E9D8" strokeWidth={60} fill="none" strokeLinecap="round" />}
                   <path d={`M -300 ${r - 560} C -150 ${r - 700}, 60 ${r - 740}, 160 ${r - 640}`} stroke="#8A4A1C" strokeWidth={20} fill="none" strokeLinecap="round" opacity={0.8} />
                 </g>
               )}
