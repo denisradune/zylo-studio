@@ -142,3 +142,10 @@
 | 138 | 2026-12-12 | What If a Kid Got Lost in the Dark? 🌑 Part 6 #shorts | what-if: disaster (real history) (part6) | sources.md | https://youtube.com/shorts/XWzur7H1Xk8 |
 | 139 | 2026-12-12 | What If You Couldn't See Your Own Hand? 🌫️ Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/sgS1Oemgsig |
 | 140 | 2026-12-11 | 10 Gifts, $100 Total? Ask AI This #shorts | tips: AI (prompting) (part1) | original fiction | https://youtube.com/shorts/mp0dlzGxhFY |
+| 141 | 2026-12-12 | What If a Root Beer Tsunami Hit Your Town? 🍺 Part 1 #shorts | what-if: disaster (real history) (part1) | sources.md | https://youtube.com/shorts/LZhUVD0gdvY |
+| 142 | 2026-12-14 | What If a Beer Vat Burst in 1814? 🍺 Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/ONN27289s9I |
+| 143 | 2026-12-14 | What If a Fireboat Saved the Mayor? 🍯 Part 6 #shorts | what-if: disaster (real history) (part6) | sources.md | https://youtube.com/shorts/anglwEG6ZAU |
+| 144 | 2026-12-14 | What If a Cold Year Invented the Bike? ❄️ Part 5 #shorts | what-if: disaster (real history) (part5) | sources.md | https://youtube.com/shorts/TTOVL_l1Z6Q |
+| 145 | 2026-12-14 | What If You Followed the Blast? ☄️ Part 4 #shorts | what-if: disaster (real history) (part4) | sources.md | https://youtube.com/shorts/D8MiXDTXGjg |
+| 146 | 2026-12-14 | What If a Whole Town Lit Candles? 🌑 Part 7 #shorts | what-if: disaster (real history) (part7) | sources.md | https://youtube.com/shorts/ftCUlTRlAyI |
+| 147 | 2026-12-14 | What If the Sky Had a Lid? 🌫️ Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/ygcltTxVlBM |
