@@ -149,3 +149,4 @@
 | 145 | 2026-12-14 | What If You Followed the Blast? ☄️ Part 4 #shorts | what-if: disaster (real history) (part4) | sources.md | https://youtube.com/shorts/D8MiXDTXGjg |
 | 146 | 2026-12-14 | What If a Whole Town Lit Candles? 🌑 Part 7 #shorts | what-if: disaster (real history) (part7) | sources.md | https://youtube.com/shorts/ftCUlTRlAyI |
 | 147 | 2026-12-14 | What If the Sky Had a Lid? 🌫️ Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/ygcltTxVlBM |
+| 148 | 2026-12-13 | Forgot a Gift? Ask AI This (3 Hours Left) #shorts | tips: AI (prompting) (part1) | original fiction | https://youtube.com/shorts/E-xl9OZ8aWo |
