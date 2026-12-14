@@ -150,3 +150,11 @@
 | 146 | 2026-12-14 | What If a Whole Town Lit Candles? 🌑 Part 7 #shorts | what-if: disaster (real history) (part7) | sources.md | https://youtube.com/shorts/ftCUlTRlAyI |
 | 147 | 2026-12-14 | What If the Sky Had a Lid? 🌫️ Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/ygcltTxVlBM |
 | 148 | 2026-12-13 | Forgot a Gift? Ask AI This (3 Hours Left) #shorts | tips: AI (prompting) (part1) | original fiction | https://youtube.com/shorts/E-xl9OZ8aWo |
+| 149 | 2026-12-14 | What If a Rich Club's Dam Broke Above You? 🌊 Part 1 #shorts | what-if: disaster (real history) (part1) | sources.md | https://youtube.com/shorts/I6Ma2NpCd7U |
+| 150 | 2026-12-16 | What If a Million Pints Hit the Street? 🍺 Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/yJkv03x56nk |
+| 151 | 2026-12-16 | What If the Mayor Painted the Tank? 🍯 Part 7 #shorts | what-if: disaster (real history) (part7) | sources.md | https://youtube.com/shorts/7ca8Yu3eeWA |
+| 152 | 2026-12-16 | What If a Dam Was Lowered for a Road? 🌊 Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/qcIUkX1TeNY |
+| 153 | 2026-12-16 | What If Bad Weather Made Frankenstein? ❄️ Part 6 #shorts | what-if: disaster (real history) (part6) | sources.md | https://youtube.com/shorts/4LvkrdtzUR0 |
+| 154 | 2026-12-16 | What If the Trees Pointed to a Secret? ☄️ Part 5 #shorts | what-if: disaster (real history) (part5) | sources.md | https://youtube.com/shorts/8yvZ0BTI3RA |
+| 155 | 2026-12-16 | What If the Sun Came Back? 🌑 Part 8 #shorts | what-if: disaster (real history) (part8) | sources.md | https://youtube.com/shorts/xX-Pkptcf3k |
+| 156 | 2026-12-16 | What If the Snow Fell Grey? 🌫️ Part 4 #shorts | what-if: disaster (real history) (part4) | sources.md | https://youtube.com/shorts/XOz9LpnhRDA |
