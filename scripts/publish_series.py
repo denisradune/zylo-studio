@@ -8,7 +8,7 @@ Schedule and upload "What if...?" series without anyone touching them.
   scripts/publish_series.py status
 
 Schedule (Asia/Jerusalem): part i goes out on start + (i-1)*EVERY days at the series' slot; the full story
-(16:9, regular video, ~7 min) the day after the last part at FULL_AT. The slot is the first of SLOTS (rotating
+(16:9, regular video, ~7 min) the day after part FULL_AFTER_PART (owner, 2026-12-14: part 1) at FULL_AT. The slot is the first of SLOTS (rotating
 with the start date) whose times are free in every other scheduled series, so parallel series never collide;
 a full story that would land on the same evening as another one moves a day later.
 
@@ -35,6 +35,8 @@ import youtube_upload as yu  # noqa: E402
 TZ = ZoneInfo('Asia/Jerusalem')
 SLOTS = ['13:00', '15:00', '17:00', '19:00']
 FULL_AT = '21:00'
+# Owner's choice 2026-12-14: the full 16:9 story goes out the day after part 1 (no longer after the last part).
+FULL_AFTER_PART = 1
 EXTRA_SLOTS = ['20:00', '12:00', '14:00', '16:00', '18:00']  # only when all SLOTS are busy
 EVERY = 2  # days between parts
 HORIZON = 3  # only upload what goes out within this many days (keeps quota for what is due)
@@ -82,7 +84,7 @@ def schedule(d: Path, start: dt.date, slot: str | None, every: int = EVERY) -> N
     for k, x in zip(keys, days):
         meta[k]['publishAt'] = at(x, slot)
     if 'full' in meta:
-        fday = days[-1] + dt.timedelta(days=1)
+        fday = days[min(FULL_AFTER_PART, len(days)) - 1] + dt.timedelta(days=1)
         while at(fday, FULL_AT) in busy:
             fday += dt.timedelta(days=1)
         meta['full']['publishAt'] = at(fday, FULL_AT)

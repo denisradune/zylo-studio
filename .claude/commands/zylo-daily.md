@@ -17,7 +17,7 @@ python3 scripts/youtube_upload.py --check     # must print "expected": true, els
 
 ## 0b. Format and rhythm (the owner's choice)
 - Every story is **~7 minutes, told in detail**: 8 parts of ~55–70 s (130–160 spoken words, 20–24 lines each).
-  Parts go out **every 2 days**; the full story (16:9, chapters) the day after the last part.
+  Parts go out **every 2 days**; the full story (16:9, chapters) the day after **part 1** at 21:00 (owner's choice 2026-12-14 — full stories win big, so they no longer wait for part 8).
 - A **new series starts every 2 days**: if any series' part 1 goes out today or went out yesterday (see
   `publish_series.py status` / metadata `publishAt` of part 1s — this includes backlog/owner-scheduled series), today
   is an **upload day** — skip step 1a–2 for a new series and instead

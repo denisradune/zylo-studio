@@ -14,8 +14,8 @@ Audience: English-speaking 16–35, loves "wait, really?" moments. Talk to the o
 ## Cadence (fully automatic since 2026-11-01 — the owner does not touch it)
 - A scheduled task runs `/zylo-daily` every day ~10:23 Israel time.
 - Format (owner's choice, from 2026-11-01): every story is **~7 minutes, told in detail** — 8 parts of ~1 min,
-  one part **every 2 days**, then the full story as a regular 16:9 video (chapters + cartoon thumbnail) the day after
-  the last part at 21:00. A new series starts every 2 days; the days in between are upload days.
+  one part **every 2 days**, plus the full story as a regular 16:9 video (chapters + cartoon thumbnail) the day after
+  **part 1** at 21:00 (owner's answer 2026-12-14: "выпускай полные версии раньше"; before that it waited for part 8). A new series starts every 2 days; the days in between are upload days.
 - **Plus, every day (owner's request 2026-11-16): one standalone funny Short** (~45–60 s, rubric
   "what-if: comedy (…)") — relatable everyday cringe told to "you" (wrong chat, 2 a.m. accidental like, mom on
   speaker…), fast cuts, phone close-ups (`"type": "phone"` set), rules/escalation, a punchline twist at the end.
