@@ -1,0 +1,1331 @@
+{
+ "voiceover": "audio/voiceover.mp3",
+ "voiceoverSeconds": 51.976,
+ "tailSeconds": 0.8,
+ "words": [
+  {
+   "text": "Part",
+   "startMs": 143,
+   "endMs": 473,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "two.",
+   "startMs": 473,
+   "endMs": 953,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "A",
+   "startMs": 1337,
+   "endMs": 1467,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "club",
+   "startMs": 1467,
+   "endMs": 1887,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "dam.",
+   "startMs": 1887,
+   "endMs": 2340,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "Just",
+   "startMs": 2703,
+   "endMs": 2943,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "like",
+   "startMs": 2943,
+   "endMs": 3173,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "Johnstown.",
+   "startMs": 3173,
+   "endMs": 4132,
+   "line": 0,
+   "emph": true
+  },
+  {
+   "text": "Pennsylvania,",
+   "startMs": 4453,
+   "endMs": 5403,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "1889.",
+   "startMs": 5403,
+   "endMs": 8187,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "Above",
+   "startMs": 8533,
+   "endMs": 8863,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 8863,
+   "endMs": 8953,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "town",
+   "startMs": 8953,
+   "endMs": 9223,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "of",
+   "startMs": 9223,
+   "endMs": 9333,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "Johnstown:",
+   "startMs": 9333,
+   "endMs": 9993,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 9993,
+   "endMs": 10143,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "lake.",
+   "startMs": 10143,
+   "endMs": 11264,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "And",
+   "startMs": 11563,
+   "endMs": 11783,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "an",
+   "startMs": 11783,
+   "endMs": 11903,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "old",
+   "startMs": 11903,
+   "endMs": 12253,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "dam.",
+   "startMs": 12253,
+   "endMs": 12992,
+   "line": 1,
+   "emph": true
+  },
+  {
+   "text": "It",
+   "startMs": 13316,
+   "endMs": 13496,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "belonged",
+   "startMs": 13496,
+   "endMs": 14016,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "to",
+   "startMs": 14016,
+   "endMs": 14136,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 14136,
+   "endMs": 14206,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "private",
+   "startMs": 14206,
+   "endMs": 14576,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "club.",
+   "startMs": 14576,
+   "endMs": 15663,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "Rich",
+   "startMs": 16007,
+   "endMs": 16407,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "steel",
+   "startMs": 16407,
+   "endMs": 16627,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "men",
+   "startMs": 16627,
+   "endMs": 16937,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "from",
+   "startMs": 16937,
+   "endMs": 17137,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "Pittsburgh.",
+   "startMs": 17137,
+   "endMs": 18396,
+   "line": 2,
+   "emph": true
+  },
+  {
+   "text": "They",
+   "startMs": 18696,
+   "endMs": 18876,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "lowered",
+   "startMs": 18876,
+   "endMs": 19166,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 19166,
+   "endMs": 19266,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "dam",
+   "startMs": 19266,
+   "endMs": 19616,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "by",
+   "startMs": 19616,
+   "endMs": 19776,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "up",
+   "startMs": 19776,
+   "endMs": 19966,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "to",
+   "startMs": 19966,
+   "endMs": 20076,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "three",
+   "startMs": 20076,
+   "endMs": 20376,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "feet.",
+   "startMs": 20376,
+   "endMs": 20765,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "To",
+   "startMs": 21067,
+   "endMs": 21247,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "fit",
+   "startMs": 21247,
+   "endMs": 21427,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 21427,
+   "endMs": 21517,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "carriage",
+   "startMs": 21517,
+   "endMs": 21897,
+   "line": 3,
+   "emph": true
+  },
+  {
+   "text": "road.",
+   "startMs": 21897,
+   "endMs": 22389,
+   "line": 3,
+   "emph": true
+  },
+  {
+   "text": "They",
+   "startMs": 22671,
+   "endMs": 22851,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "put",
+   "startMs": 22851,
+   "endMs": 22941,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 22941,
+   "endMs": 23101,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "fish",
+   "startMs": 23101,
+   "endMs": 23291,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "screen",
+   "startMs": 23291,
+   "endMs": 23631,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "in",
+   "startMs": 23631,
+   "endMs": 23721,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 23721,
+   "endMs": 23791,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "spillway.",
+   "startMs": 23791,
+   "endMs": 24399,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "To",
+   "startMs": 24721,
+   "endMs": 24881,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "keep",
+   "startMs": 24881,
+   "endMs": 25141,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "their",
+   "startMs": 25141,
+   "endMs": 25381,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "fish",
+   "startMs": 25381,
+   "endMs": 25621,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "in.",
+   "startMs": 25621,
+   "endMs": 25980,
+   "line": 4,
+   "emph": true
+  },
+  {
+   "text": "And",
+   "startMs": 26304,
+   "endMs": 26574,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 26574,
+   "endMs": 26634,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "pipes",
+   "startMs": 26614,
+   "endMs": 26994,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "to",
+   "startMs": 26994,
+   "endMs": 27154,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "drain",
+   "startMs": 27154,
+   "endMs": 27464,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 27464,
+   "endMs": 27564,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "lake?",
+   "startMs": 27564,
+   "endMs": 28480,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "Sold",
+   "startMs": 28869,
+   "endMs": 29219,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "off",
+   "startMs": 29219,
+   "endMs": 29439,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "for",
+   "startMs": 29439,
+   "endMs": 29579,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "scrap.",
+   "startMs": 29579,
+   "endMs": 30725,
+   "line": 5,
+   "emph": true
+  },
+  {
+   "text": "Never",
+   "startMs": 31027,
+   "endMs": 31617,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "replaced.",
+   "startMs": 31617,
+   "endMs": 32413,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "So",
+   "startMs": 32695,
+   "endMs": 32855,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "when",
+   "startMs": 32855,
+   "endMs": 32985,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "it",
+   "startMs": 32985,
+   "endMs": 33065,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "rains,",
+   "startMs": 33065,
+   "endMs": 33515,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 33515,
+   "endMs": 33625,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "water",
+   "startMs": 33625,
+   "endMs": 33945,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "has",
+   "startMs": 33945,
+   "endMs": 34095,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "nowhere",
+   "startMs": 34095,
+   "endMs": 34435,
+   "line": 6,
+   "emph": true
+  },
+  {
+   "text": "to",
+   "startMs": 34435,
+   "endMs": 34565,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "go.",
+   "startMs": 34565,
+   "endMs": 34913,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "Then",
+   "startMs": 35365,
+   "endMs": 35675,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "came",
+   "startMs": 35675,
+   "endMs": 35915,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "May",
+   "startMs": 35915,
+   "endMs": 36175,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "1889.",
+   "startMs": 36175,
+   "endMs": 39077,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "The",
+   "startMs": 39403,
+   "endMs": 39583,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "biggest",
+   "startMs": 39583,
+   "endMs": 39943,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "rain",
+   "startMs": 39943,
+   "endMs": 40323,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "anyone",
+   "startMs": 40323,
+   "endMs": 40853,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "remembered.",
+   "startMs": 40853,
+   "endMs": 41941,
+   "line": 7,
+   "emph": true
+  },
+  {
+   "text": "Here,",
+   "startMs": 42287,
+   "endMs": 42617,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 42617,
+   "endMs": 42717,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "rain",
+   "startMs": 42717,
+   "endMs": 43077,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "gets",
+   "startMs": 43077,
+   "endMs": 43347,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "worse.",
+   "startMs": 43347,
+   "endMs": 43865,
+   "line": 8,
+   "emph": true
+  },
+  {
+   "text": "Lake",
+   "startMs": 44165,
+   "endMs": 44465,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "level:",
+   "startMs": 44465,
+   "endMs": 44855,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "rising.",
+   "startMs": 44855,
+   "endMs": 45509,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "Two",
+   "startMs": 45811,
+   "endMs": 46061,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "inches",
+   "startMs": 46061,
+   "endMs": 46451,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "an",
+   "startMs": 46451,
+   "endMs": 46511,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "hour.",
+   "startMs": 46511,
+   "endMs": 47027,
+   "line": 9,
+   "emph": true
+  },
+  {
+   "text": "By",
+   "startMs": 47351,
+   "endMs": 47541,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "midnight,",
+   "startMs": 47541,
+   "endMs": 47991,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 47991,
+   "endMs": 48181,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "water",
+   "startMs": 48181,
+   "endMs": 48571,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "is",
+   "startMs": 48571,
+   "endMs": 48751,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "touching",
+   "startMs": 48751,
+   "endMs": 49091,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 49091,
+   "endMs": 49221,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "road.",
+   "startMs": 49221,
+   "endMs": 49697,
+   "line": 10,
+   "emph": true
+  },
+  {
+   "text": "Follow",
+   "startMs": 50061,
+   "endMs": 50461,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "so",
+   "startMs": 50461,
+   "endMs": 50621,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "you",
+   "startMs": 50621,
+   "endMs": 50721,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "don't",
+   "startMs": 50721,
+   "endMs": 50891,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "miss",
+   "startMs": 50891,
+   "endMs": 51121,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "part",
+   "startMs": 51121,
+   "endMs": 51441,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "three.",
+   "startMs": 51441,
+   "endMs": 51939,
+   "line": 11,
+   "emph": false
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "start": 0.1,
+   "end": 4.191
+  },
+  {
+   "speaker": "scientist",
+   "start": 4.411,
+   "end": 13.053
+  },
+  {
+   "speaker": "scientist",
+   "start": 13.273,
+   "end": 18.455
+  },
+  {
+   "speaker": "bit",
+   "start": 18.675,
+   "end": 22.429
+  },
+  {
+   "speaker": "bit",
+   "start": 22.649,
+   "end": 26.041
+  },
+  {
+   "speaker": "scientist",
+   "start": 26.261,
+   "end": 32.475
+  },
+  {
+   "speaker": "hero",
+   "start": 32.695,
+   "end": 35.124
+  },
+  {
+   "speaker": "scientist",
+   "start": 35.344,
+   "end": 41.981
+  },
+  {
+   "speaker": "narrator",
+   "start": 42.201,
+   "end": 43.924
+  },
+  {
+   "speaker": "bit",
+   "start": 44.144,
+   "end": 47.088
+  },
+  {
+   "speaker": "narrator",
+   "start": 47.308,
+   "end": 49.756
+  },
+  {
+   "speaker": "narrator",
+   "start": 49.976,
+   "end": 51.976
+  }
+ ],
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "owner": "SUMMIT CLUB"
+ },
+ "music": "audio/music.mp3",
+ "musicVolume": 0.15,
+ "shots": [
+  {
+   "set": {
+    "type": "sky",
+    "time": "dusk"
+   },
+   "cast": [],
+   "fx": [
+    {
+     "type": "dam",
+     "lowered": true,
+     "screen": true,
+     "back": true,
+     "level": 1120
+    },
+    {
+     "type": "rain"
+    }
+   ],
+   "speaker": "narrator",
+   "start": 0.0,
+   "end": 2.175
+  },
+  {
+   "set": {
+    "type": "sky",
+    "time": "dusk"
+   },
+   "cast": [],
+   "fx": [
+    {
+     "type": "dam",
+     "lowered": true,
+     "screen": true,
+     "back": true,
+     "level": 1120
+    },
+    {
+     "type": "rain"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "sfx": [],
+   "speaker": "narrator",
+   "start": 2.175,
+   "end": 4.351
+  },
+  {
+   "set": {
+    "type": "news",
+    "headline": "1889: JOHNSTOWN, PENNSYLVANIA"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.8,
+     "expr": "think",
+     "scale": 0.9
+    }
+   ],
+   "speaker": "scientist",
+   "start": 4.351,
+   "end": 8.782
+  },
+  {
+   "set": {
+    "type": "news",
+    "headline": "1889: JOHNSTOWN, PENNSYLVANIA"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.8,
+     "expr": "think",
+     "scale": 0.9,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "scientist",
+   "start": 8.782,
+   "end": 13.213
+  },
+  {
+   "set": {
+    "type": "room",
+    "time": "dusk"
+   },
+   "cast": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "pose": "point",
+     "expr": "neutral",
+     "scale": 1.7
+    }
+   ],
+   "ui": {
+    "type": "card",
+    "text": "SOUTH FORK CLUB",
+    "sub": "FISHING AND HUNTING",
+    "color": "#2F7BFF"
+   },
+   "speaker": "scientist",
+   "start": 13.213,
+   "end": 18.615
+  },
+  {
+   "set": {
+    "type": "sky",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.8,
+     "expr": "angry",
+     "scale": 0.9
+    }
+   ],
+   "fx": [
+    {
+     "type": "dam",
+     "lowered": true,
+     "screen": true,
+     "back": true,
+     "level": 1200
+    }
+   ],
+   "ui": {
+    "type": "counter",
+    "from": 0,
+    "to": 3,
+    "suffix": " FT",
+    "label": "DAM LOWERED BY"
+   },
+   "speaker": "bit",
+   "start": 18.615,
+   "end": 22.589
+  },
+  {
+   "set": {
+    "type": "sky",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.8,
+     "expr": "angry",
+     "scale": 0.9
+    }
+   ],
+   "fx": [
+    {
+     "type": "dam",
+     "lowered": true,
+     "screen": true,
+     "back": true,
+     "level": 1200
+    }
+   ],
+   "speaker": "bit",
+   "start": 22.589,
+   "end": 24.395
+  },
+  {
+   "set": {
+    "type": "sky",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.8,
+     "expr": "angry",
+     "scale": 0.9,
+     "enter": "none"
+    }
+   ],
+   "fx": [
+    {
+     "type": "dam",
+     "lowered": true,
+     "screen": true,
+     "back": true,
+     "level": 1200
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.8,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "sfx": [],
+   "speaker": "bit",
+   "start": 24.395,
+   "end": 26.201
+  },
+  {
+   "set": {
+    "type": "room",
+    "time": "dusk"
+   },
+   "cast": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "pose": "shrug",
+     "expr": "angry",
+     "scale": 1.7
+    }
+   ],
+   "ui": {
+    "type": "card",
+    "text": "RELIEF PIPES",
+    "sub": "SOLD FOR SCRAP",
+    "color": "#FF4A3D"
+   },
+   "speaker": "scientist",
+   "start": 26.201,
+   "end": 32.635
+  },
+  {
+   "set": {
+    "type": "room",
+    "time": "dusk"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "facepalm",
+     "expr": "scared",
+     "scale": 1.9
+    }
+   ],
+   "camera": {
+    "zoom": 1.1,
+    "y": 0.6
+   },
+   "speaker": "hero",
+   "start": 32.635,
+   "end": 35.284
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "dusk"
+   },
+   "cast": [],
+   "fx": [
+    {
+     "type": "rain"
+    }
+   ],
+   "speaker": "scientist",
+   "start": 35.284,
+   "end": 38.712
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "dusk"
+   },
+   "cast": [],
+   "fx": [
+    {
+     "type": "rain"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "sfx": [],
+   "speaker": "scientist",
+   "start": 38.712,
+   "end": 42.141
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "dusk"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.15,
+     "pose": "idle",
+     "expr": "scared",
+     "depth": 0.5
+    },
+    {
+     "id": "friend",
+     "x": 0.38,
+     "pose": "idle",
+     "expr": "scared",
+     "depth": 0.6
+    },
+    {
+     "id": "boss",
+     "x": 0.62,
+     "pose": "idle",
+     "expr": "scared",
+     "depth": 0.6
+    },
+    {
+     "id": "scientist",
+     "x": 0.85,
+     "pose": "idle",
+     "expr": "scared",
+     "depth": 0.5
+    }
+   ],
+   "fx": [
+    {
+     "type": "rain"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh"
+    }
+   ],
+   "speaker": "narrator",
+   "start": 42.141,
+   "end": 44.084
+  },
+  {
+   "set": {
+    "type": "sky",
+    "time": "dusk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.8,
+     "expr": "shocked",
+     "scale": 0.9
+    }
+   ],
+   "fx": [
+    {
+     "type": "dam",
+     "lowered": true,
+     "screen": true,
+     "back": true,
+     "level": 1020
+    },
+    {
+     "type": "rain"
+    }
+   ],
+   "ui": {
+    "type": "counter",
+    "from": 90,
+    "to": 98,
+    "suffix": "%",
+    "label": "LAKE FULL"
+   },
+   "speaker": "bit",
+   "start": 44.084,
+   "end": 47.248
+  },
+  {
+   "set": {
+    "type": "sky",
+    "time": "dusk"
+   },
+   "cast": [],
+   "fx": [
+    {
+     "type": "dam",
+     "lowered": true,
+     "screen": true,
+     "back": true,
+     "overflow": true
+    },
+    {
+     "type": "rain"
+    }
+   ],
+   "camera": {
+    "zoom": 1.15,
+    "y": 0.5,
+    "push": 0.12
+   },
+   "sfx": [
+    {
+     "type": "riser"
+    },
+    {
+     "type": "hit",
+     "at": 0.9
+    }
+   ],
+   "speaker": "narrator",
+   "start": 47.248,
+   "end": 49.916
+  }
+ ],
+ "endStart": 49.916,
+ "endText": "PART 3",
+ "endSub": "Follow \u2014 it drops in 2 days",
+ "partLabel": "PART 2/8"
+}
