@@ -1,0 +1,395 @@
+{
+ "mood": "tension",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "owner": "SUMMIT CLUB"
+ },
+ "title": "What If a Rich Club's Dam Broke Above Your Town? (Part 1)",
+ "seed": 8901,
+ "partLabel": "PART 1/8",
+ "end": {
+  "text": "PART 2",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "What if a rich club's dam *broke* above your town?",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "dusk"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "dam",
+      "lowered": true,
+      "screen": true,
+      "back": true,
+      "breach": true
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "boom",
+      "at": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "It's been raining for *three days*. Hard.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.15,
+      "pose": "idle",
+      "expr": "sad",
+      "depth": 0.5
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "idle",
+      "expr": "sad",
+      "depth": 0.6
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "idle",
+      "expr": "sad",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "idle",
+      "expr": "sad",
+      "depth": 0.5
+     }
+    ],
+    "fx": [
+     {
+      "type": "rain"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Up the valley sits Lake Bellmore. It belongs to the *Summit Club*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "dam",
+      "lowered": true,
+      "screen": true,
+      "back": true,
+      "level": 1180
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "SUMMIT CLUB",
+     "sub": "MEMBERS ONLY",
+     "color": "#2F7BFF"
+    }
+   }
+  },
+  {
+   "speaker": "friend",
+   "say": "Rich people. Sailboats. A *private* lake. Above *our* houses.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "angry",
+      "scale": 1.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "rain"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Jay and Bit hike up to look at the *dam*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.78,
+      "pose": "walk",
+      "expr": "neutral",
+      "scale": 0.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "dam",
+      "lowered": true,
+      "screen": true,
+      "back": true,
+      "level": 1150
+     },
+     {
+      "type": "rain"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "The top was flattened. For a road. For their *cars*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "think",
+      "scale": 0.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "dam",
+      "lowered": true,
+      "screen": true,
+      "back": true,
+      "level": 1150
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "THE DAM TOP",
+     "sub": "LOWERED FOR A ROAD",
+     "color": "#FF8A3D"
+    }
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "And what's that *grate*? In the overflow?",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.8,
+      "pose": "point",
+      "expr": "shocked",
+      "scale": 1.0
+     }
+    ],
+    "fx": [
+     {
+      "type": "dam",
+      "lowered": true,
+      "screen": true,
+      "back": true,
+      "level": 1140
+     },
+     {
+      "type": "rain"
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "A man in a club jacket smiles. And *explains*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "owner",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "smug",
+      "scale": 1.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "rain"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "owner",
+   "say": "A fish screen. Keeps the trout *in*. Members love the trout.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "owner",
+      "x": 0.5,
+      "pose": "shrug",
+      "expr": "grin",
+      "scale": 1.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "rain"
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Jay. It's full of branches. The water can't get *out*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "shocked",
+      "scale": 0.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "dam",
+      "lowered": true,
+      "screen": true,
+      "back": true,
+      "level": 1120
+     },
+     {
+      "type": "rain"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Back home, Grandpa Ezra sees the photos. And goes *pale*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "phone",
+      "expr": "scared",
+      "scale": 1.7
+     }
+    ],
+    "fx": [
+     {
+      "type": "rain"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "A club lake. A lowered dam. A fish screen. That's *Johnstown*. 1889.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "scared",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part two.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}
