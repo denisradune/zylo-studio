@@ -1,0 +1,341 @@
+{
+ "mood": "tension",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "owner": "SUMMIT CLUB"
+ },
+ "title": "What If a Rich Club's Dam Broke Above Your Town? (Part 4)",
+ "seed": 8904,
+ "partLabel": "PART 4/8",
+ "end": {
+  "text": "PART 5",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part four. Bit's sensor at the dam went *silent*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "glitch",
+      "scale": 0.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "dam",
+      "lowered": true,
+      "screen": true,
+      "back": true,
+      "overflow": true
+     },
+     {
+      "type": "rain"
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "scientist",
+   "say": "1889. Between two fifty and two fifty-five p.m. The dam *broke*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "2:50 PM: THE DAM BREAKS"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "shocked",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Here, it goes the same way. The middle just *washes out*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "dusk"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "dam",
+      "lowered": true,
+      "screen": true,
+      "back": true,
+      "breach": true
+     },
+     {
+      "type": "rain"
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "boom"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "In 1889: fourteen and a half million cubic meters of water. *Let go*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.85,
+      "expr": "shocked",
+      "scale": 0.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "dam",
+      "lowered": true,
+      "screen": true,
+      "back": true,
+      "breach": true
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 0,
+     "to": 14550000,
+     "suffix": " M\u00b3",
+     "label": "WATER RELEASED"
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "For a while, it flowed like the *Mississippi River*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "dusk"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "dam",
+      "lowered": true,
+      "screen": true,
+      "back": true,
+      "breach": true
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "FLOW RATE",
+     "sub": "LIKE THE MISSISSIPPI",
+     "color": "#FF4A3D"
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "A wave thirty to sixty feet high. Full of trees. Houses. *Trains*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1500,
+      "color": "#3E7FB0",
+      "wave": true
+     }
+    ],
+    "sfx": [
+     {
+      "type": "whoosh"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "Bit. How long until it gets *here*?",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "panic",
+      "expr": "scared",
+      "scale": 1.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "rain"
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Johnstown was fourteen miles away. The water took about an *hour*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "think",
+      "scale": 1.6
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 60,
+     "to": 0,
+     "suffix": " MIN",
+     "label": "TO JOHNSTOWN, 1889"
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "We're nine miles away. So: maybe *forty minutes*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "scared",
+      "scale": 1.6
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 40,
+     "to": 39,
+     "suffix": " MIN",
+     "label": "TO US"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Jay grabs the mayor's megaphone. Out of his *hand*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.3,
+      "pose": "point",
+      "expr": "angry",
+      "scale": 1.3
+     },
+     {
+      "id": "boss",
+      "x": 0.7,
+      "pose": "panic",
+      "expr": "shocked",
+      "scale": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "type": "rain"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "EVERYONE. UPHILL. *NOW*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "angry",
+      "scale": 1.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "rain"
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part five.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}

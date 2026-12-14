@@ -444,10 +444,10 @@ export const FxLayer: React.FC<{ fx: FxSpec[]; f: number; fps: number; layer?: '
         }
         case 'dam': {
           const dx = e.x ?? 620;
-          const crest = FLOOR_Y - (e.lowered ? 330 : 370);
+          const crest = FLOOR_Y - (e.lowered ? 560 : 610);
           const lvl = Math.max(crest - (e.overflow || e.breach ? 14 : -40), e.level ?? crest + 60);
           const water = '#3E7FB0';
-          const tw = e.lowered ? 170 : 110;
+          const tw = e.lowered ? 200 : 130;
           const t = e.breach ? interpolate(f, [0, 1.4 * fps], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) }) : 0;
           const lakeTop = lvl + t * 240;
           return (
@@ -456,8 +456,8 @@ export const FxLayer: React.FC<{ fx: FxSpec[]; f: number; fps: number; layer?: '
               {Array.from({ length: 5 }).map((_, k) => (
                 <path key={k} d={`M ${40 + k * 110 + ((f * 1.5) % 40)} ${lakeTop + 40 + (k % 2) * 30} q 20 -10 40 0`} stroke="#9CCAE8" strokeWidth={5} fill="none" />
               ))}
-              <path d={`M ${dx - 300} ${FLOOR_Y + 140} L ${dx - tw / 2} ${crest} L ${dx + tw / 2} ${crest} L ${dx + 300} ${FLOOR_Y + 140} Z`} fill="#7A8B4A" stroke={INK} strokeWidth={9} strokeLinejoin="round" />
-              <path d={`M ${dx - 300} ${FLOOR_Y + 140} L ${dx - tw / 2} ${crest} L ${dx - tw / 2 + 30} ${crest} L ${dx - 250} ${FLOOR_Y + 140} Z`} fill="#8E7B55" opacity={0.6} />
+              <path d={`M ${dx - 440} ${FLOOR_Y + 140} L ${dx - tw / 2} ${crest} L ${dx + tw / 2} ${crest} L ${dx + 440} ${FLOOR_Y + 140} Z`} fill="#7A8B4A" stroke={INK} strokeWidth={9} strokeLinejoin="round" />
+              <path d={`M ${dx - 440} ${FLOOR_Y + 140} L ${dx - tw / 2} ${crest} L ${dx - tw / 2 + 30} ${crest} L ${dx - 380} ${FLOOR_Y + 140} Z`} fill="#8E7B55" opacity={0.6} />
               {e.lowered && <line x1={dx - tw / 2 + 12} y1={crest - 4} x2={dx + tw / 2 - 12} y2={crest - 4} stroke="#FFD400" strokeWidth={6} strokeDasharray="18 14" />}
               {e.screen && (
                 <g>
@@ -470,11 +470,11 @@ export const FxLayer: React.FC<{ fx: FxSpec[]; f: number; fps: number; layer?: '
                 </g>
               )}
               {e.overflow && !e.breach && (
-                <path d={`M ${dx - tw / 2} ${crest - 10} L ${dx + tw / 2} ${crest - 10} Q ${dx + tw / 2 + 120} ${crest + 60 + Math.sin(f / 3) * 6} ${dx + 280} ${FLOOR_Y + 120} L ${dx + 230} ${FLOOR_Y + 120} Q ${dx + tw / 2 + 60} ${crest + 90} ${dx + tw / 2 - 10} ${crest + 14} Z`} fill={water} opacity={0.92} stroke={INK} strokeWidth={5} />
+                <path d={`M ${dx - tw / 2} ${crest - 10} L ${dx + tw / 2} ${crest - 10} Q ${dx + tw / 2 + 120} ${crest + 60 + Math.sin(f / 3) * 6} ${dx + 420} ${FLOOR_Y + 120} L ${dx + 360} ${FLOOR_Y + 120} Q ${dx + tw / 2 + 60} ${crest + 90} ${dx + tw / 2 - 10} ${crest + 14} Z`} fill={water} opacity={0.92} stroke={INK} strokeWidth={5} />
               )}
               {e.breach && (
                 <g>
-                  <path d={`M ${dx - 150} ${FLOOR_Y + 140} L ${dx - 60} ${crest - 6} L ${dx + 60} ${crest - 6} L ${dx + 150} ${FLOOR_Y + 140} Z`} fill={water} stroke={INK} strokeWidth={7} />
+                  <path d={`M ${dx - 200} ${FLOOR_Y + 140} L ${dx - 90} ${crest - 6} L ${dx + 90} ${crest - 6} L ${dx + 200} ${FLOOR_Y + 140} Z`} fill={water} stroke={INK} strokeWidth={7} />
                   <path d={`M ${dx} ${lakeTop} C ${dx + 200} ${lakeTop - 40}, ${dx + 380 + t * 300} ${FLOOR_Y - 220}, ${W + 80} ${FLOOR_Y - 120 + t * 60} L ${W + 80} ${FLOOR_Y + 160} L ${dx} ${FLOOR_Y + 160} Z`} fill={water} stroke={INK} strokeWidth={8} />
                   {Array.from({ length: 8 }).map((_, k) => (
                     <circle key={k} cx={dx + 120 + k * 90 + ((f * 6) % 90)} cy={FLOOR_Y - 170 + Math.sin(k + f / 4) * 30} r={18 + rnd(k + 5) * 16} fill="#DCEFFA" stroke={INK} strokeWidth={3} />
