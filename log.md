@@ -158,3 +158,5 @@
 | 154 | 2026-12-16 | What If the Trees Pointed to a Secret? ☄️ Part 5 #shorts | what-if: disaster (real history) (part5) | sources.md | https://youtube.com/shorts/8yvZ0BTI3RA |
 | 155 | 2026-12-16 | What If the Sun Came Back? 🌑 Part 8 #shorts | what-if: disaster (real history) (part8) | sources.md | https://youtube.com/shorts/xX-Pkptcf3k |
 | 156 | 2026-12-16 | What If the Snow Fell Grey? 🌫️ Part 4 #shorts | what-if: disaster (real history) (part4) | sources.md | https://youtube.com/shorts/XOz9LpnhRDA |
+| 157 | 2026-12-15 | What If a Rich Club's Dam Broke Above You? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/lIFqiugDk4w |
+| 158 | 2026-12-16 | What If a Wave of Syrup Hit Your Street? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/bAqBkVqAvVo |
