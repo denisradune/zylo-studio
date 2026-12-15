@@ -39,6 +39,9 @@ FULL_AT = '21:00'
 FULL_AFTER_PART = 1
 EXTRA_SLOTS = ['20:00', '12:00', '14:00', '16:00', '18:00']  # only when all SLOTS are busy
 EVERY = 2  # days between parts
+# The channel also has its own rolling-24h upload limit (hit on 2026-12-15 after 10 uploads in one run):
+# cap each run so one day never bursts; the 3-day horizon leaves room to catch up.
+MAX_PER_RUN = 7
 HORIZON = 3  # only upload what goes out within this many days (keeps quota for what is due)
 PY = str(ROOT / '.venv/bin/python')
 
@@ -209,7 +212,7 @@ def main():
     s.add_argument('--every', type=int, default=EVERY, help='days between parts')
     u = sub.add_parser('upload')
     u.add_argument('series_dir', nargs='*')
-    u.add_argument('--max', type=int)
+    u.add_argument('--max', type=int, default=MAX_PER_RUN)
     u.add_argument('--horizon', type=float, default=HORIZON, help='days ahead to upload')
     sub.add_parser('status')
     a = ap.parse_args()
