@@ -160,3 +160,9 @@
 | 156 | 2026-12-16 | What If the Snow Fell Grey? 🌫️ Part 4 #shorts | what-if: disaster (real history) (part4) | sources.md | https://youtube.com/shorts/XOz9LpnhRDA |
 | 157 | 2026-12-15 | What If a Rich Club's Dam Broke Above You? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/lIFqiugDk4w |
 | 158 | 2026-12-16 | What If a Wave of Syrup Hit Your Street? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/bAqBkVqAvVo |
+| 159 | 2026-12-15 | Got a Gift You Hate? Ask AI This Thank-You #shorts | tips: AI (prompting) (part1) | original fiction | https://youtube.com/shorts/9Is7g3uMaXg |
+| 160 | 2026-12-17 | What If the Sky Went Dark at Noon Today? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/ukTSwOUHtQ4 |
+| 161 | 2026-12-18 | What If You Were Waist-Deep in Soda? 🍺 Part 4 #shorts | what-if: disaster (real history) (part4) | sources.md | https://youtube.com/shorts/aTFfSdZLrKE |
+| 162 | 2026-12-18 | What If the Harbor Stayed Brown? 🍯 Part 8 #shorts | what-if: disaster (real history) (part8) | sources.md | https://youtube.com/shorts/TfSzV4cKO50 |
+| 163 | 2026-12-18 | What If the Warning Came Too Late? 🌊 Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/PKF7EeyS2cA |
+| 164 | 2026-12-18 | What If a Robot Heated a Greenhouse? ❄️ Part 7 #shorts | what-if: disaster (real history) (part7) | sources.md | https://youtube.com/shorts/xQnAeUKEABY |
