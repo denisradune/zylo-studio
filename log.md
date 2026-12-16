@@ -166,3 +166,7 @@
 | 162 | 2026-12-18 | What If the Harbor Stayed Brown? 🍯 Part 8 #shorts | what-if: disaster (real history) (part8) | sources.md | https://youtube.com/shorts/TfSzV4cKO50 |
 | 163 | 2026-12-18 | What If the Warning Came Too Late? 🌊 Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/PKF7EeyS2cA |
 | 164 | 2026-12-18 | What If a Robot Heated a Greenhouse? ❄️ Part 7 #shorts | what-if: disaster (real history) (part7) | sources.md | https://youtube.com/shorts/xQnAeUKEABY |
+| 165 | 2026-12-16 | What If a Burning Ship Exploded Near You? 💥 Part 1 #shorts | what-if: disaster (real history) (part1) | sources.md | https://youtube.com/shorts/biBLjaZYCi0 |
+| 166 | 2026-12-18 | What If a Ship Hid Its Deadly Cargo? 💥 Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/rLZyyUa1YZ0 |
+| 167 | 2026-12-18 | What If There Was No Crater? ☄️ Part 6 #shorts | what-if: disaster (real history) (part6) | sources.md | https://youtube.com/shorts/qGBTOW_fpis |
+| 168 | 2026-12-18 | What If a Town Ran Out of Flowers? 🌫️ Part 5 #shorts | what-if: disaster (real history) (part5) | sources.md | https://youtube.com/shorts/i40HjNYKK_I |
