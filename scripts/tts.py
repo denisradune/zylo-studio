@@ -34,7 +34,7 @@ PAUSE = {'.': 0.30, '!': 0.30, '?': 0.38, '…': 0.40}
 def load_voice():
     cfg = json.loads((ROOT / 'brand/voice.json').read_text())
     k = Kokoro(str(ROOT / '.models/kokoro-v1.0.onnx'), str(ROOT / '.models/voices-v1.0.bin'))
-    style = np.load(ROOT / cfg['style_file'])
+    style = np.load(ROOT / cfg['style_file']) if 'style_file' in cfg else k.get_voice_style(cfg['voice'])
     return k, style, cfg
 
 

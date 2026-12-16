@@ -1,17 +1,73 @@
 {
-  "_doc": "Speaker -> Kokoro voice. 'narrator' is the brand voice (brand/voice.json). fx 'robot' adds Bit's metallic tint.",
-  "narrator": {"style_file": "brand/zylo-voice.npy", "lang": "en-us", "speed": 1.0},
-  "hero": {"voice": "am_puck", "lang": "en-us", "speed": 1.05},
-  "bit": {"voice": "bf_emma", "lang": "en-gb", "speed": 1.05, "fx": "robot"},
-  "friend": {"voice": "af_bella", "lang": "en-us", "speed": 1.0},
-  "boss": {"voice": "bm_george", "lang": "en-gb", "speed": 0.95},
-  "scientist": {"voice": "bm_fable", "lang": "en-gb", "speed": 1.0},
-  "kid": {"voice": "af_nicole", "lang": "en-us", "speed": 1.1},
-  "soldier": {"voice": "am_fenrir", "lang": "en-us", "speed": 1.0},
-  "owner": {"voice": "bm_lewis", "lang": "en-gb", "speed": 0.92},
-  "dealer": {"voice": "af_sarah", "lang": "en-us", "speed": 1.0},
-  "gambler": {"voice": "am_eric", "lang": "en-us", "speed": 1.08},
-  "santa": {"voice": "am_santa", "lang": "en-us", "speed": 0.95},
-  "elf": {"voice": "af_sky", "lang": "en-us", "speed": 1.12},
-  "zombie": {"voice": "am_onyx", "lang": "en-us", "speed": 0.8}
+ "_doc": "Speaker -> Kokoro voice. Owner 2026-12-16: 'not like a robot' -> the most natural Kokoro voices (af_heart A, af_bella A-, bf_emma/af_nicole B-), no robot fx on Bit any more. Old table in git history.",
+ "narrator": {
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 1.0
+ },
+ "hero": {
+  "voice": "am_puck",
+  "lang": "en-us",
+  "speed": 1.02
+ },
+ "bit": {
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 1.0
+ },
+ "friend": {
+  "voice": "af_bella",
+  "lang": "en-us",
+  "speed": 1.0
+ },
+ "boss": {
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.97
+ },
+ "scientist": {
+  "voice": "am_michael",
+  "lang": "en-us",
+  "speed": 0.95
+ },
+ "kid": {
+  "voice": "af_nicole",
+  "lang": "en-us",
+  "speed": 1.05
+ },
+ "soldier": {
+  "voice": "am_fenrir",
+  "lang": "en-us",
+  "speed": 1.0
+ },
+ "owner": {
+  "voice": "bm_lewis",
+  "lang": "en-gb",
+  "speed": 0.95
+ },
+ "dealer": {
+  "voice": "af_sarah",
+  "lang": "en-us",
+  "speed": 1.0
+ },
+ "gambler": {
+  "voice": "am_eric",
+  "lang": "en-us",
+  "speed": 1.05
+ },
+ "santa": {
+  "voice": "am_santa",
+  "lang": "en-us",
+  "speed": 0.95
+ },
+ "elf": {
+  "voice": "af_sky",
+  "lang": "en-us",
+  "speed": 1.08
+ },
+ "zombie": {
+  "voice": "am_onyx",
+  "lang": "en-us",
+  "speed": 0.85
+ }
 }
