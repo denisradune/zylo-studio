@@ -41,7 +41,7 @@ EXTRA_SLOTS = ['20:00', '12:00', '14:00', '16:00', '18:00']  # only when all SLO
 EVERY = 2  # days between parts
 # The channel also has its own rolling-24h upload limit (hit on 2026-12-15 after 10 uploads in one run):
 # cap each run so one day never bursts; the 3-day horizon leaves room to catch up.
-MAX_PER_RUN = 7
+MAX_PER_RUN = 6  # the channel limit looks like ~10 uploads per rolling 24h (hit again 12-16 at 6+4)
 HORIZON = 3  # only upload what goes out within this many days (keeps quota for what is due)
 PY = str(ROOT / '.venv/bin/python')
 
