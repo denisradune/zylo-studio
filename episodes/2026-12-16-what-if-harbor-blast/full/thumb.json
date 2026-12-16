@@ -1,0 +1,51 @@
+{
+ "text": "*SHIP* EXPLODED?!",
+ "badge": "FULL STORY",
+ "cropY": 880,
+ "set": {
+  "type": "harbor",
+  "time": "red"
+ },
+ "fx": [
+  {
+   "type": "ship",
+   "x": 340,
+   "y": 1180,
+   "scale": 0.9,
+   "fire": true,
+   "label": "STARBURST"
+  },
+  {
+   "type": "glow",
+   "x": 340,
+   "y": 1000,
+   "r": 420
+  }
+ ],
+ "cast": [
+  {
+   "id": "kid",
+   "x": 0.93,
+   "pose": "panic",
+   "expr": "scared",
+   "scale": 1.0,
+   "y": 1640,
+   "facing": -1
+  },
+  {
+   "id": "hero",
+   "x": 0.72,
+   "pose": "panic",
+   "expr": "shocked",
+   "scale": 1.3,
+   "y": 1760
+  },
+  {
+   "id": "bit",
+   "x": 0.56,
+   "expr": "shocked",
+   "scale": 0.55,
+   "y": 1215
+  }
+ ]
+}

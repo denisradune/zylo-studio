@@ -48,6 +48,9 @@ export type FxSpec =
    *  `lowered` = flattened crest with a road; `screen` = clogged grate in the spillway; `overflow` = water pouring over
    *  the crest; `breach` = the middle washes out and the lake rushes right. */
   | { type: 'dam'; x?: number; level?: number; lowered?: boolean; screen?: boolean; overflow?: boolean; breach?: boolean; back?: boolean }
+  /** A cargo ship side-on, sitting in the water at y (waterline). `fire` = flames on deck + a black smoke column;
+   *  `label` on the hull; `scale`, `facing` (-1 flips). */
+  | { type: 'ship'; x?: number; y?: number; scale?: number; fire?: boolean; label?: string; color?: string; facing?: number; back?: boolean }
   | { type: 'smog'; density?: number; thicken?: number; lamps?: [number, number][]; color?: string; back?: boolean };
 
 /** Camera shake offset for a shot that contains an impact (or `shake: true`). */
@@ -481,6 +484,35 @@ export const FxLayer: React.FC<{ fx: FxSpec[]; f: number; fps: number; layer?: '
                   ))}
                 </g>
               )}
+            </g>
+          );
+        }
+        case 'ship': {
+          const sc = e.scale ?? 1;
+          const sx = e.x ?? 540;
+          const wl = e.y ?? FLOOR_Y - 40;
+          const hull = e.color ?? '#3A3F47';
+          const bob = Math.sin(f / 9) * 4;
+          return (
+            <g key={i} transform={`translate(${sx} ${wl + bob}) scale(${sc * (e.facing ?? 1)} ${sc})`}>
+              {e.fire && Array.from({ length: 7 }).map((_, k) => {
+                const t = ((f * 1.4 + k * 26) % 180) / 180;
+                return <circle key={`sm${k}`} cx={-60 + Math.sin(k + f / 20) * 30 + t * 120} cy={-200 - t * 620} r={60 + t * 110} fill="#1E1E24" opacity={0.75 * (1 - t * 0.6)} />;
+              })}
+              <path d="M -330 -90 L 330 -90 L 280 10 L -300 10 Z" fill={hull} stroke={INK} strokeWidth={9} strokeLinejoin="round" />
+              <rect x={-330} y={-100} width={660} height={18} fill="#C8102E" stroke={INK} strokeWidth={5} />
+              <rect x={120} y={-210} width={150} height={120} rx={8} fill="#F4F4F4" stroke={INK} strokeWidth={8} />
+              {[0, 1, 2].map((k) => <rect key={k} x={138 + k * 44} y={-185} width={28} height={24} rx={4} fill="#8EC5FF" stroke={INK} strokeWidth={4} />)}
+              <rect x={170} y={-290} width={44} height={82} fill="#2A2A30" stroke={INK} strokeWidth={7} />
+              <rect x={-250} y={-150} width={110} height={60} fill="#B5651D" stroke={INK} strokeWidth={6} />
+              <rect x={-130} y={-150} width={110} height={60} fill="#2F7BFF" stroke={INK} strokeWidth={6} />
+              <rect x={-10} y={-150} width={110} height={60} fill="#B5651D" stroke={INK} strokeWidth={6} />
+              {e.label && <text x={-20} y={-30} textAnchor="middle" fontFamily="Anton, Impact, sans-serif" fontSize={56} fill="#FFFFFF">{e.label}</text>}
+              {e.fire && Array.from({ length: 6 }).map((_, k) => {
+                const h = 90 + Math.sin(f / 2 + k * 1.7) * 30 + rnd(k + 2) * 60;
+                const x0 = -240 + k * 60;
+                return <path key={`fl${k}`} d={`M ${x0} -150 Q ${x0 - 30} ${-150 - h * 0.5} ${x0 + 10} ${-150 - h} Q ${x0 + 40} ${-150 - h * 0.5} ${x0 + 30} -150 Z`} fill={k % 2 ? '#FF8A3D' : '#FFD400'} stroke={INK} strokeWidth={4} />;
+              })}
             </g>
           );
         }
