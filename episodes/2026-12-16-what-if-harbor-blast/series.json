@@ -34,7 +34,7 @@
         "type": "ship",
         "x": 560,
         "y": 1150,
-        "scale": 0.85,
+        "scale": 1.15,
         "fire": true,
         "label": "STARBURST",
         "back": true
@@ -82,7 +82,7 @@
         "type": "ship",
         "x": 560,
         "y": 1150,
-        "scale": 0.85,
+        "scale": 1.15,
         "fire": false,
         "label": "STARBURST",
         "back": true
@@ -91,7 +91,7 @@
         "type": "ship",
         "x": 260,
         "y": 1170,
-        "scale": 0.6,
+        "scale": 0.75,
         "color": "#F4F4F4",
         "label": "FERRY",
         "facing": -1,
@@ -114,7 +114,7 @@
         "type": "ship",
         "x": 540,
         "y": 1150,
-        "scale": 1.0,
+        "scale": 1.3,
         "fire": false,
         "label": "STARBURST",
         "back": true
@@ -142,7 +142,7 @@
         "type": "ship",
         "x": 620,
         "y": 1150,
-        "scale": 0.85,
+        "scale": 1.15,
         "fire": false,
         "label": "STARBURST",
         "back": true
@@ -184,7 +184,7 @@
         "type": "ship",
         "x": 600,
         "y": 1150,
-        "scale": 0.85,
+        "scale": 1.15,
         "fire": true,
         "label": "STARBURST",
         "back": true
@@ -218,7 +218,7 @@
         "type": "ship",
         "x": 500,
         "y": 1150,
-        "scale": 0.85,
+        "scale": 1.15,
         "fire": true,
         "label": "STARBURST",
         "back": true
@@ -402,7 +402,7 @@
         "type": "ship",
         "x": 560,
         "y": 1150,
-        "scale": 0.85,
+        "scale": 1.15,
         "fire": true,
         "label": "STARBURST",
         "back": true
@@ -443,7 +443,7 @@
         "type": "ship",
         "x": 540,
         "y": 1150,
-        "scale": 1.0,
+        "scale": 1.3,
         "fire": false,
         "label": "MONT-BLANC",
         "back": true
@@ -478,7 +478,7 @@
         "type": "ship",
         "x": 480,
         "y": 1150,
-        "scale": 0.85,
+        "scale": 1.15,
         "fire": false,
         "label": "MONT-BLANC",
         "back": true
@@ -507,7 +507,7 @@
         "type": "ship",
         "x": 620,
         "y": 1150,
-        "scale": 0.85,
+        "scale": 1.15,
         "fire": false,
         "label": "MONT-BLANC",
         "back": true
@@ -549,7 +549,7 @@
         "type": "ship",
         "x": 560,
         "y": 1150,
-        "scale": 0.85,
+        "scale": 1.15,
         "fire": true,
         "label": "MONT-BLANC",
         "back": true
@@ -578,7 +578,7 @@
         "type": "ship",
         "x": 480,
         "y": 1150,
-        "scale": 0.85,
+        "scale": 1.15,
         "fire": true,
         "label": "MONT-BLANC",
         "back": true
@@ -642,7 +642,7 @@
         "type": "ship",
         "x": 560,
         "y": 1150,
-        "scale": 0.85,
+        "scale": 1.15,
         "fire": true,
         "label": "MONT-BLANC",
         "back": true
@@ -720,7 +720,7 @@
         "type": "ship",
         "x": 560,
         "y": 1150,
-        "scale": 0.85,
+        "scale": 1.15,
         "fire": true,
         "label": "STARBURST",
         "back": true
@@ -1069,7 +1069,7 @@
         "type": "ship",
         "x": 560,
         "y": 1150,
-        "scale": 0.85,
+        "scale": 1.15,
         "fire": true,
         "label": "STARBURST",
         "back": true
@@ -1195,21 +1195,6 @@
         "pose": "point",
         "expr": "shocked",
         "scale": 1.7
-       }
-      ],
-      "fx": [
-       {
-        "type": "throwObj",
-        "from": [
-         100,
-         900
-        ],
-        "to": [
-         980,
-         1300
-        ],
-        "at": 0.3,
-        "dur": 1.2
        }
       ]
      }

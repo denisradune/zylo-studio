@@ -1,0 +1,330 @@
+{
+ "mood": "tension",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO"
+ },
+ "title": "What If a Burning Ship Exploded in Your Harbor? (Part 4)",
+ "seed": 9004,
+ "partLabel": "PART 4/8",
+ "end": {
+  "text": "PART 5",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part four. *Stop the train*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "phone",
+      "expr": "angry",
+      "scale": 1.8
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "narrator",
+   "say": "The train brakes. Two miles out. *Screeching*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "speedLines"
+     }
+    ],
+    "sfx": [
+     {
+      "type": "hit"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Nine-oh-four. Everyone's on the *floor*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "sit",
+      "expr": "scared",
+      "scale": 1.5
+     }
+    ],
+    "sfx": [
+     {
+      "type": "tick"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "*Flash*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "red"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "ship",
+      "x": 560,
+      "y": 1150,
+      "scale": 0.85,
+      "fire": true,
+      "label": "STARBURST",
+      "back": true
+     },
+     {
+      "type": "impact",
+      "x": 560,
+      "y": 1000,
+      "at": 0.2
+     },
+     {
+      "type": "glow",
+      "x": 560,
+      "y": 1000,
+      "r": 520
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "boom"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The Starburst goes up. Every rocket. All at *once*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "red"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "impact",
+      "x": 540,
+      "y": 700,
+      "at": 0.1
+     },
+     {
+      "type": "glow",
+      "x": 540,
+      "y": 700,
+      "r": 520
+     },
+     {
+      "type": "aurora",
+      "colors": [
+       "#FF4A3D",
+       "#FFD400",
+       "#2F7BFF"
+      ]
+     }
+    ],
+    "sfx": [
+     {
+      "type": "boom"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "In Halifax, nine-oh-four. The Mont-Blanc *exploded*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "9:04 AM: THE MONT-BLANC EXPLODES"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "shocked",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "About two point nine kilotons. The largest man-made blast before the *atomic bomb*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "red"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "shocked",
+      "scale": 1.5
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 0,
+     "to": 2900,
+     "suffix": " T",
+     "label": "TNT EQUIVALENT"
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Her anchor shaft, about half a ton, landed more than three kilometers *away*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "shocked",
+      "scale": 1.7
+     }
+    ],
+    "fx": [
+     {
+      "type": "throwObj",
+      "from": [
+       100,
+       900
+      ],
+      "to": [
+       980,
+       1300
+      ],
+      "at": 0.3,
+      "dur": 1.2
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Here, it's fireworks, not TNT. But every window near the harbor *bursts*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "hit"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Glass on Milo's *bed*. Where he was *standing* a minute ago.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "sit",
+      "expr": "shocked",
+      "scale": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Jay. Look at the *harbor*. The water's *pulling back*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "scared",
+      "scale": 0.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1250,
+      "color": "#3E7FB0"
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part five.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}

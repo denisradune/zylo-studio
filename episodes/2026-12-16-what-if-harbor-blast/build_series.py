@@ -44,8 +44,8 @@ def masked(x=.5, scale=1.6, **kw): return c("bossMask", x, pose=kw.pop("pose", "
 DARK = [{"type": "vignette", "color": "#000000"}]
 SKYD = {"type": "sky", "time": "day"}; SKYR = {"type": "sky", "time": "red"}
 HD = {"type": "harbor", "time": "day"}; HK = {"type": "harbor", "time": "dusk"}; HR = {"type": "harbor", "time": "red"}
-def ship(fire=False, x=560, s=.85, **kw): return {"type": "ship", "x": x, "y": 1150, "scale": s, "fire": fire, "label": "STARBURST", "back": True, **kw}
-def ferry(x=300, s=.6): return {"type": "ship", "x": x, "y": 1170, "scale": s, "color": "#F4F4F4", "label": "FERRY", "facing": -1, "back": True}
+def ship(fire=False, x=560, s=1.15, **kw): return {"type": "ship", "x": x, "y": 1150, "scale": s, "fire": fire, "label": "STARBURST", "back": True, **kw}
+def ferry(x=300, s=.75): return {"type": "ship", "x": x, "y": 1170, "scale": s, "color": "#F4F4F4", "label": "FERRY", "facing": -1, "back": True}
 def blast(x=560, y=1000, at=.6): return [{"type": "impact", "x": x, "y": y, "at": at}, {"type": "glow", "x": x, "y": y, "r": 520}]
 def wave(level=1500, **kw): return {"type": "flood", "level": level, "color": "#3E7FB0", **kw}
 SNOW = [{"type": "snow"}]
@@ -54,7 +54,7 @@ def mayor(expr="neutral", pose="idle", x=.5, s=1.8): return c("boss", x, pose=po
 p1 = [
  L(N, "What if a burning ship *exploded* in your harbor?", HR, [], fx=[ship(True), *blast(560, 1000, .9)], camera=SHAKE, sfx=[{"type": "riser"}, {"type": "boom", "at": .9}]),
  L(N, "December. Eight forty-five a.m. The harbor is *busy*.", HD, [], fx=[ship(), ferry(260)]),
- L(N, "A cargo ship, the Starburst. Full of New Year's *fireworks*.", HD, [], fx=[ship(x=540, s=1.0)], ui=card("STARBURST", "CARGO: FIREWORKS", "#FF8A3D")),
+ L(N, "A cargo ship, the Starburst. Full of New Year's *fireworks*.", HD, [], fx=[ship(x=540, s=1.3)], ui=card("STARBURST", "CARGO: FIREWORKS", "#FF8A3D")),
  L(N, "The morning ferry turns. Too *late*.", HD, [], fx=[ship(x=620), ferry(420, .65)], camera=SHAKE, sfx=[{"type": "hit"}]),
  L(N, "A scrape. A spark. Then *smoke*.", HD, [], fx=[ship(True, x=600)], sfx=[{"type": "whoosh"}]),
  L(N, "The crew jumps into lifeboats. And rows *away*. Fast.", HD, [c("bit", .82, expr="shocked", scale=.8)], fx=[ship(True, x=500)]),
@@ -70,7 +70,7 @@ p1 = [
 p2 = [
  recap("Part two. A burning ship. Just like *Halifax*.", HD, [], fx=[ship(True)]),
  L("scientist", "December sixth, 1917. Halifax, Canada. A wartime *port*.", news("DECEMBER 6, 1917: HALIFAX"), [c("bit", .8, expr="think", scale=.9)]),
- L("scientist", "A ship called the Mont-Blanc. Packed with *explosives*.", HD, [], fx=[ship(x=540, s=1.0, label="MONT-BLANC")], ui=card("MONT-BLANC CARGO", "EXPLOSIVES FOR THE WAR", "#FF4A3D")),
+ L("scientist", "A ship called the Mont-Blanc. Packed with *explosives*.", HD, [], fx=[ship(x=540, s=1.3, label="MONT-BLANC")], ui=card("MONT-BLANC CARGO", "EXPLOSIVES FOR THE WAR", "#FF4A3D")),
  L("bit", "Records say about twenty-three hundred tons of picric acid. Plus *TNT*.", HD, [c("bit", .82, expr="shocked", scale=.8)], fx=[ship(x=480, label="MONT-BLANC")], ui={"type": "counter", "from": 0, "to": 2300, "suffix": " T", "label": "PICRIC ACID"}),
  L("scientist", "Around eight forty-five, another ship, the Imo, *hit* her.", HD, [], fx=[ship(x=620, label="MONT-BLANC"), ferry(420, .65)], camera=SHAKE, sfx=[{"type": "hit"}]),
  L("scientist", "Fuel barrels on deck broke. The vapor *caught fire*.", HD, [], fx=[ship(True, x=560, label="MONT-BLANC")]),
@@ -106,7 +106,7 @@ p4 = [
  L(N, "The Starburst goes up. Every rocket. All at *once*.", SKYR, [], fx=[*blast(540, 700, .1), {"type": "aurora", "colors": ["#FF4A3D", "#FFD400", "#2F7BFF"]}], sfx=[{"type": "boom"}]),
  L("scientist", "In Halifax, nine-oh-four. The Mont-Blanc *exploded*.", news("9:04 AM: THE MONT-BLANC EXPLODES"), [c("bit", .8, expr="shocked", scale=.9)]),
  L("bit", "About two point nine kilotons. The largest man-made blast before the *atomic bomb*.", SKYR, [c("bit", .5, expr="shocked", scale=1.5)], ui={"type": "counter", "from": 0, "to": 2900, "suffix": " T", "label": "TNT EQUIVALENT"}),
- L("scientist", "Her anchor shaft, about half a ton, landed more than three kilometers *away*.", SD, [c("scientist", .5, pose="point", expr="shocked", scale=1.7)], fx=[{"type": "throwObj", "from": [100, 900], "to": [980, 1300], "at": .3, "dur": 1.2}]),
+ L("scientist", "Her anchor shaft, about half a ton, landed more than three kilometers *away*.", SD, [c("scientist", .5, pose="point", expr="shocked", scale=1.7)]),
  L(N, "Here, it's fireworks, not TNT. But every window near the harbor *bursts*.", RD, [], camera=SHAKE, sfx=[{"type": "hit"}]),
  L(N, "Glass on Milo's *bed*. Where he was *standing* a minute ago.", RD, [c("kid", .5, pose="sit", expr="shocked", scale=1.6)]),
  L("bit", "Jay. Look at the *harbor*. The water's *pulling back*.", HD, [c("bit", .8, expr="scared", scale=.8)], fx=[wave(1250)], camera=PUSH, sfx=CLIFF),
