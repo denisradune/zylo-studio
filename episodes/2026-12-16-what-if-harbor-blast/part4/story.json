@@ -95,7 +95,7 @@
       "type": "ship",
       "x": 560,
       "y": 1150,
-      "scale": 0.85,
+      "scale": 1.15,
       "fire": true,
       "label": "STARBURST",
       "back": true
@@ -221,21 +221,6 @@
       "pose": "point",
       "expr": "shocked",
       "scale": 1.7
-     }
-    ],
-    "fx": [
-     {
-      "type": "throwObj",
-      "from": [
-       100,
-       900
-      ],
-      "to": [
-       980,
-       1300
-      ],
-      "at": 0.3,
-      "dur": 1.2
      }
     ]
    }

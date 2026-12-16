@@ -1,0 +1,2315 @@
+{
+ "mood": "tension",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO"
+ },
+ "title": "What If a Burning Ship Exploded in Your Harbor?",
+ "seed": 9000,
+ "end": {
+  "text": "THE END",
+  "sub": "Follow for a new What if every day"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "What if a burning ship *exploded* in your harbor?",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "red"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "ship",
+      "x": 560,
+      "y": 1150,
+      "scale": 1.15,
+      "fire": true,
+      "label": "STARBURST",
+      "back": true
+     },
+     {
+      "type": "impact",
+      "x": 560,
+      "y": 1000,
+      "at": 0.9
+     },
+     {
+      "type": "glow",
+      "x": 560,
+      "y": 1000,
+      "r": 520
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "boom",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "December. Eight forty-five a.m. The harbor is *busy*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "ship",
+      "x": 560,
+      "y": 1150,
+      "scale": 1.15,
+      "fire": false,
+      "label": "STARBURST",
+      "back": true
+     },
+     {
+      "type": "ship",
+      "x": 260,
+      "y": 1170,
+      "scale": 0.75,
+      "color": "#F4F4F4",
+      "label": "FERRY",
+      "facing": -1,
+      "back": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "A cargo ship, the Starburst. Full of New Year's *fireworks*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "ship",
+      "x": 540,
+      "y": 1150,
+      "scale": 1.3,
+      "fire": false,
+      "label": "STARBURST",
+      "back": true
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "STARBURST",
+     "sub": "CARGO: FIREWORKS",
+     "color": "#FF8A3D"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The morning ferry turns. Too *late*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "ship",
+      "x": 620,
+      "y": 1150,
+      "scale": 1.15,
+      "fire": false,
+      "label": "STARBURST",
+      "back": true
+     },
+     {
+      "type": "ship",
+      "x": 420,
+      "y": 1170,
+      "scale": 0.65,
+      "color": "#F4F4F4",
+      "label": "FERRY",
+      "facing": -1,
+      "back": true
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "hit"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "A scrape. A spark. Then *smoke*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "ship",
+      "x": 600,
+      "y": 1150,
+      "scale": 1.15,
+      "fire": true,
+      "label": "STARBURST",
+      "back": true
+     }
+    ],
+    "sfx": [
+     {
+      "type": "whoosh"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The crew jumps into lifeboats. And rows *away*. Fast.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.82,
+      "expr": "shocked",
+      "scale": 0.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "ship",
+      "x": 500,
+      "y": 1150,
+      "scale": 1.15,
+      "fire": true,
+      "label": "STARBURST",
+      "back": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "And the whole town does what people *do*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.15,
+      "pose": "idle",
+      "expr": "shocked",
+      "depth": 0.5
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "idle",
+      "expr": "shocked",
+      "depth": 0.6
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "idle",
+      "expr": "shocked",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "idle",
+      "expr": "shocked",
+      "depth": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "They go to their windows. To *watch*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "grin",
+      "scale": 1.7
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "kid",
+   "say": "Grandpa! A ship's on *fire*! Come look!",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "cheer",
+      "expr": "grin",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Milo. Step *away* from the window. Now.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "angry",
+      "scale": 1.7
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Grandpa Ezra stands up so fast his coffee *spills*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "panic",
+      "expr": "scared",
+      "scale": 1.7
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "A burning ship. A crowd at the windows. That's *Halifax*. 1917.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "scared",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "December sixth, 1917. Halifax, Canada. A wartime *port*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "DECEMBER 6, 1917: HALIFAX"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "think",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "A ship called the Mont-Blanc. Packed with *explosives*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "ship",
+      "x": 540,
+      "y": 1150,
+      "scale": 1.3,
+      "fire": false,
+      "label": "MONT-BLANC",
+      "back": true
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "MONT-BLANC CARGO",
+     "sub": "EXPLOSIVES FOR THE WAR",
+     "color": "#FF4A3D"
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Records say about twenty-three hundred tons of picric acid. Plus *TNT*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.82,
+      "expr": "shocked",
+      "scale": 0.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "ship",
+      "x": 480,
+      "y": 1150,
+      "scale": 1.15,
+      "fire": false,
+      "label": "MONT-BLANC",
+      "back": true
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 0,
+     "to": 2300,
+     "suffix": " T",
+     "label": "PICRIC ACID"
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Around eight forty-five, another ship, the Imo, *hit* her.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "ship",
+      "x": 620,
+      "y": 1150,
+      "scale": 1.15,
+      "fire": false,
+      "label": "MONT-BLANC",
+      "back": true
+     },
+     {
+      "type": "ship",
+      "x": 420,
+      "y": 1170,
+      "scale": 0.65,
+      "color": "#F4F4F4",
+      "label": "FERRY",
+      "facing": -1,
+      "back": true
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "hit"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Fuel barrels on deck broke. The vapor *caught fire*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "ship",
+      "x": 560,
+      "y": 1150,
+      "scale": 1.15,
+      "fire": true,
+      "label": "MONT-BLANC",
+      "back": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "And she flew no red warning flag. In wartime, that could draw *submarines*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.82,
+      "expr": "angry",
+      "scale": 0.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "ship",
+      "x": 480,
+      "y": 1150,
+      "scale": 1.15,
+      "fire": true,
+      "label": "MONT-BLANC",
+      "back": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "So nobody knew what was *inside*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "facepalm",
+      "expr": "scared",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "The crew knew. They rowed away. Shouting. Nobody *understood* them.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "shrug",
+      "expr": "sad",
+      "scale": 1.7
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "She burned for nearly twenty minutes. And people *watched*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "dusk"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "ship",
+      "x": 560,
+      "y": 1150,
+      "scale": 1.15,
+      "fire": true,
+      "label": "MONT-BLANC",
+      "back": true
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 0,
+     "to": 20,
+     "suffix": " MIN",
+     "label": "BURNING"
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Our ship's been burning for *twelve*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "scared",
+      "scale": 1.7
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 0,
+     "to": 12,
+     "suffix": " MIN",
+     "label": "STARBURST BURNING"
+    },
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Bit sends an alert to every phone in *town*.",
+   "shot": {
+    "set": {
+     "type": "phone",
+     "time": "night",
+     "screen": {
+      "kind": "lock",
+      "clock": "08:59",
+      "sub": "Tuesday",
+      "notes": [
+       {
+        "app": "TOWN ALERT",
+        "text": "GET AWAY FROM WINDOWS. NOW."
+       },
+       {
+        "app": "TOWN ALERT",
+        "text": "LIE ON THE FLOOR. COVER YOUR FACE."
+       }
+      ]
+     }
+    },
+    "cast": [],
+    "sfx": [
+     {
+      "type": "alarm"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "friend",
+   "say": "Windows? Why *windows*?",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "shrug",
+      "expr": "shocked",
+      "scale": 1.8
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Because in Halifax, the glass did *terrible* damage. Later. I'll explain.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "angry",
+      "scale": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "But Nia has a bigger *problem*. Her job at the train *station*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "phone",
+      "expr": "scared",
+      "scale": 1.7
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "friend",
+   "say": "The nine-ten train. Two hundred people. Coming *right past* the harbor.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "scared",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "In 1917, a train dispatcher had the same *problem*. Vince Coleman.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "1917: A DISPATCHER STAYS"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "sad",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "He could have run. He stayed at his telegraph *key*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "sad",
+      "scale": 1.7
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "He tapped out a warning. To stop the incoming passenger *train*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "sad",
+      "scale": 1.7
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "THE WARNING",
+     "sub": "STOP THE TRAIN",
+     "color": "#FF4A3D"
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "The train stayed far enough away. Coleman was *killed*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "sad",
+      "scale": 1.8
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Nia grabs the station radio. Her hand is *shaking*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "phone",
+      "expr": "angry",
+      "scale": 1.8
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "friend",
+   "say": "Nine-ten, this is the station. *STOP THE TRAIN*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "phone",
+      "expr": "angry",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The train brakes. Two miles out. *Screeching*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "speedLines"
+     }
+    ],
+    "sfx": [
+     {
+      "type": "hit"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Nine-oh-four. Everyone's on the *floor*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "sit",
+      "expr": "scared",
+      "scale": 1.5
+     }
+    ],
+    "sfx": [
+     {
+      "type": "tick"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "*Flash*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "red"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "ship",
+      "x": 560,
+      "y": 1150,
+      "scale": 1.15,
+      "fire": true,
+      "label": "STARBURST",
+      "back": true
+     },
+     {
+      "type": "impact",
+      "x": 560,
+      "y": 1000,
+      "at": 0.2
+     },
+     {
+      "type": "glow",
+      "x": 560,
+      "y": 1000,
+      "r": 520
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "boom"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The Starburst goes up. Every rocket. All at *once*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "red"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "impact",
+      "x": 540,
+      "y": 700,
+      "at": 0.1
+     },
+     {
+      "type": "glow",
+      "x": 540,
+      "y": 700,
+      "r": 520
+     },
+     {
+      "type": "aurora",
+      "colors": [
+       "#FF4A3D",
+       "#FFD400",
+       "#2F7BFF"
+      ]
+     }
+    ],
+    "sfx": [
+     {
+      "type": "boom"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "In Halifax, nine-oh-four. The Mont-Blanc *exploded*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "9:04 AM: THE MONT-BLANC EXPLODES"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "shocked",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "About two point nine kilotons. The largest man-made blast before the *atomic bomb*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "red"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "shocked",
+      "scale": 1.5
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 0,
+     "to": 2900,
+     "suffix": " T",
+     "label": "TNT EQUIVALENT"
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Her anchor shaft, about half a ton, landed more than three kilometers *away*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "shocked",
+      "scale": 1.7
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Here, it's fireworks, not TNT. But every window near the harbor *bursts*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "hit"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Glass on Milo's *bed*. Where he was *standing* a minute ago.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "sit",
+      "expr": "shocked",
+      "scale": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Jay. Look at the *harbor*. The water's *pulling back*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "scared",
+      "scale": 0.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1250,
+      "color": "#3E7FB0"
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "In 1917, the blast pushed a *tsunami* onto the shores.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "1917: A WAVE HITS THE SHORE"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "scared",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Here, a smaller wave. It slams the pier. Then the *parking lot*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1450,
+      "color": "#3E7FB0",
+      "wave": true
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "whoosh"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Cars float. A food truck *spins*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1500,
+      "color": "#3E7FB0"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "But the streets up the hill? Everyone's *okay*. A few cuts.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.15,
+      "pose": "idle",
+      "expr": "sad",
+      "depth": 0.5
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "idle",
+      "expr": "sad",
+      "depth": 0.6
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "idle",
+      "expr": "sad",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "idle",
+      "expr": "sad",
+      "depth": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "Bit. Now tell us. Why the *windows*?",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "shrug",
+      "expr": "neutral",
+      "scale": 1.8
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "In Halifax, thousands stood at windows. Watching the fire. When the blast hit, the glass *flew*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "sad",
+      "scale": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "So many eye injuries. About one in fifty survivors. Badly hurt *eyes*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "sad",
+      "scale": 1.7
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 0,
+     "to": 50,
+     "prefix": "1 IN ",
+     "label": "SURVIVORS: SERIOUS EYE DAMAGE"
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "The largest mass blinding in Canada's *history*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "sad",
+      "scale": 1.6
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "1917",
+     "sub": "LARGEST MASS BLINDING IN CANADA",
+     "color": "#FF4A3D"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Milo looks at the glass on his bed. Then at Bit. For a long *time*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "sad",
+      "scale": 1.7
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "kid",
+   "say": "Thanks, *Bit*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "sad",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "That night, the power's out. And it starts to *snow*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "snow"
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Broken windows. Freezing *wind*. A whole street with no *glass*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.15,
+      "pose": "idle",
+      "expr": "sad",
+      "depth": 0.5
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "idle",
+      "expr": "sad",
+      "depth": 0.6
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "idle",
+      "expr": "sad",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "idle",
+      "expr": "sad",
+      "depth": 0.5
+     }
+    ],
+    "fx": [
+     {
+      "type": "snow"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Halifax had the same *luck*. The day after, a blizzard.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "DEC 7, 1917: BLIZZARD"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "sad",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "About two thousand people died. Around nine thousand were *injured*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "sad",
+      "scale": 1.5
+     }
+    ],
+    "fx": [
+     {
+      "type": "snow"
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 0,
+     "to": 9000,
+     "label": "INJURED, HALIFAX 1917"
+    }
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "Did anyone come to *help*?",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "shrug",
+      "expr": "sad",
+      "scale": 1.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "snow"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Boston did. The governor sent a train. Doctors. Nurses. *Supplies*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "happy",
+      "scale": 1.7
+     }
+    ],
+    "fx": [
+     {
+      "type": "snow"
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "BOSTON",
+     "sub": "RELIEF TRAIN",
+     "color": "#2FBF71"
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Seven hundred miles. Through the *blizzard*. And it got there.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "snow"
+     },
+     {
+      "type": "speedLines"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Here, Mayor Doyle calls the city down the coast. Port *Wells*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "phone",
+      "expr": "neutral",
+      "scale": 1.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "snow"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "boss",
+   "say": "We need glass. Plywood. Blankets. And *anyone* who can fix a window.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "phone",
+      "expr": "angry",
+      "scale": 1.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "snow"
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "By midnight, the roads are *closed*. Snow up to the knees.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "snow"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Then, through the snow. Headlights. A *lot* of them.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "snow"
+     },
+     {
+      "type": "glow",
+      "x": 540,
+      "y": 1200,
+      "r": 300
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Snowplows. Then trucks. From Port Wells. Full of *plywood*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.15,
+      "pose": "idle",
+      "expr": "happy",
+      "depth": 0.5
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "idle",
+      "expr": "happy",
+      "depth": 0.6
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "idle",
+      "expr": "happy",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "idle",
+      "expr": "happy",
+      "depth": 0.5
+     }
+    ],
+    "fx": [
+     {
+      "type": "snow"
+     }
+    ],
+    "sfx": [
+     {
+      "type": "powerup"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Strangers board up windows. All *night*. Nobody asks for money.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "cheer",
+      "expr": "happy",
+      "scale": 1.6
+     }
+    ],
+    "fx": [
+     {
+      "type": "snow"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "In the morning, the question *everyone* asks: whose fault was it?",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.15,
+      "pose": "idle",
+      "expr": "angry",
+      "depth": 0.5
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "idle",
+      "expr": "angry",
+      "depth": 0.6
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "idle",
+      "expr": "angry",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "idle",
+      "expr": "angry",
+      "depth": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "boss",
+   "say": "The ferry hit the ship! The ferry *pays*!",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "angry",
+      "scale": 1.8
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Careful. In 1917, they asked the same *question*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "neutral",
+      "scale": 1.7
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "The first inquiry blamed the Mont-*Blanc*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "1917 INQUIRY: MONT-BLANC TO BLAME"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "think",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Then an appeal said: *both* ships were to blame.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "think",
+      "scale": 1.6
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "APPEAL",
+     "sub": "BOTH SHIPS TO BLAME",
+     "color": "#FF8A3D"
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "And here? The ferry turned late. The Starburst had no warning sign for *fireworks*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "angry",
+      "scale": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "friend",
+   "say": "So the new rule writes itself. Dangerous cargo flies a *flag*. Always.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "angry",
+      "scale": 1.8
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "NEW HARBOR RULE",
+     "sub": "DANGER FLAG. ALWAYS.",
+     "color": "#2F7BFF"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The mayor signs it. Then he gets an idea. A very *December* idea.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "grin",
+      "scale": 1.8
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "He got it from Halifax. Because of what they did *next*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "happy",
+      "scale": 1.7
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "In 1918, Halifax sent Boston a *Christmas tree*. To say thank you.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "1918: A TREE FOR BOSTON"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "happy",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Since 1971, Nova Scotia sends one *every* year. It's lit on Boston Common.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "happy",
+      "scale": 0.9
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "TREE FOR BOSTON",
+     "sub": "EVERY YEAR SINCE 1971",
+     "color": "#2FBF71"
+    }
+   }
+  },
+  {
+   "speaker": "friend",
+   "say": "A hundred years. Still saying *thank you*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "happy",
+      "scale": 1.8
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "So the whole town walks into the woods. And picks the *tallest* one.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.15,
+      "pose": "walk",
+      "expr": "happy",
+      "depth": 0.5
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "walk",
+      "expr": "happy",
+      "depth": 0.6
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "idle",
+      "expr": "happy",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "walk",
+      "expr": "happy",
+      "depth": 0.5
+     }
+    ],
+    "fx": [
+     {
+      "type": "snow"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "It goes down the coast. On a truck. To *Port Wells*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "speedLines"
+     }
+    ],
+    "sfx": [
+     {
+      "type": "whoosh"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "A card on it. Signed by every window they *fixed*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "ui": {
+     "type": "card",
+     "text": "THANK YOU, PORT WELLS",
+     "sub": "FROM EVERY WINDOW YOU FIXED",
+     "color": "#FFD400"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "And the 9:10 train? It runs again. Nia waves it *through*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "wave",
+      "expr": "happy",
+      "scale": 1.8
+     }
+    ],
+    "sfx": [
+     {
+      "type": "powerup"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "kid",
+   "say": "Next year, can we send a tree *and* fireworks?",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "cheer",
+      "expr": "grin",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The whole town, at once: *NO*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.15,
+      "pose": "point",
+      "expr": "angry",
+      "depth": 0.5
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "point",
+      "expr": "angry",
+      "depth": 0.6
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "idle",
+      "expr": "angry",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "point",
+      "expr": "angry",
+      "depth": 0.5
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "My new rule. If something's burning in the harbor, don't watch from the *window*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "smug",
+      "scale": 1.7
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "BIT'S NEW RULE",
+     "sub": "FIRE? AWAY FROM WINDOWS.",
+     "color": "#2F7BFF"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow for a new What if every day.",
+   "end": true
+  }
+ ],
+ "chapters": [
+  {
+   "line": 12,
+   "label": "PART 2",
+   "title": "Halifax"
+  },
+  {
+   "line": 22,
+   "label": "PART 3",
+   "title": "The Dispatcher"
+  },
+  {
+   "line": 33,
+   "label": "PART 4",
+   "title": "9:04"
+  },
+  {
+   "line": 43,
+   "label": "PART 5",
+   "title": "The Windows"
+  },
+  {
+   "line": 54,
+   "label": "PART 6",
+   "title": "Blizzard"
+  },
+  {
+   "line": 64,
+   "label": "PART 7",
+   "title": "Both Ships"
+  },
+  {
+   "line": 74,
+   "label": "PART 8",
+   "title": "The Tree"
+  }
+ ],
+ "minSeconds": 90,
+ "maxSeconds": 600
+}

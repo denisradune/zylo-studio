@@ -1,0 +1,335 @@
+{
+ "mood": "tension",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO"
+ },
+ "title": "What If a Burning Ship Exploded in Your Harbor? (Part 2)",
+ "seed": 9002,
+ "partLabel": "PART 2/8",
+ "end": {
+  "text": "PART 3",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part two. A burning ship. Just like *Halifax*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "ship",
+      "x": 560,
+      "y": 1150,
+      "scale": 1.15,
+      "fire": true,
+      "label": "STARBURST",
+      "back": true
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "scientist",
+   "say": "December sixth, 1917. Halifax, Canada. A wartime *port*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "DECEMBER 6, 1917: HALIFAX"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "think",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "A ship called the Mont-Blanc. Packed with *explosives*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "ship",
+      "x": 540,
+      "y": 1150,
+      "scale": 1.3,
+      "fire": false,
+      "label": "MONT-BLANC",
+      "back": true
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "MONT-BLANC CARGO",
+     "sub": "EXPLOSIVES FOR THE WAR",
+     "color": "#FF4A3D"
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Records say about twenty-three hundred tons of picric acid. Plus *TNT*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.82,
+      "expr": "shocked",
+      "scale": 0.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "ship",
+      "x": 480,
+      "y": 1150,
+      "scale": 1.15,
+      "fire": false,
+      "label": "MONT-BLANC",
+      "back": true
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 0,
+     "to": 2300,
+     "suffix": " T",
+     "label": "PICRIC ACID"
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Around eight forty-five, another ship, the Imo, *hit* her.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "ship",
+      "x": 620,
+      "y": 1150,
+      "scale": 1.15,
+      "fire": false,
+      "label": "MONT-BLANC",
+      "back": true
+     },
+     {
+      "type": "ship",
+      "x": 420,
+      "y": 1170,
+      "scale": 0.65,
+      "color": "#F4F4F4",
+      "label": "FERRY",
+      "facing": -1,
+      "back": true
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "hit"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Fuel barrels on deck broke. The vapor *caught fire*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "ship",
+      "x": 560,
+      "y": 1150,
+      "scale": 1.15,
+      "fire": true,
+      "label": "MONT-BLANC",
+      "back": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "And she flew no red warning flag. In wartime, that could draw *submarines*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.82,
+      "expr": "angry",
+      "scale": 0.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "ship",
+      "x": 480,
+      "y": 1150,
+      "scale": 1.15,
+      "fire": true,
+      "label": "MONT-BLANC",
+      "back": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "So nobody knew what was *inside*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "facepalm",
+      "expr": "scared",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "The crew knew. They rowed away. Shouting. Nobody *understood* them.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "shrug",
+      "expr": "sad",
+      "scale": 1.7
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "She burned for nearly twenty minutes. And people *watched*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "dusk"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "ship",
+      "x": 560,
+      "y": 1150,
+      "scale": 1.15,
+      "fire": true,
+      "label": "MONT-BLANC",
+      "back": true
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 0,
+     "to": 20,
+     "suffix": " MIN",
+     "label": "BURNING"
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Our ship's been burning for *twelve*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "scared",
+      "scale": 1.7
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 0,
+     "to": 12,
+     "suffix": " MIN",
+     "label": "STARBURST BURNING"
+    },
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part three.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}
