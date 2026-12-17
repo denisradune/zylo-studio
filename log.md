@@ -170,3 +170,6 @@
 | 166 | 2026-12-18 | What If a Ship Hid Its Deadly Cargo? 💥 Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/rLZyyUa1YZ0 |
 | 167 | 2026-12-18 | What If There Was No Crater? ☄️ Part 6 #shorts | what-if: disaster (real history) (part6) | sources.md | https://youtube.com/shorts/qGBTOW_fpis |
 | 168 | 2026-12-18 | What If a Town Ran Out of Flowers? 🌫️ Part 5 #shorts | what-if: disaster (real history) (part5) | sources.md | https://youtube.com/shorts/i40HjNYKK_I |
+| 169 | 2026-12-17 | White Elephant Gift Under $25? Ask AI This #shorts | tips: AI (prompting) (part1) | original fiction | https://youtube.com/shorts/vuC9VIOFwd8 |
+| 170 | 2026-12-18 | What If a Root Beer Tsunami Hit Your Town? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/wLnql9DEEDw |
+| 171 | 2026-12-19 | What If the Sky Exploded Over Your Town? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/WYiQxPIIjqw |
