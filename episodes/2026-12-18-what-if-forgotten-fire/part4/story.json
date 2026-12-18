@@ -1,0 +1,359 @@
+{
+ "mood": "tension",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "owner": "FIRE SERVICE"
+ },
+ "title": "What If Your Town Burned and Nobody Noticed? (Part 4)",
+ "seed": 9104,
+ "partLabel": "PART 4/8",
+ "end": {
+  "text": "PART 5",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part four. Everyone to the *river*.",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "red"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "forest",
+      "back": true,
+      "burnt": true
+     },
+     {
+      "type": "wildfire",
+      "h": 460,
+      "front": 1.0
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "narrator",
+   "say": "The whole town wades in. Up to their *chests*. Holding wet blankets.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.15,
+      "pose": "idle",
+      "expr": "scared",
+      "depth": 0.5
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "idle",
+      "expr": "scared",
+      "depth": 0.6
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "idle",
+      "expr": "scared",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "idle",
+      "expr": "scared",
+      "depth": 0.5
+     }
+    ],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1300,
+      "color": "#2E5E86"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "In 1871, Peshtigo did the same. Hundreds stood in the river. All *night*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "1871: A NIGHT IN THE RIVER"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "sad",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "The air above was on fire. They kept ducking *under*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "red"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "wildfire",
+      "h": 300,
+      "front": 1.0
+     },
+     {
+      "type": "flood",
+      "level": 1350,
+      "color": "#2E5E86"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Some drowned. Some died of *cold*. The water was freezing.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "sad",
+      "scale": 1.5
+     }
+    ],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1400,
+      "color": "#2E5E86"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "One girl survived by holding onto a cow's *horn*. All night.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "sad",
+      "scale": 1.6
+     }
+    ],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1450,
+      "color": "#2E5E86"
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "ONE SURVIVOR",
+     "sub": "HELD A COW'S HORN ALL NIGHT",
+     "color": "#2F7BFF"
+    }
+   }
+  },
+  {
+   "speaker": "kid",
+   "say": "A *cow*?",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "shocked",
+      "scale": 1.6
+     }
+    ],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1350,
+      "color": "#2E5E86"
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "The cow saved her. Cows can float. *She* couldn't.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "neutral",
+      "scale": 1.6
+     }
+    ],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1400,
+      "color": "#2E5E86"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Here, Jay holds Grandpa. Nia holds Milo. Bit hovers over them. A *lamp*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.3,
+      "pose": "idle",
+      "expr": "scared",
+      "scale": 1.1
+     },
+     {
+      "id": "bit",
+      "x": 0.6,
+      "expr": "sad",
+      "scale": 0.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1300,
+      "color": "#2E5E86"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Embers rain down. Hiss on the *water*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "red"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "wildfire",
+      "h": 260,
+      "front": 1.0
+     },
+     {
+      "type": "flood",
+      "level": 1350,
+      "color": "#2E5E86"
+     }
+    ],
+    "sfx": [
+     {
+      "type": "tick"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Body temperature dropping. Everyone. Two more *hours*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "scared",
+      "scale": 1.5
+     }
+    ],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1400,
+      "color": "#2E5E86"
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 37,
+     "to": 35,
+     "suffix": "\u00b0C",
+     "label": "MILO'S TEMPERATURE"
+    },
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part five.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}
