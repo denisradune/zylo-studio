@@ -1,0 +1,353 @@
+{
+ "mood": "tension",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "owner": "FIRE SERVICE"
+ },
+ "title": "What If Your Town Burned and Nobody Noticed? (Part 2)",
+ "seed": 9102,
+ "partLabel": "PART 2/8",
+ "end": {
+  "text": "PART 3",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part two. Dry woods. Just like *Peshtigo*.",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "dusk"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "forest",
+      "back": true
+     },
+     {
+      "type": "wildfire",
+      "h": 140,
+      "front": 0.3,
+      "embers": false
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "hero",
+   "say": "Pesh-*what*? I've never heard of it.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "shrug",
+      "expr": "neutral",
+      "scale": 1.8
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Nobody has. That's the *story*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "sad",
+      "scale": 1.7
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Peshtigo, Wisconsin. A lumber town. Surrounded by *forest*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "1871: PESHTIGO, WISCONSIN"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "think",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "That summer and fall were the driest on record in eastern *Wisconsin*.",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "think",
+      "scale": 0.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "forest",
+      "back": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Railroad crews and farmers were clearing land. Burning the *slash*.",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "dusk"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "forest",
+      "back": true
+     },
+     {
+      "type": "wildfire",
+      "h": 130,
+      "front": 0.35,
+      "embers": false
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Small fires smoldered for weeks. People got *used* to the smoke.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.15,
+      "pose": "idle",
+      "expr": "neutral",
+      "depth": 0.5
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "idle",
+      "expr": "neutral",
+      "depth": 0.6
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "idle",
+      "expr": "neutral",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "idle",
+      "expr": "neutral",
+      "depth": 0.5
+     }
+    ],
+    "fx": [
+     {
+      "type": "smog",
+      "density": 0.35,
+      "color": "#8A7A66"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "friend",
+   "say": "Like *us*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "scared",
+      "scale": 1.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "smog",
+      "density": 0.35,
+      "color": "#8A7A66"
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Then, October eighth. A cold front. And the wind came *howling*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "red"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "wildfire",
+      "h": 200,
+      "front": 0.5
+     }
+    ],
+    "sfx": [
+     {
+      "type": "whoosh"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Here, the leaves start to *move*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "smog",
+      "density": 0.35,
+      "color": "#8A7A66"
+     }
+    ],
+    "sfx": [
+     {
+      "type": "whoosh"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Then the trees. Then the *whole sky*.",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "red"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "forest",
+      "back": true
+     },
+     {
+      "type": "wildfire",
+      "h": 260,
+      "front": 0.6
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Jay. The brush fires just *jumped the line*.",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "red"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "shocked",
+      "scale": 0.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "forest",
+      "back": true,
+      "burnt": true
+     },
+     {
+      "type": "wildfire",
+      "h": 340,
+      "front": 1.0
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part three.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}
