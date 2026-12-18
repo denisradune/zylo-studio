@@ -1,0 +1,2439 @@
+{
+ "title": "What If Your Town Burned and Nobody Noticed?",
+ "rubric": "what-if: disaster (real history)",
+ "mood": "tension",
+ "seed": 9100,
+ "every": 2,
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "owner": "FIRE SERVICE"
+ },
+ "finale": {
+  "text": "THE END",
+  "sub": "Follow for a new What if every day"
+ },
+ "parts": [
+  {
+   "title": "Dry Season",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "What if your town burned down. And *nobody* noticed?",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "red"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "forest",
+        "back": true,
+        "burnt": true
+       },
+       {
+        "type": "wildfire",
+        "h": 420,
+        "front": 1.0,
+        "whirl": 760
+       }
+      ],
+      "camera": {
+       "zoom": 1.05,
+       "y": 0.55,
+       "shake": 0.6
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "whoosh",
+        "at": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "It hasn't rained in *ten weeks*. The grass crunches.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "walk",
+        "expr": "neutral",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35,
+        "color": "#8A7A66"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Out by the new rail line, crews are burning brush *piles*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "dusk"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "forest",
+        "back": true
+       },
+       {
+        "type": "wildfire",
+        "h": 140,
+        "front": 0.3,
+        "embers": false
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "friend",
+     "say": "Is it just me, or has it smelled like a campfire for a *month*?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "neutral",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35,
+        "color": "#8A7A66"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "That's just the season, folks. Smoke's *normal*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "smug",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35,
+        "color": "#8A7A66"
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Bit isn't so *sure*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "think",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35,
+        "color": "#8A7A66"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Humidity: eleven percent. And a cold front is coming. With *wind*.",
+     "shot": {
+      "set": {
+       "type": "sky",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "shocked",
+        "scale": 1.4
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 40,
+       "to": 11,
+       "suffix": "%",
+       "label": "HUMIDITY"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Meanwhile, the TV only talks about one thing. A huge fire in the *big city*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "BIG CITY FIRE: LIVE COVERAGE"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "neutral",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Grandpa Ezra turns off the TV. And looks out at the *forest*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "scared",
+        "scale": 1.7
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35,
+        "color": "#8A7A66"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Dry woods. Brush fires. A big fire on the news somewhere *else*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "scared",
+        "scale": 1.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "That's *Peshtigo*. 1871.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "scared",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.05,
+       "y": 0.55,
+       "shake": 0.6
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part two.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "Peshtigo",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part two. Dry woods. Just like *Peshtigo*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "dusk"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "forest",
+        "back": true
+       },
+       {
+        "type": "wildfire",
+        "h": 140,
+        "front": 0.3,
+        "embers": false
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "hero",
+     "say": "Pesh-*what*? I've never heard of it.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "neutral",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Nobody has. That's the *story*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "sad",
+        "scale": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Peshtigo, Wisconsin. A lumber town. Surrounded by *forest*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1871: PESHTIGO, WISCONSIN"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "think",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "That summer and fall were the driest on record in eastern *Wisconsin*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "think",
+        "scale": 0.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "forest",
+        "back": true
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Railroad crews and farmers were clearing land. Burning the *slash*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "dusk"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "forest",
+        "back": true
+       },
+       {
+        "type": "wildfire",
+        "h": 130,
+        "front": 0.35,
+        "embers": false
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Small fires smoldered for weeks. People got *used* to the smoke.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "idle",
+        "expr": "neutral",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "idle",
+        "expr": "neutral",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "neutral",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "idle",
+        "expr": "neutral",
+        "depth": 0.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35,
+        "color": "#8A7A66"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "friend",
+     "say": "Like *us*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "scared",
+        "scale": 1.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35,
+        "color": "#8A7A66"
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Then, October eighth. A cold front. And the wind came *howling*.",
+     "shot": {
+      "set": {
+       "type": "sky",
+       "time": "red"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "wildfire",
+        "h": 200,
+        "front": 0.5
+       }
+      ],
+      "sfx": [
+       {
+        "type": "whoosh"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Here, the leaves start to *move*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35,
+        "color": "#8A7A66"
+       }
+      ],
+      "sfx": [
+       {
+        "type": "whoosh"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Then the trees. Then the *whole sky*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "red"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "forest",
+        "back": true
+       },
+       {
+        "type": "wildfire",
+        "h": 260,
+        "front": 0.6
+       }
+      ],
+      "camera": {
+       "zoom": 1.05,
+       "y": 0.55,
+       "shake": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Jay. The brush fires just *jumped the line*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "red"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "shocked",
+        "scale": 0.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "forest",
+        "back": true,
+        "burnt": true
+       },
+       {
+        "type": "wildfire",
+        "h": 340,
+        "front": 1.0
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part three.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "Firestorm",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part three. The fire *jumped the line*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "red"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "forest",
+        "back": true,
+        "burnt": true
+       },
+       {
+        "type": "wildfire",
+        "h": 340,
+        "front": 1.0
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "narrator",
+     "say": "It doesn't move like a fire. It moves like a *wave*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "red"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "wildfire",
+        "h": 420,
+        "front": 1.0
+       }
+      ],
+      "camera": {
+       "zoom": 1.05,
+       "y": 0.55,
+       "shake": 0.6
+      },
+      "sfx": [
+       {
+        "type": "whoosh"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "In 1871, it became a *firestorm*. A fire that makes its own *wind*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "OCT 8, 1871: FIRESTORM"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "shocked",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Survivors said it made fire *tornadoes*.",
+     "shot": {
+      "set": {
+       "type": "sky",
+       "time": "red"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "wildfire",
+        "h": 300,
+        "front": 1.0,
+        "whirl": 540
+       }
+      ],
+      "sfx": [
+       {
+        "type": "whoosh"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Witnesses said it threw rail cars. And houses. Into the *air*.",
+     "shot": {
+      "set": {
+       "type": "sky",
+       "time": "red"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "shocked",
+        "scale": 0.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "wildfire",
+        "h": 300,
+        "front": 1.0,
+        "whirl": 700
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "WITNESSES",
+       "sub": "RAIL CARS IN THE AIR",
+       "color": "#FF4A3D"
+      }
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "How do you *outrun* that?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "panic",
+        "expr": "scared",
+        "scale": 1.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35,
+        "color": "#8A7A66"
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "You don't. You find *water*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35,
+        "color": "#8A7A66"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Bit sends the alert. Everyone to the *river*. Now.",
+     "shot": {
+      "set": {
+       "type": "phone",
+       "time": "night",
+       "screen": {
+        "kind": "lock",
+        "clock": "21:12",
+        "sub": "Tuesday",
+        "notes": [
+         {
+          "app": "TOWN ALERT",
+          "text": "FIRESTORM. GO TO THE RIVER NOW."
+         },
+         {
+          "app": "TOWN ALERT",
+          "text": "WET BLANKETS. LEAVE EVERYTHING ELSE."
+         }
+        ]
+       }
+      },
+      "cast": [],
+      "sfx": [
+       {
+        "type": "alarm"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "The mayor's phone is still playing the big city *news*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "phone",
+        "expr": "shocked",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35,
+        "color": "#8A7A66"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "Is this a *drill*?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "scared",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35,
+        "color": "#8A7A66"
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Behind him, the trees on the hill go up like *matches*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "red"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "forest",
+        "back": true,
+        "burnt": true
+       },
+       {
+        "type": "wildfire",
+        "h": 460,
+        "front": 1.0,
+        "whirl": 860
+       }
+      ],
+      "camera": {
+       "zoom": 1.05,
+       "y": 0.55,
+       "shake": 0.6
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part four.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "The River",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part four. Everyone to the *river*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "red"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "forest",
+        "back": true,
+        "burnt": true
+       },
+       {
+        "type": "wildfire",
+        "h": 460,
+        "front": 1.0
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "narrator",
+     "say": "The whole town wades in. Up to their *chests*. Holding wet blankets.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "idle",
+        "expr": "scared",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "idle",
+        "expr": "scared",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "scared",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "idle",
+        "expr": "scared",
+        "depth": 0.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1300,
+        "color": "#2E5E86"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "In 1871, Peshtigo did the same. Hundreds stood in the river. All *night*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1871: A NIGHT IN THE RIVER"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "sad",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "The air above was on fire. They kept ducking *under*.",
+     "shot": {
+      "set": {
+       "type": "sky",
+       "time": "red"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "wildfire",
+        "h": 300,
+        "front": 1.0
+       },
+       {
+        "type": "flood",
+        "level": 1350,
+        "color": "#2E5E86"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Some drowned. Some died of *cold*. The water was freezing.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "sad",
+        "scale": 1.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1400,
+        "color": "#2E5E86"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "One girl survived by holding onto a cow's *horn*. All night.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "sad",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1450,
+        "color": "#2E5E86"
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "ONE SURVIVOR",
+       "sub": "HELD A COW'S HORN ALL NIGHT",
+       "color": "#2F7BFF"
+      }
+     }
+    },
+    {
+     "speaker": "kid",
+     "say": "A *cow*?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "shocked",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1350,
+        "color": "#2E5E86"
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "The cow saved her. Cows can float. *She* couldn't.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "neutral",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1400,
+        "color": "#2E5E86"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Here, Jay holds Grandpa. Nia holds Milo. Bit hovers over them. A *lamp*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.3,
+        "pose": "idle",
+        "expr": "scared",
+        "scale": 1.1
+       },
+       {
+        "id": "bit",
+        "x": 0.6,
+        "expr": "sad",
+        "scale": 0.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1300,
+        "color": "#2E5E86"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Embers rain down. Hiss on the *water*.",
+     "shot": {
+      "set": {
+       "type": "sky",
+       "time": "red"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "wildfire",
+        "h": 260,
+        "front": 1.0
+       },
+       {
+        "type": "flood",
+        "level": 1350,
+        "color": "#2E5E86"
+       }
+      ],
+      "sfx": [
+       {
+        "type": "tick"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Body temperature dropping. Everyone. Two more *hours*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "scared",
+        "scale": 1.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1400,
+        "color": "#2E5E86"
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 37,
+       "to": 35,
+       "suffix": "°C",
+       "label": "MILO'S TEMPERATURE"
+      },
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part five.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "Two Hours",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part five. Two more hours in the *river*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1400,
+        "color": "#2E5E86"
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "narrator",
+     "say": "Bit does the only thing it can. It *heats up*. As hot as it's allowed.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "angry",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "glow",
+        "x": 540,
+        "y": 900,
+        "r": 300
+       },
+       {
+        "type": "flood",
+        "level": 1400,
+        "color": "#2E5E86"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Milo hugs it like a *hot water bottle*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "sad",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "flood",
+        "level": 1350,
+        "color": "#2E5E86"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Dawn. The fire has moved on. The town comes out of the *water*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "forest",
+        "back": true,
+        "fallen": true,
+        "burnt": true,
+        "center": 540,
+        "poles": 0
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Black trees. Black ground. The church is *gone*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "dusk"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "forest",
+        "back": true,
+        "fallen": true,
+        "burnt": true,
+        "center": 540,
+        "poles": 0
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "In 1871, the fire burned a strip ten miles wide and forty long. In about *two hours*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1871: 10 MILES x 40 MILES IN 2 HOURS"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "shocked",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "In total, about one point two million *acres*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "sad",
+        "scale": 0.9
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 0,
+       "to": 1200000,
+       "label": "ACRES BURNED, 1871"
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "And the people. Somewhere between twelve hundred and twenty-five *hundred*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "sad",
+        "scale": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "*Between*? Nobody knows?",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "shocked",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "The records burned too. Whole families. With nobody left to *count* them.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "sad",
+        "scale": 1.6
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Jay checks his phone. Every app. Every *channel*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "phone",
+        "expr": "shocked",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35,
+        "color": "#8A7A66"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Not *one word* about their town.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "phone",
+        "expr": "angry",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part six.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "The Same Night",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part six. Not one word about their *town*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "phone",
+        "expr": "angry",
+        "scale": 1.8
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "narrator",
+     "say": "Every channel: the big city fire. *Live*. All day.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "BIG CITY FIRE: DAY 2"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "angry",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "That's exactly what happened in 1871. Same *night*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "October eighth, 1871. The Great Chicago Fire *started*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "OCT 8, 1871: CHICAGO BURNS"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "shocked",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Chicago got the headlines. The *legend*. The cow and the lantern.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "angry",
+        "scale": 1.6
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "But Peshtigo killed at least *five times* as many people.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "shocked",
+        "scale": 1.6
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "PESHTIGO VS CHICAGO",
+       "sub": "AT LEAST 5X THE DEATHS",
+       "color": "#FF4A3D"
+      }
+     }
+    },
+    {
+     "speaker": "friend",
+     "say": "The deadliest wildfire in American history. And I never *heard* of it?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "facepalm",
+        "expr": "angry",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "Then we don't wait for the news. We *are* the news.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Jay goes live. From the black hill. Nia behind the *camera*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "forest",
+        "back": true,
+        "fallen": true,
+        "burnt": true,
+        "center": 540,
+        "poles": 0
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "Our town burned last night. Everyone made it. We need *help*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "sad",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Twelve viewers. Then two hundred. Then a *number* Bit has to read twice.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "shocked",
+        "scale": 1.6
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 12,
+       "to": 418000,
+       "label": "WATCHING LIVE"
+      },
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part seven.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "Every Name",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part seven. The whole world is *watching*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "shocked",
+        "scale": 1.6
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "narrator",
+     "say": "Trucks arrive. Water. Tents. Strangers with *shovels*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.5
+       }
+      ],
+      "sfx": [
+       {
+        "type": "powerup"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "But Grandpa Ezra can barely *see*. The smoke hurt his eyes.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "sit",
+        "expr": "sad",
+        "scale": 1.6
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Don't worry about me. Peshtigo's priest had it *worse*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "sit",
+        "expr": "neutral",
+        "scale": 1.6
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Father Peter Pernin. He survived in the river. Both his churches *burned*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1871: FATHER PERNIN"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "sad",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "He was blinded for a while. And still helped the other *survivors*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "sad",
+        "scale": 1.6
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "He later wrote it all down. That's partly why we *know* any of this.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "happy",
+        "scale": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "So Milo starts a notebook. Every family. Every *name*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "sit",
+        "expr": "neutral",
+        "scale": 1.6
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "MILO'S NOTEBOOK",
+       "sub": "EVERY NAME. EVERYONE COUNTED.",
+       "color": "#2FBF71"
+      }
+     }
+    },
+    {
+     "speaker": "kid",
+     "say": "Nobody's going to say *between* about us.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "angry",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Then a man in a fire service jacket finds Grandpa Ezra. With a *question*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "owner",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "neutral",
+        "scale": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "owner",
+     "say": "Sir. You knew it would be a firestorm. *Before* it happened. How?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "owner",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "shocked",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part eight.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "The Recipe",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Final part. How did Grandpa *know*?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "owner",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "shocked",
+        "scale": 1.8
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "scientist",
+     "say": "Because people have studied Peshtigo for a hundred and fifty *years*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "neutral",
+        "scale": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Some of it is dark. In World War Two, military planners studied it. To *create* firestorms.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "WWII: PLANNERS STUDY PESHTIGO"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "sad",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "And some of it saves lives. Fire scientists call it the Peshtigo *paradigm*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "happy",
+        "scale": 1.7
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "THE PESHTIGO PARADIGM",
+       "sub": "WIND + DRY FUEL + SPARKS",
+       "color": "#FF8A3D"
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Dry fuel. Strong wind. Sparks where towns meet forest. That's the *recipe*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "think",
+        "scale": 0.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "forest",
+        "back": true
+       },
+       {
+        "type": "wildfire",
+        "h": 120,
+        "front": 0.3,
+        "embers": false
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Three new rules. No burning in a drought. Firebreaks. Sirens that *work*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "neutral",
+        "scale": 1.8
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "NEW TOWN RULES",
+       "sub": "NO BURNS IN A DROUGHT",
+       "color": "#2F7BFF"
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "In Peshtigo, there's a Fire Cemetery now. On the national *register*.",
+     "shot": {
+      "set": {
+       "type": "sky",
+       "time": "day"
+      },
+      "cast": [],
+      "ui": {
+       "type": "card",
+       "text": "PESHTIGO FIRE CEMETERY",
+       "sub": "NATIONAL REGISTER OF HISTORIC PLACES",
+       "color": "#2F7BFF"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "And here? Milo's notebook goes in the town hall. Every *name*. Every one *alive*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "cheer",
+        "expr": "grin",
+        "scale": 1.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Spring. The black hill turns *green*.",
+     "shot": {
+      "set": {
+       "type": "sky",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "cheer",
+        "expr": "happy",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "cheer",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "cheer",
+        "expr": "happy",
+        "depth": 0.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "forest",
+        "back": true
+       }
+      ],
+      "sfx": [
+       {
+        "type": "powerup"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "kid",
+     "say": "Can we get a *cow*? You know. Just in case.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "grin",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "My new rule. If everyone says the smoke is normal, *check the wind*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "smug",
+        "scale": 1.7
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "BIT'S NEW RULE",
+       "sub": "SMOKE IS NORMAL? CHECK THE WIND.",
+       "color": "#2F7BFF"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow for a new What if every day.",
+     "end": true
+    }
+   ]
+  }
+ ]
+}

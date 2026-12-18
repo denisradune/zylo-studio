@@ -51,6 +51,9 @@ export type FxSpec =
   /** A cargo ship side-on, sitting in the water at y (waterline). `fire` = flames on deck + a black smoke column;
    *  `label` on the hull; `scale`, `facing` (-1 flips). */
   | { type: 'ship'; x?: number; y?: number; scale?: number; fire?: boolean; label?: string; color?: string; facing?: number; back?: boolean }
+  /** Wildfire: a wall of flames along the ground line (`y`, default FLOOR_Y) of height `h`, sky tinted orange,
+   *  flying embers; `whirl` = a spinning fire tornado at x=whirl; `front` 0..1 = how much of the width burns (from the left). */
+  | { type: 'wildfire'; y?: number; h?: number; whirl?: number; front?: number; embers?: boolean; back?: boolean }
   | { type: 'smog'; density?: number; thicken?: number; lamps?: [number, number][]; color?: string; back?: boolean };
 
 /** Camera shake offset for a shot that contains an impact (or `shake: true`). */
@@ -512,6 +515,43 @@ export const FxLayer: React.FC<{ fx: FxSpec[]; f: number; fps: number; layer?: '
                 const h = 90 + Math.sin(f / 2 + k * 1.7) * 30 + rnd(k + 2) * 60;
                 const x0 = -240 + k * 60;
                 return <path key={`fl${k}`} d={`M ${x0} -150 Q ${x0 - 30} ${-150 - h * 0.5} ${x0 + 10} ${-150 - h} Q ${x0 + 40} ${-150 - h * 0.5} ${x0 + 30} -150 Z`} fill={k % 2 ? '#FF8A3D' : '#FFD400'} stroke={INK} strokeWidth={4} />;
+              })}
+            </g>
+          );
+        }
+        case 'wildfire': {
+          const gy = e.y ?? FLOOR_Y;
+          const fh = e.h ?? 320;
+          const reach = (e.front ?? 1) * (W + 120);
+          const n = 18;
+          return (
+            <g key={i}>
+              <rect width={W} height={gy} fill="#FF6A00" opacity={0.18} />
+              {Array.from({ length: n }).map((_, k) => {
+                const x0 = -60 + k * ((W + 120) / n);
+                if (x0 > reach) return null;
+                const h = fh * (0.6 + rnd(k + 3) * 0.6) * (1 + 0.18 * Math.sin(f / 3 + k * 1.3));
+                const w = (W + 120) / n * 1.6;
+                return (
+                  <g key={k}>
+                    <path d={`M ${x0 - w / 2} ${gy} Q ${x0 - w * 0.4} ${gy - h * 0.55} ${x0 + Math.sin(f / 4 + k) * 20} ${gy - h} Q ${x0 + w * 0.4} ${gy - h * 0.55} ${x0 + w / 2} ${gy} Z`} fill="#FF4A1A" stroke={INK} strokeWidth={5} />
+                    <path d={`M ${x0 - w / 4} ${gy} Q ${x0 - w * 0.2} ${gy - h * 0.35} ${x0} ${gy - h * 0.62} Q ${x0 + w * 0.2} ${gy - h * 0.35} ${x0 + w / 4} ${gy} Z`} fill="#FFD400" />
+                  </g>
+                );
+              })}
+              {e.whirl !== undefined && (
+                <g>
+                  {Array.from({ length: 9 }).map((_, k) => {
+                    const yy = gy - k * 95;
+                    const rw = 70 + k * 26;
+                    const ph = f / 2.2 + k * 0.9;
+                    return <ellipse key={`w${k}`} cx={e.whirl! + Math.sin(ph) * (20 + k * 6)} cy={yy} rx={rw} ry={34} fill="none" stroke={k % 2 ? '#FFD400' : '#FF4A1A'} strokeWidth={22} opacity={0.9} />;
+                  })}
+                </g>
+              )}
+              {(e.embers ?? true) && Array.from({ length: 26 }).map((_, k) => {
+                const t = ((f * (1.2 + rnd(k) * 1.5) + k * 37) % 300) / 300;
+                return <circle key={`em${k}`} cx={(rnd(k + 9) * W + Math.sin(f / 10 + k) * 40 + t * 200) % W} cy={gy - t * gy * 0.9} r={4 + rnd(k + 1) * 5} fill={k % 3 ? '#FFB020' : '#FF4A1A'} opacity={1 - t} />;
               })}
             </g>
           );
