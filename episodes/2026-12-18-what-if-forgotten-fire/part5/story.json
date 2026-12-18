@@ -1,0 +1,336 @@
+{
+ "mood": "tension",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "owner": "FIRE SERVICE"
+ },
+ "title": "What If Your Town Burned and Nobody Noticed? (Part 5)",
+ "seed": 9105,
+ "partLabel": "PART 5/8",
+ "end": {
+  "text": "PART 6",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part five. Two more hours in the *river*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1400,
+      "color": "#2E5E86"
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "narrator",
+   "say": "Bit does the only thing it can. It *heats up*. As hot as it's allowed.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "angry",
+      "scale": 1.6
+     }
+    ],
+    "fx": [
+     {
+      "type": "glow",
+      "x": 540,
+      "y": 900,
+      "r": 300
+     },
+     {
+      "type": "flood",
+      "level": 1400,
+      "color": "#2E5E86"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Milo hugs it like a *hot water bottle*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "sad",
+      "scale": 1.6
+     }
+    ],
+    "fx": [
+     {
+      "type": "flood",
+      "level": 1350,
+      "color": "#2E5E86"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Dawn. The fire has moved on. The town comes out of the *water*.",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.15,
+      "pose": "idle",
+      "expr": "sad",
+      "depth": 0.5
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "idle",
+      "expr": "sad",
+      "depth": 0.6
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "idle",
+      "expr": "sad",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "idle",
+      "expr": "sad",
+      "depth": 0.5
+     }
+    ],
+    "fx": [
+     {
+      "type": "forest",
+      "back": true,
+      "fallen": true,
+      "burnt": true,
+      "center": 540,
+      "poles": 0
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Black trees. Black ground. The church is *gone*.",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "dusk"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "forest",
+      "back": true,
+      "fallen": true,
+      "burnt": true,
+      "center": 540,
+      "poles": 0
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "In 1871, the fire burned a strip ten miles wide and forty long. In about *two hours*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "1871: 10 MILES x 40 MILES IN 2 HOURS"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "shocked",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "In total, about one point two million *acres*.",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "sad",
+      "scale": 0.9
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 0,
+     "to": 1200000,
+     "label": "ACRES BURNED, 1871"
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "And the people. Somewhere between twelve hundred and twenty-five *hundred*.",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "sad",
+      "scale": 1.7
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "*Between*? Nobody knows?",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "shrug",
+      "expr": "shocked",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "The records burned too. Whole families. With nobody left to *count* them.",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "sad",
+      "scale": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Jay checks his phone. Every app. Every *channel*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "phone",
+      "expr": "shocked",
+      "scale": 1.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "smog",
+      "density": 0.35,
+      "color": "#8A7A66"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Not *one word* about their town.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "phone",
+      "expr": "angry",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part six.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}

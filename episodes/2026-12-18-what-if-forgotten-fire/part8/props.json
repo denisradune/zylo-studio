@@ -1,0 +1,1418 @@
+{
+ "voiceover": "audio/voiceover.mp3",
+ "voiceoverSeconds": 53.459,
+ "tailSeconds": 0.8,
+ "words": [
+  {
+   "text": "Final",
+   "startMs": 121,
+   "endMs": 551,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "part.",
+   "startMs": 551,
+   "endMs": 1039,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "How",
+   "startMs": 1340,
+   "endMs": 1600,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "did",
+   "startMs": 1600,
+   "endMs": 1770,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "Grandpa",
+   "startMs": 1770,
+   "endMs": 2250,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "know?",
+   "startMs": 2250,
+   "endMs": 2599,
+   "line": 0,
+   "emph": true
+  },
+  {
+   "text": "Because",
+   "startMs": 2901,
+   "endMs": 3191,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "people",
+   "startMs": 3191,
+   "endMs": 3601,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "have",
+   "startMs": 3601,
+   "endMs": 3721,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "studied",
+   "startMs": 3721,
+   "endMs": 4181,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "Peshtigo",
+   "startMs": 4181,
+   "endMs": 4851,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "for",
+   "startMs": 4851,
+   "endMs": 5031,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 5031,
+   "endMs": 5141,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "hundred",
+   "startMs": 5141,
+   "endMs": 5571,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "and",
+   "startMs": 5571,
+   "endMs": 5741,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "fifty",
+   "startMs": 5741,
+   "endMs": 6161,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "years.",
+   "startMs": 6161,
+   "endMs": 6720,
+   "line": 1,
+   "emph": true
+  },
+  {
+   "text": "Some",
+   "startMs": 7020,
+   "endMs": 7300,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "of",
+   "startMs": 7300,
+   "endMs": 7370,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "it",
+   "startMs": 7370,
+   "endMs": 7510,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "is",
+   "startMs": 7510,
+   "endMs": 7700,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "dark.",
+   "startMs": 7700,
+   "endMs": 8257,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "In",
+   "startMs": 8559,
+   "endMs": 8739,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "World",
+   "startMs": 8739,
+   "endMs": 8999,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "War",
+   "startMs": 8999,
+   "endMs": 9179,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "Two,",
+   "startMs": 9179,
+   "endMs": 9569,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "military",
+   "startMs": 9569,
+   "endMs": 10079,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "planners",
+   "startMs": 10079,
+   "endMs": 10449,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "studied",
+   "startMs": 10449,
+   "endMs": 10829,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "it.",
+   "startMs": 10829,
+   "endMs": 11097,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "To",
+   "startMs": 11401,
+   "endMs": 11551,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "create",
+   "startMs": 11551,
+   "endMs": 11991,
+   "line": 2,
+   "emph": true
+  },
+  {
+   "text": "firestorms.",
+   "startMs": 11991,
+   "endMs": 12916,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "And",
+   "startMs": 13221,
+   "endMs": 13441,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "some",
+   "startMs": 13441,
+   "endMs": 13571,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "of",
+   "startMs": 13571,
+   "endMs": 13631,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "it",
+   "startMs": 13631,
+   "endMs": 13731,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "saves",
+   "startMs": 13731,
+   "endMs": 14151,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "lives.",
+   "startMs": 14151,
+   "endMs": 14821,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "Fire",
+   "startMs": 15163,
+   "endMs": 15473,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "scientists",
+   "startMs": 15473,
+   "endMs": 16133,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "call",
+   "startMs": 16133,
+   "endMs": 16453,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "it",
+   "startMs": 16453,
+   "endMs": 16633,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 16633,
+   "endMs": 16813,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "Peshtigo",
+   "startMs": 16813,
+   "endMs": 17403,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "paradigm.",
+   "startMs": 17403,
+   "endMs": 18085,
+   "line": 3,
+   "emph": true
+  },
+  {
+   "text": "Dry",
+   "startMs": 18407,
+   "endMs": 18777,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "fuel.",
+   "startMs": 18777,
+   "endMs": 19409,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "Strong",
+   "startMs": 19732,
+   "endMs": 20172,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "wind.",
+   "startMs": 20172,
+   "endMs": 20735,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "Sparks",
+   "startMs": 21057,
+   "endMs": 21547,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "where",
+   "startMs": 21547,
+   "endMs": 21727,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "towns",
+   "startMs": 21727,
+   "endMs": 22117,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "meet",
+   "startMs": 22117,
+   "endMs": 22367,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "forest.",
+   "startMs": 22367,
+   "endMs": 22913,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "That's",
+   "startMs": 23215,
+   "endMs": 23575,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 23575,
+   "endMs": 23675,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "recipe.",
+   "startMs": 23675,
+   "endMs": 24431,
+   "line": 4,
+   "emph": true
+  },
+  {
+   "text": "Three",
+   "startMs": 24797,
+   "endMs": 25007,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "new",
+   "startMs": 25007,
+   "endMs": 25137,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "rules.",
+   "startMs": 25137,
+   "endMs": 25651,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "No",
+   "startMs": 25949,
+   "endMs": 26279,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "burning",
+   "startMs": 26279,
+   "endMs": 26569,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "in",
+   "startMs": 26569,
+   "endMs": 26699,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 26699,
+   "endMs": 26759,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "drought.",
+   "startMs": 26719,
+   "endMs": 27165,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "Firebreaks.",
+   "startMs": 27507,
+   "endMs": 28339,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "Sirens",
+   "startMs": 28637,
+   "endMs": 29157,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "that",
+   "startMs": 29157,
+   "endMs": 29377,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "work.",
+   "startMs": 29377,
+   "endMs": 29768,
+   "line": 5,
+   "emph": true
+  },
+  {
+   "text": "In",
+   "startMs": 30071,
+   "endMs": 30261,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "Peshtigo,",
+   "startMs": 30261,
+   "endMs": 31081,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "there's",
+   "startMs": 31081,
+   "endMs": 31411,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 31411,
+   "endMs": 31511,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "Fire",
+   "startMs": 31511,
+   "endMs": 31951,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "Cemetery",
+   "startMs": 31951,
+   "endMs": 32581,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "now.",
+   "startMs": 32581,
+   "endMs": 32951,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "On",
+   "startMs": 33295,
+   "endMs": 33485,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 33485,
+   "endMs": 33605,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "national",
+   "startMs": 33605,
+   "endMs": 34185,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "register.",
+   "startMs": 34185,
+   "endMs": 34873,
+   "line": 6,
+   "emph": true
+  },
+  {
+   "text": "And",
+   "startMs": 35173,
+   "endMs": 35363,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "here?",
+   "startMs": 35363,
+   "endMs": 35749,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "Milo's",
+   "startMs": 36157,
+   "endMs": 36597,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "notebook",
+   "startMs": 36597,
+   "endMs": 37147,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "goes",
+   "startMs": 37147,
+   "endMs": 37397,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "in",
+   "startMs": 37397,
+   "endMs": 37517,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 37517,
+   "endMs": 37577,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "town",
+   "startMs": 37577,
+   "endMs": 37877,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "hall.",
+   "startMs": 37877,
+   "endMs": 38205,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "Every",
+   "startMs": 38483,
+   "endMs": 38793,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "name.",
+   "startMs": 38793,
+   "endMs": 39229,
+   "line": 7,
+   "emph": true
+  },
+  {
+   "text": "Every",
+   "startMs": 39531,
+   "endMs": 39851,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "one",
+   "startMs": 39851,
+   "endMs": 39941,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "alive.",
+   "startMs": 39941,
+   "endMs": 40533,
+   "line": 7,
+   "emph": true
+  },
+  {
+   "text": "Spring.",
+   "startMs": 40815,
+   "endMs": 41412,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "The",
+   "startMs": 41756,
+   "endMs": 41856,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "black",
+   "startMs": 41856,
+   "endMs": 42176,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "hill",
+   "startMs": 42176,
+   "endMs": 42386,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "turns",
+   "startMs": 42386,
+   "endMs": 42746,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "green.",
+   "startMs": 42746,
+   "endMs": 43207,
+   "line": 8,
+   "emph": true
+  },
+  {
+   "text": "Can",
+   "startMs": 43507,
+   "endMs": 43707,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "we",
+   "startMs": 43707,
+   "endMs": 43817,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "get",
+   "startMs": 43817,
+   "endMs": 43937,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 43937,
+   "endMs": 44027,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "cow?",
+   "startMs": 44027,
+   "endMs": 44573,
+   "line": 9,
+   "emph": true
+  },
+  {
+   "text": "You",
+   "startMs": 44939,
+   "endMs": 45139,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "know.",
+   "startMs": 45139,
+   "endMs": 45600,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "Just",
+   "startMs": 45901,
+   "endMs": 46231,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "in",
+   "startMs": 46231,
+   "endMs": 46421,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "case.",
+   "startMs": 46421,
+   "endMs": 46925,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "My",
+   "startMs": 47228,
+   "endMs": 47498,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "new",
+   "startMs": 47498,
+   "endMs": 47688,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "rule.",
+   "startMs": 47688,
+   "endMs": 48231,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "If",
+   "startMs": 48532,
+   "endMs": 48662,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "everyone",
+   "startMs": 48662,
+   "endMs": 49142,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "says",
+   "startMs": 49142,
+   "endMs": 49452,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 49452,
+   "endMs": 49512,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "smoke",
+   "startMs": 49512,
+   "endMs": 49882,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "is",
+   "startMs": 49882,
+   "endMs": 49992,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "normal,",
+   "startMs": 49992,
+   "endMs": 50472,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "check",
+   "startMs": 50472,
+   "endMs": 50792,
+   "line": 10,
+   "emph": true
+  },
+  {
+   "text": "the",
+   "startMs": 50792,
+   "endMs": 50902,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "wind.",
+   "startMs": 50902,
+   "endMs": 51327,
+   "line": 10,
+   "emph": true
+  },
+  {
+   "text": "Follow",
+   "startMs": 51629,
+   "endMs": 52029,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "for",
+   "startMs": 52029,
+   "endMs": 52179,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 52179,
+   "endMs": 52309,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "new",
+   "startMs": 52309,
+   "endMs": 52559,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "What",
+   "startMs": 52559,
+   "endMs": 52659,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "if",
+   "startMs": 52659,
+   "endMs": 52759,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "every",
+   "startMs": 52759,
+   "endMs": 53049,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "day.",
+   "startMs": 53049,
+   "endMs": 53400,
+   "line": 11,
+   "emph": false
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "start": 0.1,
+   "end": 2.639
+  },
+  {
+   "speaker": "scientist",
+   "start": 2.859,
+   "end": 6.779
+  },
+  {
+   "speaker": "bit",
+   "start": 6.999,
+   "end": 12.959
+  },
+  {
+   "speaker": "scientist",
+   "start": 13.179,
+   "end": 18.165
+  },
+  {
+   "speaker": "bit",
+   "start": 18.385,
+   "end": 24.492
+  },
+  {
+   "speaker": "narrator",
+   "start": 24.712,
+   "end": 29.829
+  },
+  {
+   "speaker": "scientist",
+   "start": 30.049,
+   "end": 34.932
+  },
+  {
+   "speaker": "narrator",
+   "start": 35.152,
+   "end": 40.595
+  },
+  {
+   "speaker": "narrator",
+   "start": 40.815,
+   "end": 43.265
+  },
+  {
+   "speaker": "kid",
+   "start": 43.485,
+   "end": 46.987
+  },
+  {
+   "speaker": "bit",
+   "start": 47.207,
+   "end": 51.367
+  },
+  {
+   "speaker": "narrator",
+   "start": 51.587,
+   "end": 53.459
+  }
+ ],
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "owner": "FIRE SERVICE"
+ },
+ "music": "audio/music.mp3",
+ "musicVolume": 0.15,
+ "shots": [
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "owner",
+     "x": 0.5,
+     "pose": "point",
+     "expr": "shocked",
+     "scale": 1.8
+    }
+   ],
+   "speaker": "narrator",
+   "start": 0.0,
+   "end": 2.799
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "pose": "point",
+     "expr": "neutral",
+     "scale": 1.7
+    }
+   ],
+   "speaker": "scientist",
+   "start": 2.799,
+   "end": 4.869
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "pose": "point",
+     "expr": "neutral",
+     "scale": 1.7,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "scientist",
+   "start": 4.869,
+   "end": 6.939
+  },
+  {
+   "set": {
+    "type": "news",
+    "headline": "WWII: PLANNERS STUDY PESHTIGO"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.8,
+     "expr": "sad",
+     "scale": 0.9
+    }
+   ],
+   "speaker": "bit",
+   "start": 6.939,
+   "end": 10.029
+  },
+  {
+   "set": {
+    "type": "news",
+    "headline": "WWII: PLANNERS STUDY PESHTIGO"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.8,
+     "expr": "sad",
+     "scale": 0.9,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.8,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "bit",
+   "start": 10.029,
+   "end": 13.119
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "pose": "point",
+     "expr": "happy",
+     "scale": 1.7
+    }
+   ],
+   "ui": {
+    "type": "card",
+    "text": "THE PESHTIGO PARADIGM",
+    "sub": "WIND + DRY FUEL + SPARKS",
+    "color": "#FF8A3D"
+   },
+   "speaker": "scientist",
+   "start": 13.119,
+   "end": 18.325
+  },
+  {
+   "set": {
+    "type": "wasteland",
+    "time": "dusk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.8,
+     "expr": "think",
+     "scale": 0.9
+    }
+   ],
+   "fx": [
+    {
+     "type": "forest",
+     "back": true
+    },
+    {
+     "type": "wildfire",
+     "h": 120,
+     "front": 0.3,
+     "embers": false
+    }
+   ],
+   "speaker": "bit",
+   "start": 18.325,
+   "end": 21.489
+  },
+  {
+   "set": {
+    "type": "wasteland",
+    "time": "dusk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.8,
+     "expr": "think",
+     "scale": 0.9,
+     "enter": "none"
+    }
+   ],
+   "fx": [
+    {
+     "type": "forest",
+     "back": true
+    },
+    {
+     "type": "wildfire",
+     "h": 120,
+     "front": 0.3,
+     "embers": false
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.8,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "sfx": [],
+   "speaker": "bit",
+   "start": 21.489,
+   "end": 24.652
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0.5,
+     "pose": "point",
+     "expr": "neutral",
+     "scale": 1.8
+    }
+   ],
+   "ui": {
+    "type": "card",
+    "text": "NEW TOWN RULES",
+    "sub": "NO BURNS IN A DROUGHT",
+    "color": "#2F7BFF"
+   },
+   "speaker": "narrator",
+   "start": 24.652,
+   "end": 29.989
+  },
+  {
+   "set": {
+    "type": "sky",
+    "time": "day"
+   },
+   "cast": [],
+   "ui": {
+    "type": "card",
+    "text": "PESHTIGO FIRE CEMETERY",
+    "sub": "NATIONAL REGISTER OF HISTORIC PLACES",
+    "color": "#2F7BFF"
+   },
+   "speaker": "scientist",
+   "start": 29.989,
+   "end": 35.092
+  },
+  {
+   "set": {
+    "type": "room",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.5,
+     "pose": "cheer",
+     "expr": "grin",
+     "scale": 1.8
+    }
+   ],
+   "speaker": "narrator",
+   "start": 35.092,
+   "end": 37.923
+  },
+  {
+   "set": {
+    "type": "room",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.5,
+     "pose": "cheer",
+     "expr": "grin",
+     "scale": 1.8,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "narrator",
+   "start": 37.923,
+   "end": 40.755
+  },
+  {
+   "set": {
+    "type": "sky",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.15,
+     "pose": "cheer",
+     "expr": "happy",
+     "depth": 0.5
+    },
+    {
+     "id": "friend",
+     "x": 0.38,
+     "pose": "cheer",
+     "expr": "happy",
+     "depth": 0.6
+    },
+    {
+     "id": "boss",
+     "x": 0.62,
+     "pose": "idle",
+     "expr": "happy",
+     "depth": 0.6
+    },
+    {
+     "id": "scientist",
+     "x": 0.85,
+     "pose": "cheer",
+     "expr": "happy",
+     "depth": 0.5
+    }
+   ],
+   "fx": [
+    {
+     "type": "forest",
+     "back": true
+    }
+   ],
+   "sfx": [
+    {
+     "type": "powerup"
+    }
+   ],
+   "speaker": "narrator",
+   "start": 40.755,
+   "end": 43.425
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.5,
+     "pose": "shrug",
+     "expr": "grin",
+     "scale": 1.9
+    }
+   ],
+   "camera": {
+    "zoom": 1.1,
+    "y": 0.6
+   },
+   "speaker": "kid",
+   "start": 43.425,
+   "end": 45.286
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.5,
+     "pose": "shrug",
+     "expr": "grin",
+     "scale": 1.9,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.43,
+    "y": 0.55,
+    "x": 0.5,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "kid",
+   "start": 45.286,
+   "end": 47.147
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "smug",
+     "scale": 1.7
+    }
+   ],
+   "ui": {
+    "type": "card",
+    "text": "BIT'S NEW RULE",
+    "sub": "SMOKE IS NORMAL? CHECK THE WIND.",
+    "color": "#2F7BFF"
+   },
+   "speaker": "bit",
+   "start": 47.147,
+   "end": 51.527
+  }
+ ],
+ "endStart": 51.527,
+ "endText": "THE END",
+ "endSub": "Follow for a new What if every day",
+ "partLabel": "PART 8/8"
+}
