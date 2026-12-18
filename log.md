@@ -173,3 +173,9 @@
 | 169 | 2026-12-17 | White Elephant Gift Under $25? Ask AI This #shorts | tips: AI (prompting) (part1) | original fiction | https://youtube.com/shorts/vuC9VIOFwd8 |
 | 170 | 2026-12-18 | What If a Root Beer Tsunami Hit Your Town? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/wLnql9DEEDw |
 | 171 | 2026-12-19 | What If the Sky Exploded Over Your Town? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/WYiQxPIIjqw |
+| 172 | 2026-12-18 | What If Your Town Burned and Nobody Noticed? Part 1 #shorts | what-if: disaster (real history) (part1) | sources.md | https://youtube.com/shorts/tXuie_SywJw |
+| 173 | 2026-12-20 | What If Nobody Was to Blame? 🍺 Part 5 #shorts | what-if: disaster (real history) (part5) | sources.md | https://youtube.com/shorts/zDJZYnP98Pk |
+| 174 | 2026-12-20 | What If a Lake Ran Like the Mississippi? 🌊 Part 4 #shorts | what-if: disaster (real history) (part4) | sources.md | https://youtube.com/shorts/QQ0A2NZfw5s |
+| 175 | 2026-12-20 | What If Summer Finally Came Back? ❄️ Part 8 #shorts | what-if: disaster (real history) (part8) | sources.md | https://youtube.com/shorts/CY_k5R5KZDk |
+| 176 | 2026-12-20 | What If One Man Stopped a Train? 💥 Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/noidzpst5KM |
+| 177 | 2026-12-20 | What If It Rained Space Dust? ☄️ Part 7 #shorts | what-if: disaster (real history) (part7) | sources.md | https://youtube.com/shorts/yECBZlQqw3Q |
