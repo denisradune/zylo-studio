@@ -1,0 +1,317 @@
+{
+ "mood": "tension",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "owner": "FIRE SERVICE"
+ },
+ "title": "What If Your Town Burned and Nobody Noticed? (Part 1)",
+ "seed": 9101,
+ "partLabel": "PART 1/8",
+ "end": {
+  "text": "PART 2",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "What if your town burned down. And *nobody* noticed?",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "red"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "forest",
+      "back": true,
+      "burnt": true
+     },
+     {
+      "type": "wildfire",
+      "h": 420,
+      "front": 1.0,
+      "whirl": 760
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "whoosh",
+      "at": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "It hasn't rained in *ten weeks*. The grass crunches.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "walk",
+      "expr": "neutral",
+      "scale": 1.6
+     }
+    ],
+    "fx": [
+     {
+      "type": "smog",
+      "density": 0.35,
+      "color": "#8A7A66"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Out by the new rail line, crews are burning brush *piles*.",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "dusk"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "forest",
+      "back": true
+     },
+     {
+      "type": "wildfire",
+      "h": 140,
+      "front": 0.3,
+      "embers": false
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "friend",
+   "say": "Is it just me, or has it smelled like a campfire for a *month*?",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "shrug",
+      "expr": "neutral",
+      "scale": 1.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "smog",
+      "density": 0.35,
+      "color": "#8A7A66"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "boss",
+   "say": "That's just the season, folks. Smoke's *normal*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "smug",
+      "scale": 1.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "smog",
+      "density": 0.35,
+      "color": "#8A7A66"
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Bit isn't so *sure*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "think",
+      "scale": 1.6
+     }
+    ],
+    "fx": [
+     {
+      "type": "smog",
+      "density": 0.35,
+      "color": "#8A7A66"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Humidity: eleven percent. And a cold front is coming. With *wind*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "shocked",
+      "scale": 1.4
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 40,
+     "to": 11,
+     "suffix": "%",
+     "label": "HUMIDITY"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Meanwhile, the TV only talks about one thing. A huge fire in the *big city*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "BIG CITY FIRE: LIVE COVERAGE"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "neutral",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Grandpa Ezra turns off the TV. And looks out at the *forest*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "scared",
+      "scale": 1.7
+     }
+    ],
+    "fx": [
+     {
+      "type": "smog",
+      "density": 0.35,
+      "color": "#8A7A66"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Dry woods. Brush fires. A big fire on the news somewhere *else*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "scared",
+      "scale": 1.8
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "That's *Peshtigo*. 1871.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "scared",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part two.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}
