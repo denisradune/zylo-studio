@@ -179,3 +179,7 @@
 | 175 | 2026-12-20 | What If Summer Finally Came Back? ❄️ Part 8 #shorts | what-if: disaster (real history) (part8) | sources.md | https://youtube.com/shorts/CY_k5R5KZDk |
 | 176 | 2026-12-20 | What If One Man Stopped a Train? 💥 Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/noidzpst5KM |
 | 177 | 2026-12-20 | What If It Rained Space Dust? ☄️ Part 7 #shorts | what-if: disaster (real history) (part7) | sources.md | https://youtube.com/shorts/yECBZlQqw3Q |
+| 178 | 2026-12-19 | $0 for Christmas Gifts? Ask AI This #shorts | tips: AI (prompting) (part1) | original fiction | https://youtube.com/shorts/35PDiBpIbd4 |
+| 179 | 2026-12-20 | What If the Deadliest Fire Was Forgotten? 🔥 Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/oq995UQvo9Y |
+| 180 | 2026-12-20 | What If Fog Turned to Acid? 🌫️ Part 6 #shorts | what-if: disaster (real history) (part6) | sources.md | https://youtube.com/shorts/gV1rgGFTlUg |
+| 181 | 2026-12-20 | What If Summer Never Came? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/XI-bFt_SGck |
