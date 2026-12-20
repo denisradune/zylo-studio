@@ -183,3 +183,9 @@
 | 179 | 2026-12-20 | What If the Deadliest Fire Was Forgotten? 🔥 Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/oq995UQvo9Y |
 | 180 | 2026-12-20 | What If Fog Turned to Acid? 🌫️ Part 6 #shorts | what-if: disaster (real history) (part6) | sources.md | https://youtube.com/shorts/gV1rgGFTlUg |
 | 181 | 2026-12-20 | What If Summer Never Came? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/XI-bFt_SGck |
+| 182 | 2026-12-21 | What If a Poison Fog Sat on Your Town? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/vWKnDpUVLDc |
+| 183 | 2026-12-22 | What If a Disaster Got a Tax Refund? 🍺 Part 6 #shorts | what-if: disaster (real history) (part6) | sources.md | https://youtube.com/shorts/MDKzptBF7k4 |
+| 184 | 2026-12-22 | What If You Had 40 Minutes to Run? 🌊 Part 5 #shorts | what-if: disaster (real history) (part5) | sources.md | https://youtube.com/shorts/rpGkbJFMl48 |
+| 185 | 2026-12-22 | What If the Biggest Pre-Nuclear Blast Hit? 💥 Part 4 #shorts | what-if: disaster (real history) (part4) | sources.md | https://youtube.com/shorts/_ogVPQCJ1Yg |
+| 186 | 2026-12-22 | What If We Could Stop an Asteroid? ☄️ Part 8 #shorts | what-if: disaster (real history) (part8) | sources.md | https://youtube.com/shorts/wn2aYSiyHKY |
+| 187 | 2026-12-22 | What If a Fire Made Its Own Tornado? 🔥 Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/vVkGlPB5Tjg |
