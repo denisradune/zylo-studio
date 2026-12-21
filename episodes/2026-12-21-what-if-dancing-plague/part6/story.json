@@ -1,0 +1,314 @@
+{
+ "mood": "mystery",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "mom": "MRS. TROY"
+ },
+ "title": "What If Your Town Couldn't Stop Dancing? (Part 6)",
+ "seed": 9206,
+ "partLabel": "PART 6/8",
+ "end": {
+  "text": "PART 7",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part six. Ten million people *watching*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "ui": {
+     "type": "card",
+     "text": "LIVE",
+     "sub": "10,000,000 WATCHING",
+     "color": "#FF4A3D"
+    }
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "narrator",
+   "say": "Jay runs to the mayor. Nia runs to the *DJ*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.3,
+      "pose": "run",
+      "expr": "angry",
+      "scale": 1.2
+     },
+     {
+      "id": "friend",
+      "x": 0.65,
+      "pose": "run",
+      "expr": "angry",
+      "scale": 1.2
+     }
+    ],
+    "fx": [
+     {
+      "type": "speedLines"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "Mayor. Shut it *down*. The music. The stage. The cameras.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "angry",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "boss",
+   "say": "But the town is *famous*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "shrug",
+      "expr": "shocked",
+      "scale": 1.8
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Strasbourg learned the hard way too. In the end, the council *banned* public dancing.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "1518: PUBLIC DANCING BANNED"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "think",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The mayor looks at the ambulances. And at Nia's mom. He takes the *mic*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "sad",
+      "scale": 1.8
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "boss",
+   "say": "Music off. Stage closed. And *phones down*. Please.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "angry",
+      "scale": 1.8
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The speakers go *silent*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "mom",
+      "x": 0.15,
+      "pose": "dance",
+      "expr": "sad",
+      "depth": 0.55
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "dance",
+      "expr": "sad",
+      "depth": 0.55
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "dance",
+      "expr": "sad",
+      "depth": 0.55
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "dance",
+      "expr": "sad",
+      "depth": 0.55
+     }
+    ],
+    "sfx": [
+     {
+      "type": "hit"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Bit cuts the livestream. One by one, the phones go *dark*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "angry",
+      "scale": 1.6
+     }
+    ],
+    "fx": [
+     {
+      "type": "glitch"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Some dancers slow down. A *little*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "mom",
+      "x": 0.15,
+      "pose": "dance",
+      "expr": "sad",
+      "depth": 0.55
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "dance",
+      "expr": "sad",
+      "depth": 0.55
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "dance",
+      "expr": "sad",
+      "depth": 0.55
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "But Mrs. Troy? Six days now. She's still *dancing*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "mom",
+      "x": 0.5,
+      "pose": "dance",
+      "expr": "sleepy",
+      "scale": 1.7
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part seven.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}

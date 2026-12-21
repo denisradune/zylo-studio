@@ -1,0 +1,308 @@
+{
+ "mood": "mystery",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "mom": "MRS. TROY"
+ },
+ "title": "What If Your Town Couldn't Stop Dancing? (Part 3)",
+ "seed": 9203,
+ "partLabel": "PART 3/8",
+ "end": {
+  "text": "PART 4",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part three. Now even the teachers are *dancing*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "dance",
+      "expr": "scared",
+      "scale": 1.6
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "narrator",
+   "say": "Mayor Doyle calls a press *conference*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "neutral",
+      "scale": 1.8
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "boss",
+   "say": "Folks. I have a *plan*. If they need to dance, we let them *dance*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "cheer",
+      "expr": "grin",
+      "scale": 1.8
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "A stage in the square. A DJ. *Speakers*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "speedLines"
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "TOWN SQUARE",
+     "sub": "DANCE IT OUT! FREE DJ",
+     "color": "#2F7BFF"
+    },
+    "sfx": [
+     {
+      "type": "powerup"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "No. No, no, no. That's *exactly* what Strasbourg did.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "panic",
+      "expr": "scared",
+      "scale": 1.8
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "In 1518, the city council thought more dancing would *cure* it.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "1518: COUNCIL SAYS: KEEP DANCING"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "shocked",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "They cleared two guildhalls and the grain market. And built a wooden *stage*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "shocked",
+      "scale": 1.6
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "1518 STRASBOURG",
+     "sub": "A STAGE FOR THE DANCERS",
+     "color": "#FF8A3D"
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Then they paid musicians. And professional dancers. To keep them *going*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "angry",
+      "scale": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "And it *worked*?",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "shrug",
+      "expr": "neutral",
+      "scale": 1.8
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "It made it *worse*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "sad",
+      "scale": 1.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Saturday. The DJ drops the beat. And the square *fills up*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "mom",
+      "x": 0.15,
+      "pose": "dance",
+      "expr": "scared",
+      "depth": 0.55
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "dance",
+      "expr": "scared",
+      "depth": 0.55
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "dance",
+      "expr": "scared",
+      "depth": 0.55
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "dance",
+      "expr": "scared",
+      "depth": 0.55
+     },
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "dance",
+      "expr": "scared",
+      "depth": 0.55
+     }
+    ],
+    "fx": [
+     {
+      "type": "speedLines"
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part four.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}

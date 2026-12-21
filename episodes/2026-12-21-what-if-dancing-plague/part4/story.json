@@ -1,0 +1,327 @@
+{
+ "mood": "mystery",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "mom": "MRS. TROY"
+ },
+ "title": "What If Your Town Couldn't Stop Dancing? (Part 4)",
+ "seed": 9204,
+ "partLabel": "PART 4/8",
+ "end": {
+  "text": "PART 5",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part four. A stage. A DJ. And the square *fills up*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "mom",
+      "x": 0.15,
+      "pose": "dance",
+      "expr": "scared",
+      "depth": 0.55
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "dance",
+      "expr": "scared",
+      "depth": 0.55
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "dance",
+      "expr": "scared",
+      "depth": 0.55
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "dance",
+      "expr": "scared",
+      "depth": 0.55
+     },
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "dance",
+      "expr": "scared",
+      "depth": 0.55
+     }
+    ],
+    "fx": [
+     {
+      "type": "speedLines"
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "narrator",
+   "say": "Some came to watch. Then they couldn't *leave*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "mom",
+      "x": 0.15,
+      "pose": "dance",
+      "expr": "scared",
+      "depth": 0.55
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "dance",
+      "expr": "scared",
+      "depth": 0.55
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "dance",
+      "expr": "scared",
+      "depth": 0.55
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "dance",
+      "expr": "scared",
+      "depth": 0.55
+     }
+    ],
+    "fx": [
+     {
+      "type": "speedLines"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Thirty-one dancers. Forty. *Fifty-two*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "glitch",
+      "scale": 1.6
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 12,
+     "to": 52,
+     "label": "DANCERS IN THE SQUARE"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Nia's mom is up there. Her *feet are bleeding*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "panic",
+      "expr": "scared",
+      "scale": 1.8
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "friend",
+   "say": "Mom! *MOM*! Stop!",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "panic",
+      "expr": "scared",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "In 1518, people danced until their bodies gave out.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "1518: DANCERS COLLAPSE"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "sad",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Accounts say some died. Heart attacks. Strokes. *Exhaustion*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "sad",
+      "scale": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Historians still argue about how *many*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "think",
+      "scale": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "An ambulance pulls up. Then *another*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "alarm"
+     }
+    ],
+    "sfx": [
+     {
+      "type": "alarm"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "Bit. This isn't a virus. Is it?",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "shrug",
+      "expr": "scared",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "No. I think it's spreading through something *worse*. *Eyes*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "shocked",
+      "scale": 1.7
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part five.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}

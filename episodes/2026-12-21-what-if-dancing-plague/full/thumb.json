@@ -14,11 +14,12 @@
  "cast": [
   {
    "id": "mom",
-   "x": 0.25,
+   "x": 0.93,
    "pose": "dance",
    "expr": "scared",
-   "scale": 1.2,
-   "y": 1700
+   "scale": 1.0,
+   "y": 1640,
+   "facing": -1
   },
   {
    "id": "hero",
