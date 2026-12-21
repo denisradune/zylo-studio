@@ -1,0 +1,282 @@
+{
+ "mood": "mystery",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "mom": "MRS. TROY"
+ },
+ "title": "What If Your Town Couldn't Stop Dancing? (Part 2)",
+ "seed": 9202,
+ "partLabel": "PART 2/8",
+ "end": {
+  "text": "PART 3",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part two. A woman who can't stop *dancing*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "mom",
+      "x": 0.5,
+      "pose": "dance",
+      "expr": "sleepy",
+      "scale": 1.7
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "scientist",
+   "say": "July, 1518. Strasbourg. A woman steps into the street. And *dances*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "JULY 1518: STRASBOURG"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "think",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Records call her Frau Troffea. She danced for *days*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "mom",
+      "x": 0.5,
+      "pose": "dance",
+      "expr": "sad",
+      "scale": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Within weeks, others joined. Estimates say fifty. Maybe four *hundred*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "mom",
+      "x": 0.15,
+      "pose": "dance",
+      "expr": "scared",
+      "depth": 0.55
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "dance",
+      "expr": "scared",
+      "depth": 0.55
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "dance",
+      "expr": "scared",
+      "depth": 0.55
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "dance",
+      "expr": "scared",
+      "depth": 0.55
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 1,
+     "to": 400,
+     "label": "DANCERS, 1518"
+    }
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "Four *hundred* people? Why?",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "shrug",
+      "expr": "shocked",
+      "scale": 1.8
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "That's the mystery. But look at what they'd been *through*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "sad",
+      "scale": 1.7
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Years of famine. Sickness. Brutal cold. Then an extremely hot *summer*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "sad",
+      "scale": 0.9
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "BEFORE 1518",
+     "sub": "FAMINE, SICKNESS, COLD",
+     "color": "#FF4A3D"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Tuesday morning. Jay walks to school. And *counts*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "walk",
+      "expr": "neutral",
+      "scale": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The baker. *Dancing*. The bus driver. *Dancing*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "mom",
+      "x": 0.15,
+      "pose": "dance",
+      "expr": "scared",
+      "depth": 0.55
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "dance",
+      "expr": "scared",
+      "depth": 0.55
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "dance",
+      "expr": "scared",
+      "depth": 0.55
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "And in the window of the school. His math *teacher*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "dance",
+      "expr": "scared",
+      "scale": 1.6
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part three.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}
