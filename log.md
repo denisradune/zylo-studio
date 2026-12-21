@@ -189,3 +189,8 @@
 | 185 | 2026-12-22 | What If the Biggest Pre-Nuclear Blast Hit? 💥 Part 4 #shorts | what-if: disaster (real history) (part4) | sources.md | https://youtube.com/shorts/_ogVPQCJ1Yg |
 | 186 | 2026-12-22 | What If We Could Stop an Asteroid? ☄️ Part 8 #shorts | what-if: disaster (real history) (part8) | sources.md | https://youtube.com/shorts/wn2aYSiyHKY |
 | 187 | 2026-12-22 | What If a Fire Made Its Own Tornado? 🔥 Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/vVkGlPB5Tjg |
+| 188 | 2026-12-21 | What If Your Town Couldn't Stop Dancing? 💃 Part 1 #shorts | what-if: disaster (real history) (part1) | sources.md | https://youtube.com/shorts/QH91wKETiEE |
+| 189 | 2026-12-22 | What If the Mayor Had One Night? 🌫️ Part 7 #shorts | what-if: disaster (real history) (part7) | sources.md | https://youtube.com/shorts/Qmjzz2hjRSA |
+| 190 | 2026-12-22 | What If a Burning Ship Exploded Near You? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/OZPBwrZ-a00 |
+| 191 | 2026-12-23 | What If 400 People Danced for Weeks? 💃 Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/iWrTtaOCm_4 |
+| 192 | 2026-12-23 | What If Your Town Burned and Nobody Noticed? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/nPjfnHPOhPQ |
