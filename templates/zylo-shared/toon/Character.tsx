@@ -25,7 +25,8 @@ export type Pose =
   | 'walk'
   | 'facepalm'
   | 'sit'
-  | 'throw';
+  | 'throw'
+  | 'dance';
 export type Expr = 'neutral' | 'happy' | 'shocked' | 'scared' | 'angry' | 'sad' | 'smug' | 'sleepy' | 'grin';
 
 export type Look = {
@@ -117,6 +118,11 @@ const armPose = (pose: Pose, t: number): ArmPair => {
       return { L: [10, -6], R: [-25, -152] };
     case 'sit':
       return { L: [18, -70], R: [18, -70] };
+    case 'dance': {
+      // arms pump up and down in turn, a little out of sync, like someone who can't stop
+      const k = Math.sin(t / 2.6);
+      return { L: [95 + k * 55, -40 - k * 30], R: [95 - k * 55, -40 + k * 30] };
+    }
     case 'throw': {
       // wind up behind the head, then whip forward over ~10 frames, looping slowly
       const k = (t % 40) / 40;
@@ -149,9 +155,9 @@ const Arm: React.FC<{ side: 'L' | 'R'; a: [number, number]; look: Look; holdPhon
 };
 
 const Legs: React.FC<{ pose: Pose; t: number; look: Look }> = ({ pose, t, look }) => {
-  const moving = pose === 'run' || pose === 'walk';
-  const amp = pose === 'run' ? 32 : 16;
-  const s = moving ? Math.sin(t / 3.2) * amp : 0;
+  const moving = pose === 'run' || pose === 'walk' || pose === 'dance';
+  const amp = pose === 'run' ? 32 : pose === 'dance' ? 22 : 16;
+  const s = moving ? Math.sin(t / (pose === 'dance' ? 2.6 : 3.2)) * amp : 0;
   if (pose === 'sit') {
     return (
       <g>
@@ -267,9 +273,9 @@ export const Human: React.FC<{
   // Blink every ~3.3 s, staggered per character so a crowd doesn't blink in unison.
   const cyc = (((t + seed * 37) % 100) + 100) % 100;
   const blink = cyc < 2 ? cyc / 2 : cyc < 4 ? (4 - cyc) / 2 : 0;
-  const bob = pose === 'run' ? Math.abs(Math.sin(t / 3.2)) * -14 : pose === 'walk' ? Math.abs(Math.sin(t / 3.2)) * -6 : Math.sin(t / 18) * 2.5;
+  const bob = pose === 'dance' ? Math.abs(Math.sin(t / 2.6)) * -22 : pose === 'run' ? Math.abs(Math.sin(t / 3.2)) * -14 : pose === 'walk' ? Math.abs(Math.sin(t / 3.2)) * -6 : Math.sin(t / 18) * 2.5;
   const headTilt = pose === 'zombie' ? 9 + Math.sin(t / 9) * 3 : pose === 'think' ? -6 : pose === 'facepalm' ? 8 : 0;
-  const lean = pose === 'run' ? 8 : pose === 'zombie' ? 4 : 0;
+  const lean = pose === 'dance' ? Math.sin(t / 5.2) * 9 : pose === 'run' ? 8 : pose === 'zombie' ? 4 : 0;
   const skinFace = look.skin;
   const mouthOpen = expr === 'sleepy' ? 0 : talk;
 
