@@ -194,3 +194,9 @@
 | 190 | 2026-12-22 | What If a Burning Ship Exploded Near You? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/OZPBwrZ-a00 |
 | 191 | 2026-12-23 | What If 400 People Danced for Weeks? 💃 Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/iWrTtaOCm_4 |
 | 192 | 2026-12-23 | What If Your Town Burned and Nobody Noticed? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/nPjfnHPOhPQ |
+| 193 | 2026-12-22 | Stocking Stuffers Under $5? Ask AI This #shorts | tips: AI (prompting) (part1) | original fiction | https://youtube.com/shorts/6x3JAzwvdvI |
+| 194 | 2026-12-24 | What If a Kid Filmed the Warning? 🍺 Part 7 #shorts | what-if: disaster (real history) (part7) | sources.md | https://youtube.com/shorts/pVZl0pKa0uE |
+| 195 | 2026-12-24 | What If a Bridge Caught Fire in a Flood? 🌊 Part 6 #shorts | what-if: disaster (real history) (part6) | sources.md | https://youtube.com/shorts/-bJRJTJceXo |
+| 196 | 2026-12-24 | What If Your Window Was the Danger? 💥 Part 5 #shorts | what-if: disaster (real history) (part5) | sources.md | https://youtube.com/shorts/3i3WYO_SmyY |
+| 197 | 2026-12-24 | What If You Hid in a River All Night? 🔥 Part 4 #shorts | what-if: disaster (real history) (part4) | sources.md | https://youtube.com/shorts/0atiWmBvCi8 |
+| 198 | 2026-12-24 | What If the Wind Never Came? 🌫️ Part 8 #shorts | what-if: disaster (real history) (part8) | sources.md | https://youtube.com/shorts/I8jRUNp20Bw |
