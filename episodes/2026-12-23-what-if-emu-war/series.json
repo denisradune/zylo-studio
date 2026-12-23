@@ -1,0 +1,2087 @@
+{
+ "title": "What If Your Town Declared War on Birds and Lost?",
+ "rubric": "what-if: disaster (real history)",
+ "mood": "warm",
+ "seed": 9300,
+ "every": 2,
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "owner": "SKY PATROL",
+  "gambler": "FARMER LEWIS"
+ },
+ "finale": {
+  "text": "THE END",
+  "sub": "Follow for a new What if every day"
+ },
+ "parts": [
+  {
+   "title": "The Storm",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "What if your town declared war on birds. And *lost*?",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "panic",
+        "expr": "shocked",
+        "scale": 1.2
+       }
+      ],
+      "fx": [
+       {
+        "type": "emus",
+        "count": 12,
+        "dir": 1,
+        "speed": 11,
+        "scale": 1.0
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Friday night. A storm knocks down the fence at the old emu *farm*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "rain"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Saturday morning. Three hundred emus walk into town. For *breakfast*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "emus",
+        "count": 10,
+        "dir": 1,
+        "speed": 5,
+        "scale": 1.0
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "They eat Mrs. Troy's garden. The school's *pumpkins*. A whole *pizza*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.2,
+        "pose": "point",
+        "expr": "shocked",
+        "scale": 1.1
+       }
+      ],
+      "fx": [
+       {
+        "type": "emus",
+        "count": 6,
+        "dir": -1,
+        "speed": 6,
+        "scale": 1.0
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "kid",
+     "say": "Grandpa! There's a giant *chicken* in our pool!",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "panic",
+        "expr": "grin",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "It's an emu. Almost two meters tall. Runs about as fast as a *car* in town.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.25,
+        "expr": "shocked",
+        "scale": 1.2
+       }
+      ],
+      "fx": [
+       {
+        "type": "emus",
+        "count": 4,
+        "dir": 1,
+        "speed": 14,
+        "scale": 1.0
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Mayor Doyle holds an emergency *meeting*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "This is *our* town. Not theirs. We are going to *war*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Grandpa Ezra starts *laughing*. And can't stop.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "facepalm",
+        "expr": "grin",
+        "scale": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "War? On emus? Australia *tried* that. In 1932. The emus *won*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "grin",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.05,
+       "y": 0.55,
+       "shake": 0.6
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part two.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "1932",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part two. A war on emus. And the emus *won*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "emus",
+        "count": 8,
+        "dir": 1,
+        "speed": 9,
+        "scale": 1.0
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "scientist",
+     "say": "Western Australia, 1932. After World War One, many soldiers became *farmers*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1932: WESTERN AUSTRALIA"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "think",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "They grew wheat. Lots of *wheat*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "forest",
+        "back": true
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Then about twenty thousand emus arrived. And found an all-you-can-eat *buffet*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "shocked",
+        "scale": 0.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "emus",
+        "count": 14,
+        "dir": -1,
+        "speed": 7,
+        "scale": 1.0
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 0,
+       "to": 20000,
+       "label": "EMUS, 1932"
+      }
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "Twenty *thousand*?",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "shocked",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "They ate the crops. Trampled the fences. Let *rabbits* in.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "sad",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "emus",
+        "count": 6,
+        "dir": 1,
+        "speed": 8,
+        "scale": 1.0
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "So the farmers asked the government for help. They asked for *machine guns*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "FARMERS ASK FOR MACHINE GUNS"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "shocked",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Here, the emus find the *bakery*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "emus",
+        "count": 5,
+        "dir": -1,
+        "speed": 4,
+        "scale": 1.0
+       }
+      ],
+      "sfx": [
+       {
+        "type": "hit"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Then the *Christmas market*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "panic",
+        "expr": "shocked",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "panic",
+        "expr": "shocked",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "shocked",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "panic",
+        "expr": "shocked",
+        "depth": 0.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "emus",
+        "count": 9,
+        "dir": 1,
+        "speed": 10,
+        "scale": 1.0
+       }
+      ],
+      "camera": {
+       "zoom": 1.05,
+       "y": 0.55,
+       "shake": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "That's it. I'm calling in the *professionals*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "phone",
+        "expr": "angry",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part three.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "The Professionals",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part three. The mayor calls the *professionals*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "phone",
+        "expr": "angry",
+        "scale": 1.8
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "scientist",
+     "say": "In 1932, the government sent the *army*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "NOV 1932: THE ARMY ARRIVES"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "think",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Major Meredith. Two soldiers. Two machine guns. Ten thousand *rounds*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "neutral",
+        "scale": 0.9
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "THE ARMY, 1932",
+       "sub": "3 MEN, 2 GUNS, 10,000 ROUNDS",
+       "color": "#FF4A3D"
+      }
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "Against twenty thousand *birds*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "facepalm",
+        "expr": "neutral",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Here, a van pulls up. Sky Patrol. *Drone* experts.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "owner",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "smug",
+        "scale": 1.7
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "SKY PATROL",
+       "sub": "PEST BIRD SOLUTIONS",
+       "color": "#2F7BFF"
+      }
+     }
+    },
+    {
+     "speaker": "owner",
+     "say": "Twelve drones. Loud speakers. Bright lights. Birds *hate* it.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "owner",
+        "x": 0.5,
+        "pose": "cheer",
+        "expr": "grin",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "We'll herd them right back to the farm. By *lunch*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "smug",
+        "scale": 1.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Jay. Historically speaking, this is going to be *hilarious*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "smug",
+        "scale": 1.6
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "The drones lift off. The emus look *up*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "ufo",
+        "x": 300
+       },
+       {
+        "type": "ufo",
+        "x": 780
+       },
+       {
+        "type": "emus",
+        "count": 6,
+        "dir": 1,
+        "speed": 2,
+        "scale": 1.0
+       }
+      ],
+      "sfx": [
+       {
+        "type": "whoosh"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "And then the emus do something nobody *expected*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "ufo",
+        "x": 300
+       },
+       {
+        "type": "ufo",
+        "x": 780
+       },
+       {
+        "type": "emus",
+        "count": 10,
+        "dir": -1,
+        "speed": 14,
+        "scale": 1.0
+       }
+      ],
+      "camera": {
+       "zoom": 1.05,
+       "y": 0.55,
+       "shake": 0.6
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part four.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "Scatter",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part four. The emus do something nobody *expected*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "ufo",
+        "x": 300
+       },
+       {
+        "type": "ufo",
+        "x": 780
+       },
+       {
+        "type": "emus",
+        "count": 10,
+        "dir": -1,
+        "speed": 14,
+        "scale": 1.0
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "narrator",
+     "say": "They *split up*. Every direction. All at once.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "ufo",
+        "x": 300
+       },
+       {
+        "type": "ufo",
+        "x": 780
+       },
+       {
+        "type": "emus",
+        "count": 8,
+        "dir": 1,
+        "speed": 15,
+        "scale": 1.0
+       },
+       {
+        "type": "emus",
+        "count": 8,
+        "dir": -1,
+        "speed": 15,
+        "scale": 1.0
+       }
+      ],
+      "sfx": [
+       {
+        "type": "whoosh"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "That's *exactly* what happened in 1932.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "grin",
+        "scale": 1.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "The army aimed at a big flock. The flock broke into tiny groups. And *ran*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "emus",
+        "count": 6,
+        "dir": 1,
+        "speed": 15,
+        "scale": 1.0
+       },
+       {
+        "type": "emus",
+        "count": 6,
+        "dir": -1,
+        "speed": 15,
+        "scale": 1.0
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Meredith found it took about ten bullets for every *emu*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "shocked",
+        "scale": 0.9
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 0,
+       "to": 10,
+       "label": "ROUNDS PER EMU"
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Some reports say: by November eighth, two and a half thousand rounds. About fifty *birds*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "2,500 ROUNDS. ~50 BIRDS."
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "smug",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "Fifty out of *twenty thousand*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "facepalm",
+        "expr": "grin",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Here, the drones chase one group. The other *forty* walk into the mall.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "idle",
+        "expr": "shocked",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "idle",
+        "expr": "shocked",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "shocked",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "idle",
+        "expr": "shocked",
+        "depth": 0.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "ufo",
+        "x": 300
+       },
+       {
+        "type": "ufo",
+        "x": 780
+       },
+       {
+        "type": "emus",
+        "count": 7,
+        "dir": -1,
+        "speed": 6,
+        "scale": 1.0
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "An emu rides the *escalator*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "emus",
+        "count": 1,
+        "dir": 1,
+        "speed": 3,
+        "scale": 1.3
+       }
+      ],
+      "sfx": [
+       {
+        "type": "ding"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "owner",
+     "say": "Okay. Plan B. The *truck*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "owner",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part five.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "The Truck",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part five. Plan B: the *truck*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "owner",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.8
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "narrator",
+     "say": "A truck. A drone launcher on the back. Full *speed*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "speedLines"
+       },
+       {
+        "type": "emus",
+        "count": 6,
+        "dir": 1,
+        "speed": 16,
+        "scale": 1.0
+       }
+      ],
+      "sfx": [
+       {
+        "type": "whoosh"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "1932 again. The army mounted a gun on a *truck*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1932: A GUN ON A TRUCK"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "grin",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "The ground was so rough nobody could aim. And the truck couldn't *keep up*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "smug",
+        "scale": 0.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "emus",
+        "count": 7,
+        "dir": 1,
+        "speed": 18,
+        "scale": 1.0
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Here, the truck hits a pothole. The drones fly into a *tree*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "camera": {
+       "zoom": 1.05,
+       "y": 0.55,
+       "shake": 0.6
+      },
+      "sfx": [
+       {
+        "type": "hit"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "And once, the army set up an ambush. A thousand emus walking right at *them*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "emus",
+        "count": 14,
+        "dir": -1,
+        "speed": 5,
+        "scale": 1.0
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Perfect shot. And the gun... *jammed*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "facepalm",
+        "expr": "grin",
+        "scale": 1.7
+       }
+      ],
+      "sfx": [
+       {
+        "type": "hit"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Here, Sky Patrol's last drone runs out of battery. Lands on an emu's *back*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "emus",
+        "count": 1,
+        "dir": 1,
+        "speed": 4,
+        "scale": 1.4
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "The emu wears it like a *hat*. And walks away.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.3,
+        "pose": "cheer",
+        "expr": "grin",
+        "scale": 1.1
+       }
+      ],
+      "fx": [
+       {
+        "type": "emus",
+        "count": 1,
+        "dir": -1,
+        "speed": 3,
+        "scale": 1.3
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "And someone is *filming* all of it.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "phone",
+        "expr": "grin",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part six.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "Like Tanks",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part six. Someone is *filming* all of it.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "phone",
+        "expr": "grin",
+        "scale": 1.8
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "narrator",
+     "say": "By Monday, the town is *famous*. For the wrong reason.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "EMUS 1, TOWN 0"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "smug",
+        "scale": 0.9
+       }
+      ],
+      "sfx": [
+       {
+        "type": "ding"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "They're calling it the Great Emu *Defeat*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "phone",
+        "expr": "sad",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Oh, 1932 was worse. Major Meredith praised the *enemy*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "grin",
+        "scale": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "He said emus could face machine guns with the invulnerability of *tanks*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "smug",
+        "scale": 0.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "emus",
+        "count": 5,
+        "dir": 1,
+        "speed": 6,
+        "scale": 1.2
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "MAJOR MEREDITH",
+       "sub": "\"THE INVULNERABILITY OF TANKS\"",
+       "color": "#2F7BFF"
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "And in Parliament, politicians *mocked* the whole thing.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1932: PARLIAMENT LAUGHS"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "grin",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "One joke going around: the emus should get the *medals*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "smug",
+        "scale": 1.6
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "MEDAL FOR BRAVERY",
+       "sub": "THE EMUS",
+       "color": "#FFD400"
+      }
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "Mayor. Maybe it's time to *stop fighting*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "neutral",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "Stop? *Never*. I'm calling Sky Patrol for round *two*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part seven.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "Round Two",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part seven. The mayor wants round *two*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.8
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "scientist",
+     "say": "The army had a round two as well. Later that *month*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "NOV 1932: ROUND TWO"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "think",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "By December tenth, Meredith estimated nearly a thousand emus *down*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "sad",
+        "scale": 0.9
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 0,
+       "to": 986,
+       "label": "EMUS, BY DEC 10"
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Out of about twenty thousand. The wheat was still getting *eaten*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "sad",
+        "scale": 0.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "emus",
+        "count": 12,
+        "dir": -1,
+        "speed": 6,
+        "scale": 1.0
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "friend",
+     "say": "So even when they *won*, they lost.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "sad",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Nia finds the emu farmer. Mr. *Lewis*. Eighty years old. Holding a *bucket*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "gambler",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "sad",
+        "scale": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "gambler",
+     "say": "They're not soldiers. They're *hungry*. And scared of the storm.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "gambler",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "sad",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Milo looks at the bucket. Then at the *emus*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "think",
+        "expr": "neutral",
+        "scale": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "kid",
+     "say": "I have an *idea*. But I need all the *corn* in town.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "grin",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part eight.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "Corn",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Final part. Milo needs all the *corn* in town.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "grin",
+        "scale": 1.8
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "narrator",
+     "say": "Every store. Every pantry. *Corn*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "walk",
+        "expr": "happy",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "walk",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "walk",
+        "expr": "happy",
+        "depth": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "A trail of corn. From the mall. To the *farm*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "emus",
+        "count": 8,
+        "dir": 1,
+        "speed": 3,
+        "scale": 1.0
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "And the emus *follow it*. Single file. Like a *parade*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.2,
+        "pose": "walk",
+        "expr": "grin",
+        "scale": 1.0
+       }
+      ],
+      "fx": [
+       {
+        "type": "emus",
+        "count": 9,
+        "dir": 1,
+        "speed": 3,
+        "scale": 1.0
+       }
+      ],
+      "sfx": [
+       {
+        "type": "powerup"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "By sunset, every emu is home. And the fence is *back up*.",
+     "shot": {
+      "set": {
+       "type": "wasteland",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "gambler",
+        "x": 0.5,
+        "pose": "cheer",
+        "expr": "happy",
+        "scale": 1.6
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Total cost: forty bags of corn. Zero drones. Zero *emus* hurt.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "happy",
+        "scale": 1.6
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "THE FINAL SCORE",
+       "sub": "CORN 1, DRONES 0",
+       "color": "#2FBF71"
+      }
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "Sky Patrol cost twelve thousand dollars.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "facepalm",
+        "expr": "sad",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "And that's the real lesson of 1932. You don't win against nature with *guns*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "happy",
+        "scale": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "The town gives Milo a *medal*. He gives it to an emu.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "cheer",
+        "expr": "grin",
+        "scale": 1.8
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "MEDAL FOR BRAVERY",
+       "sub": "MILO (AND AN EMU)",
+       "color": "#FFD400"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "The emu wears it. *Proudly*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "emus",
+        "count": 1,
+        "dir": 1,
+        "speed": 1,
+        "scale": 1.6
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "My new rule. If the birds are winning, stop fighting. And *fix the fence*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "smug",
+        "scale": 1.7
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "BIT'S NEW RULE",
+       "sub": "LOSING TO BIRDS? FIX THE FENCE.",
+       "color": "#2F7BFF"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow for a new What if every day.",
+     "end": true
+    }
+   ]
+  }
+ ]
+}

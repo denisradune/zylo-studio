@@ -54,6 +54,9 @@ export type FxSpec =
   /** Wildfire: a wall of flames along the ground line (`y`, default FLOOR_Y) of height `h`, sky tinted orange,
    *  flying embers; `whirl` = a spinning fire tornado at x=whirl; `front` 0..1 = how much of the width burns (from the left). */
   | { type: 'wildfire'; y?: number; h?: number; whirl?: number; front?: number; embers?: boolean; back?: boolean }
+  /** A flock of emus running across the ground line: `count` birds, `dir` 1 = to the right, -1 = left,
+   *  `speed` px/frame, `y` ground line, `scale`. */
+  | { type: 'emus'; count?: number; dir?: number; speed?: number; y?: number; scale?: number; back?: boolean }
   | { type: 'smog'; density?: number; thicken?: number; lamps?: [number, number][]; color?: string; back?: boolean };
 
 /** Camera shake offset for a shot that contains an impact (or `shake: true`). */
@@ -552,6 +555,37 @@ export const FxLayer: React.FC<{ fx: FxSpec[]; f: number; fps: number; layer?: '
               {(e.embers ?? true) && Array.from({ length: 26 }).map((_, k) => {
                 const t = ((f * (1.2 + rnd(k) * 1.5) + k * 37) % 300) / 300;
                 return <circle key={`em${k}`} cx={(rnd(k + 9) * W + Math.sin(f / 10 + k) * 40 + t * 200) % W} cy={gy - t * gy * 0.9} r={4 + rnd(k + 1) * 5} fill={k % 3 ? '#FFB020' : '#FF4A1A'} opacity={1 - t} />;
+              })}
+            </g>
+          );
+        }
+        case 'emus': {
+          const n = e.count ?? 9;
+          const dir = e.dir ?? 1;
+          const sp = e.speed ?? 9;
+          const gy = e.y ?? FLOOR_Y;
+          const sc = e.scale ?? 1;
+          const span = W + 600;
+          return (
+            <g key={i}>
+              {Array.from({ length: n }).map((_, k) => {
+                const s2 = sc * (0.75 + rnd(k + 4) * 0.5);
+                const base = rnd(k + 21) * span;
+                const x = ((base + f * sp * (0.8 + rnd(k) * 0.5)) % span) - 300;
+                const xx = dir > 0 ? x : W - x;
+                const yy = gy - rnd(k + 7) * 120 * sc;
+                const step = Math.sin(f / 2 + k * 1.7);
+                return (
+                  <g key={k} transform={`translate(${xx} ${yy}) scale(${s2 * dir} ${s2})`}>
+                    <line x1={-12} y1={-70} x2={-12 - step * 26} y2={0} stroke="#3A3A3A" strokeWidth={9} strokeLinecap="round" />
+                    <line x1={14} y1={-70} x2={14 + step * 26} y2={0} stroke="#3A3A3A" strokeWidth={9} strokeLinecap="round" />
+                    <ellipse cx={0} cy={-110} rx={70} ry={52} fill="#5B4A3A" stroke={INK} strokeWidth={6} />
+                    <path d={`M 40 -130 Q 62 -${190 + step * 6} 58 -230`} stroke="#6E8CA0" strokeWidth={16} fill="none" strokeLinecap="round" />
+                    <ellipse cx={66} cy={-236} rx={20} ry={15} fill="#6E8CA0" stroke={INK} strokeWidth={5} />
+                    <path d="M 84 -236 L 104 -232 L 84 -228 Z" fill="#2A2A2A" />
+                    <circle cx={70} cy={-240} r={4} fill={INK} />
+                  </g>
+                );
               })}
             </g>
           );
