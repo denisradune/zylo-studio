@@ -1,0 +1,299 @@
+{
+ "mood": "warm",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "owner": "SKY PATROL",
+  "gambler": "FARMER LEWIS"
+ },
+ "title": "What If Your Town Declared War on Birds and Lost? (Part 2)",
+ "seed": 9302,
+ "partLabel": "PART 2/8",
+ "end": {
+  "text": "PART 3",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part two. A war on emus. And the emus *won*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "emus",
+      "count": 8,
+      "dir": 1,
+      "speed": 9,
+      "scale": 1.0
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "scientist",
+   "say": "Western Australia, 1932. After World War One, many soldiers became *farmers*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "1932: WESTERN AUSTRALIA"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "think",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "They grew wheat. Lots of *wheat*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "forest",
+      "back": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Then about twenty thousand emus arrived. And found an all-you-can-eat *buffet*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "shocked",
+      "scale": 0.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "emus",
+      "count": 14,
+      "dir": -1,
+      "speed": 7,
+      "scale": 1.0
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 0,
+     "to": 20000,
+     "label": "EMUS, 1932"
+    }
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "Twenty *thousand*?",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "shrug",
+      "expr": "shocked",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "They ate the crops. Trampled the fences. Let *rabbits* in.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "shrug",
+      "expr": "sad",
+      "scale": 1.6
+     }
+    ],
+    "fx": [
+     {
+      "type": "emus",
+      "count": 6,
+      "dir": 1,
+      "speed": 8,
+      "scale": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "So the farmers asked the government for help. They asked for *machine guns*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "FARMERS ASK FOR MACHINE GUNS"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "shocked",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Here, the emus find the *bakery*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "emus",
+      "count": 5,
+      "dir": -1,
+      "speed": 4,
+      "scale": 1.0
+     }
+    ],
+    "sfx": [
+     {
+      "type": "hit"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Then the *Christmas market*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.15,
+      "pose": "panic",
+      "expr": "shocked",
+      "depth": 0.5
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "panic",
+      "expr": "shocked",
+      "depth": 0.6
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "idle",
+      "expr": "shocked",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "panic",
+      "expr": "shocked",
+      "depth": 0.5
+     }
+    ],
+    "fx": [
+     {
+      "type": "emus",
+      "count": 9,
+      "dir": 1,
+      "speed": 10,
+      "scale": 1.0
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "boss",
+   "say": "That's it. I'm calling in the *professionals*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "phone",
+      "expr": "angry",
+      "scale": 1.8
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part three.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}

@@ -1,0 +1,292 @@
+{
+ "mood": "warm",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "owner": "SKY PATROL",
+  "gambler": "FARMER LEWIS"
+ },
+ "title": "What If Your Town Declared War on Birds and Lost? (Part 3)",
+ "seed": 9303,
+ "partLabel": "PART 3/8",
+ "end": {
+  "text": "PART 4",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part three. The mayor calls the *professionals*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "phone",
+      "expr": "angry",
+      "scale": 1.8
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "scientist",
+   "say": "In 1932, the government sent the *army*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "NOV 1932: THE ARMY ARRIVES"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "think",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Major Meredith. Two soldiers. Two machine guns. Ten thousand *rounds*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "neutral",
+      "scale": 0.9
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "THE ARMY, 1932",
+     "sub": "3 MEN, 2 GUNS, 10,000 ROUNDS",
+     "color": "#FF4A3D"
+    }
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "Against twenty thousand *birds*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "facepalm",
+      "expr": "neutral",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Here, a van pulls up. Sky Patrol. *Drone* experts.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "owner",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "smug",
+      "scale": 1.7
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "SKY PATROL",
+     "sub": "PEST BIRD SOLUTIONS",
+     "color": "#2F7BFF"
+    }
+   }
+  },
+  {
+   "speaker": "owner",
+   "say": "Twelve drones. Loud speakers. Bright lights. Birds *hate* it.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "owner",
+      "x": 0.5,
+      "pose": "cheer",
+      "expr": "grin",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "boss",
+   "say": "We'll herd them right back to the farm. By *lunch*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "smug",
+      "scale": 1.8
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Jay. Historically speaking, this is going to be *hilarious*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "smug",
+      "scale": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The drones lift off. The emus look *up*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "drone",
+      "x": 260,
+      "y": 380
+     },
+     {
+      "type": "drone",
+      "x": 800,
+      "y": 300,
+      "scale": 0.8
+     },
+     {
+      "type": "drone",
+      "x": 540,
+      "y": 520,
+      "scale": 0.9
+     },
+     {
+      "type": "emus",
+      "count": 6,
+      "dir": 1,
+      "speed": 2,
+      "scale": 1.0
+     }
+    ],
+    "sfx": [
+     {
+      "type": "whoosh"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "And then the emus do something nobody *expected*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "drone",
+      "x": 260,
+      "y": 380
+     },
+     {
+      "type": "drone",
+      "x": 800,
+      "y": 300,
+      "scale": 0.8
+     },
+     {
+      "type": "drone",
+      "x": 540,
+      "y": 520,
+      "scale": 0.9
+     },
+     {
+      "type": "emus",
+      "count": 10,
+      "dir": -1,
+      "speed": 14,
+      "scale": 1.0
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part four.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}

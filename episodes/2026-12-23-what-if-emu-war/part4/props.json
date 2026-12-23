@@ -761,12 +761,21 @@
    "cast": [],
    "fx": [
     {
-     "type": "ufo",
-     "x": 300
+     "type": "drone",
+     "x": 260,
+     "y": 380
     },
     {
-     "type": "ufo",
-     "x": 780
+     "type": "drone",
+     "x": 800,
+     "y": 300,
+     "scale": 0.8
+    },
+    {
+     "type": "drone",
+     "x": 540,
+     "y": 520,
+     "scale": 0.9
     },
     {
      "type": "emus",
@@ -788,12 +797,21 @@
    "cast": [],
    "fx": [
     {
-     "type": "ufo",
-     "x": 300
+     "type": "drone",
+     "x": 260,
+     "y": 380
     },
     {
-     "type": "ufo",
-     "x": 780
+     "type": "drone",
+     "x": 800,
+     "y": 300,
+     "scale": 0.8
+    },
+    {
+     "type": "drone",
+     "x": 540,
+     "y": 520,
+     "scale": 0.9
     },
     {
      "type": "emus",
@@ -823,12 +841,21 @@
    "cast": [],
    "fx": [
     {
-     "type": "ufo",
-     "x": 300
+     "type": "drone",
+     "x": 260,
+     "y": 380
     },
     {
-     "type": "ufo",
-     "x": 780
+     "type": "drone",
+     "x": 800,
+     "y": 300,
+     "scale": 0.8
+    },
+    {
+     "type": "drone",
+     "x": 540,
+     "y": 520,
+     "scale": 0.9
     },
     {
      "type": "emus",
@@ -862,12 +889,21 @@
    "cast": [],
    "fx": [
     {
-     "type": "ufo",
-     "x": 300
+     "type": "drone",
+     "x": 260,
+     "y": 380
     },
     {
-     "type": "ufo",
-     "x": 780
+     "type": "drone",
+     "x": 800,
+     "y": 300,
+     "scale": 0.8
+    },
+    {
+     "type": "drone",
+     "x": 540,
+     "y": 520,
+     "scale": 0.9
     },
     {
      "type": "emus",
@@ -944,7 +980,7 @@
   },
   {
    "set": {
-    "type": "wasteland",
+    "type": "sky",
     "time": "day"
    },
    "cast": [],
@@ -970,7 +1006,7 @@
   },
   {
    "set": {
-    "type": "wasteland",
+    "type": "sky",
     "time": "day"
    },
    "cast": [],
@@ -1004,7 +1040,7 @@
   },
   {
    "set": {
-    "type": "wasteland",
+    "type": "sky",
     "time": "day"
    },
    "cast": [
@@ -1128,12 +1164,21 @@
    ],
    "fx": [
     {
-     "type": "ufo",
-     "x": 300
+     "type": "drone",
+     "x": 260,
+     "y": 380
     },
     {
-     "type": "ufo",
-     "x": 780
+     "type": "drone",
+     "x": 800,
+     "y": 300,
+     "scale": 0.8
+    },
+    {
+     "type": "drone",
+     "x": 540,
+     "y": 520,
+     "scale": 0.9
     },
     {
      "type": "emus",
@@ -1188,12 +1233,21 @@
    ],
    "fx": [
     {
-     "type": "ufo",
-     "x": 300
+     "type": "drone",
+     "x": 260,
+     "y": 380
     },
     {
-     "type": "ufo",
-     "x": 780
+     "type": "drone",
+     "x": 800,
+     "y": 300,
+     "scale": 0.8
+    },
+    {
+     "type": "drone",
+     "x": 540,
+     "y": 520,
+     "scale": 0.9
     },
     {
      "type": "emus",
@@ -1217,17 +1271,25 @@
   },
   {
    "set": {
-    "type": "room",
+    "type": "street",
     "time": "day"
    },
-   "cast": [],
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.8,
+     "pose": "point",
+     "expr": "grin",
+     "scale": 1.0
+    }
+   ],
    "fx": [
     {
      "type": "emus",
-     "count": 1,
+     "count": 3,
      "dir": 1,
      "speed": 3,
-     "scale": 1.3
+     "scale": 1.2
     }
    ],
    "sfx": [

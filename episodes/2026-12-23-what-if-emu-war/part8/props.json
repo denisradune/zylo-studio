@@ -1,0 +1,1381 @@
+{
+ "voiceover": "audio/voiceover.mp3",
+ "voiceoverSeconds": 45.605,
+ "tailSeconds": 0.8,
+ "words": [
+  {
+   "text": "Final",
+   "startMs": 121,
+   "endMs": 551,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "part.",
+   "startMs": 551,
+   "endMs": 1039,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "Milo",
+   "startMs": 1361,
+   "endMs": 1751,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "needs",
+   "startMs": 1751,
+   "endMs": 2121,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "all",
+   "startMs": 2121,
+   "endMs": 2321,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 2321,
+   "endMs": 2401,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "corn",
+   "startMs": 2401,
+   "endMs": 2621,
+   "line": 0,
+   "emph": true
+  },
+  {
+   "text": "in",
+   "startMs": 2621,
+   "endMs": 2731,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "town.",
+   "startMs": 2731,
+   "endMs": 3153,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "Every",
+   "startMs": 3432,
+   "endMs": 3742,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "store.",
+   "startMs": 3742,
+   "endMs": 4221,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "Every",
+   "startMs": 4544,
+   "endMs": 4844,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "pantry.",
+   "startMs": 4844,
+   "endMs": 5440,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "Corn.",
+   "startMs": 5720,
+   "endMs": 6253,
+   "line": 1,
+   "emph": true
+  },
+  {
+   "text": "A",
+   "startMs": 6556,
+   "endMs": 6646,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "trail",
+   "startMs": 6646,
+   "endMs": 6936,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "of",
+   "startMs": 6936,
+   "endMs": 7066,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "corn.",
+   "startMs": 7066,
+   "endMs": 7559,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "From",
+   "startMs": 7860,
+   "endMs": 8060,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 8060,
+   "endMs": 8150,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "mall.",
+   "startMs": 8150,
+   "endMs": 8585,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "To",
+   "startMs": 8865,
+   "endMs": 9025,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 9025,
+   "endMs": 9175,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "farm.",
+   "startMs": 9175,
+   "endMs": 9655,
+   "line": 2,
+   "emph": true
+  },
+  {
+   "text": "And",
+   "startMs": 9979,
+   "endMs": 10099,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 10099,
+   "endMs": 10209,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "emus",
+   "startMs": 10209,
+   "endMs": 10659,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "follow",
+   "startMs": 10659,
+   "endMs": 11019,
+   "line": 3,
+   "emph": true
+  },
+  {
+   "text": "it.",
+   "startMs": 11019,
+   "endMs": 11259,
+   "line": 3,
+   "emph": true
+  },
+  {
+   "text": "Single",
+   "startMs": 11579,
+   "endMs": 11899,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "file.",
+   "startMs": 11899,
+   "endMs": 12389,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "Like",
+   "startMs": 12691,
+   "endMs": 12871,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 12871,
+   "endMs": 12971,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "parade.",
+   "startMs": 12971,
+   "endMs": 13587,
+   "line": 3,
+   "emph": true
+  },
+  {
+   "text": "By",
+   "startMs": 13868,
+   "endMs": 14038,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "sunset,",
+   "startMs": 14038,
+   "endMs": 14658,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "every",
+   "startMs": 14658,
+   "endMs": 15128,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "emu",
+   "startMs": 15128,
+   "endMs": 15358,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "is",
+   "startMs": 15358,
+   "endMs": 15468,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "home.",
+   "startMs": 15468,
+   "endMs": 15831,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "And",
+   "startMs": 16175,
+   "endMs": 16355,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 16355,
+   "endMs": 16425,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "fence",
+   "startMs": 16425,
+   "endMs": 16685,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "is",
+   "startMs": 16685,
+   "endMs": 16865,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "back",
+   "startMs": 16865,
+   "endMs": 17105,
+   "line": 4,
+   "emph": true
+  },
+  {
+   "text": "up.",
+   "startMs": 17105,
+   "endMs": 17412,
+   "line": 4,
+   "emph": true
+  },
+  {
+   "text": "Total",
+   "startMs": 17712,
+   "endMs": 18092,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "cost:",
+   "startMs": 18092,
+   "endMs": 18612,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "forty",
+   "startMs": 18612,
+   "endMs": 18982,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "bags",
+   "startMs": 18982,
+   "endMs": 19252,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "of",
+   "startMs": 19252,
+   "endMs": 19372,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "corn.",
+   "startMs": 19372,
+   "endMs": 19803,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "Zero",
+   "startMs": 20107,
+   "endMs": 20557,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "drones.",
+   "startMs": 20557,
+   "endMs": 21237,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "Zero",
+   "startMs": 21539,
+   "endMs": 21989,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "emus",
+   "startMs": 21989,
+   "endMs": 22389,
+   "line": 5,
+   "emph": true
+  },
+  {
+   "text": "hurt.",
+   "startMs": 22389,
+   "endMs": 22904,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "Sky",
+   "startMs": 23207,
+   "endMs": 23597,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "Patrol",
+   "startMs": 23597,
+   "endMs": 24117,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "cost",
+   "startMs": 24117,
+   "endMs": 24567,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "twelve",
+   "startMs": 24567,
+   "endMs": 25037,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "thousand",
+   "startMs": 25037,
+   "endMs": 25507,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "dollars.",
+   "startMs": 25507,
+   "endMs": 26023,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "And",
+   "startMs": 26347,
+   "endMs": 26497,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "that's",
+   "startMs": 26497,
+   "endMs": 26807,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 26807,
+   "endMs": 26967,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "real",
+   "startMs": 26967,
+   "endMs": 27357,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "lesson",
+   "startMs": 27357,
+   "endMs": 28127,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "of",
+   "startMs": 28127,
+   "endMs": 28297,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "1932.",
+   "startMs": 28297,
+   "endMs": 29888,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "You",
+   "startMs": 30272,
+   "endMs": 30392,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "don't",
+   "startMs": 30392,
+   "endMs": 30612,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "win",
+   "startMs": 30612,
+   "endMs": 30782,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "against",
+   "startMs": 30782,
+   "endMs": 31142,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "nature",
+   "startMs": 31142,
+   "endMs": 31702,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "with",
+   "startMs": 31702,
+   "endMs": 31922,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "guns.",
+   "startMs": 31922,
+   "endMs": 32533,
+   "line": 7,
+   "emph": true
+  },
+  {
+   "text": "The",
+   "startMs": 32815,
+   "endMs": 32935,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "town",
+   "startMs": 32935,
+   "endMs": 33425,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "gives",
+   "startMs": 33425,
+   "endMs": 33675,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "Milo",
+   "startMs": 33675,
+   "endMs": 33775,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 33775,
+   "endMs": 34065,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "medal.",
+   "startMs": 34065,
+   "endMs": 34457,
+   "line": 8,
+   "emph": true
+  },
+  {
+   "text": "He",
+   "startMs": 34799,
+   "endMs": 34939,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "gives",
+   "startMs": 34939,
+   "endMs": 35159,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "it",
+   "startMs": 35159,
+   "endMs": 35309,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "to",
+   "startMs": 35309,
+   "endMs": 35489,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "an",
+   "startMs": 35489,
+   "endMs": 35599,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "emu.",
+   "startMs": 35599,
+   "endMs": 36079,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "The",
+   "startMs": 36403,
+   "endMs": 36563,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "emu",
+   "startMs": 36563,
+   "endMs": 36893,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "wears",
+   "startMs": 36893,
+   "endMs": 37183,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "it.",
+   "startMs": 37183,
+   "endMs": 37469,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "Proudly.",
+   "startMs": 37789,
+   "endMs": 38408,
+   "line": 9,
+   "emph": true
+  },
+  {
+   "text": "My",
+   "startMs": 38711,
+   "endMs": 38981,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "new",
+   "startMs": 38981,
+   "endMs": 39171,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "rule.",
+   "startMs": 39171,
+   "endMs": 39713,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "If",
+   "startMs": 40015,
+   "endMs": 40205,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 40205,
+   "endMs": 40305,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "birds",
+   "startMs": 40305,
+   "endMs": 40605,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "are",
+   "startMs": 40605,
+   "endMs": 40705,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "winning,",
+   "startMs": 40705,
+   "endMs": 41045,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "stop",
+   "startMs": 41045,
+   "endMs": 41405,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "fighting.",
+   "startMs": 41405,
+   "endMs": 41977,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "And",
+   "startMs": 42279,
+   "endMs": 42479,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "fix",
+   "startMs": 42479,
+   "endMs": 42769,
+   "line": 10,
+   "emph": true
+  },
+  {
+   "text": "the",
+   "startMs": 42769,
+   "endMs": 42879,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "fence.",
+   "startMs": 42879,
+   "endMs": 43452,
+   "line": 10,
+   "emph": true
+  },
+  {
+   "text": "Follow",
+   "startMs": 43776,
+   "endMs": 44176,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "for",
+   "startMs": 44176,
+   "endMs": 44326,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 44326,
+   "endMs": 44456,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "new",
+   "startMs": 44456,
+   "endMs": 44706,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "What",
+   "startMs": 44706,
+   "endMs": 44806,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "if",
+   "startMs": 44806,
+   "endMs": 44906,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "every",
+   "startMs": 44906,
+   "endMs": 45196,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "day.",
+   "startMs": 45196,
+   "endMs": 45547,
+   "line": 11,
+   "emph": false
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "start": 0.1,
+   "end": 3.212
+  },
+  {
+   "speaker": "narrator",
+   "start": 3.432,
+   "end": 6.315
+  },
+  {
+   "speaker": "narrator",
+   "start": 6.535,
+   "end": 9.716
+  },
+  {
+   "speaker": "narrator",
+   "start": 9.936,
+   "end": 13.648
+  },
+  {
+   "speaker": "narrator",
+   "start": 13.868,
+   "end": 17.471
+  },
+  {
+   "speaker": "bit",
+   "start": 17.691,
+   "end": 22.965
+  },
+  {
+   "speaker": "boss",
+   "start": 23.185,
+   "end": 26.084
+  },
+  {
+   "speaker": "scientist",
+   "start": 26.304,
+   "end": 32.573
+  },
+  {
+   "speaker": "narrator",
+   "start": 32.793,
+   "end": 36.14
+  },
+  {
+   "speaker": "narrator",
+   "start": 36.36,
+   "end": 38.469
+  },
+  {
+   "speaker": "bit",
+   "start": 38.689,
+   "end": 43.513
+  },
+  {
+   "speaker": "narrator",
+   "start": 43.733,
+   "end": 45.605
+  }
+ ],
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "owner": "SKY PATROL",
+  "gambler": "FARMER LEWIS"
+ },
+ "music": "audio/music.mp3",
+ "musicVolume": 0.15,
+ "shots": [
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.5,
+     "pose": "point",
+     "expr": "grin",
+     "scale": 1.8
+    }
+   ],
+   "speaker": "narrator",
+   "start": 0.0,
+   "end": 1.686
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.5,
+     "pose": "point",
+     "expr": "grin",
+     "scale": 1.8,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "narrator",
+   "start": 1.686,
+   "end": 3.372
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.15,
+     "pose": "walk",
+     "expr": "happy",
+     "depth": 0.5
+    },
+    {
+     "id": "friend",
+     "x": 0.38,
+     "pose": "walk",
+     "expr": "happy",
+     "depth": 0.6
+    },
+    {
+     "id": "boss",
+     "x": 0.62,
+     "pose": "idle",
+     "expr": "happy",
+     "depth": 0.6
+    },
+    {
+     "id": "scientist",
+     "x": 0.85,
+     "pose": "walk",
+     "expr": "happy",
+     "depth": 0.5
+    }
+   ],
+   "speaker": "narrator",
+   "start": 3.372,
+   "end": 4.924
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.15,
+     "pose": "walk",
+     "expr": "happy",
+     "depth": 0.5,
+     "enter": "none"
+    },
+    {
+     "id": "friend",
+     "x": 0.38,
+     "pose": "walk",
+     "expr": "happy",
+     "depth": 0.6,
+     "enter": "none"
+    },
+    {
+     "id": "boss",
+     "x": 0.62,
+     "pose": "idle",
+     "expr": "happy",
+     "depth": 0.6,
+     "enter": "none"
+    },
+    {
+     "id": "scientist",
+     "x": 0.85,
+     "pose": "walk",
+     "expr": "happy",
+     "depth": 0.5,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "narrator",
+   "start": 4.924,
+   "end": 6.475
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [],
+   "fx": [
+    {
+     "type": "emus",
+     "count": 8,
+     "dir": 1,
+     "speed": 3,
+     "scale": 1.0
+    }
+   ],
+   "speaker": "narrator",
+   "start": 6.475,
+   "end": 8.175
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [],
+   "fx": [
+    {
+     "type": "emus",
+     "count": 8,
+     "dir": 1,
+     "speed": 3,
+     "scale": 1.0
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "sfx": [],
+   "speaker": "narrator",
+   "start": 8.175,
+   "end": 9.876
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.2,
+     "pose": "walk",
+     "expr": "grin",
+     "scale": 1.0
+    }
+   ],
+   "fx": [
+    {
+     "type": "emus",
+     "count": 9,
+     "dir": 1,
+     "speed": 3,
+     "scale": 1.0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "powerup"
+    }
+   ],
+   "speaker": "narrator",
+   "start": 9.876,
+   "end": 11.842
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.2,
+     "pose": "walk",
+     "expr": "grin",
+     "scale": 1.0,
+     "enter": "none"
+    }
+   ],
+   "fx": [
+    {
+     "type": "emus",
+     "count": 9,
+     "dir": 1,
+     "speed": 3,
+     "scale": 1.0
+    }
+   ],
+   "sfx": [],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "speaker": "narrator",
+   "start": 11.842,
+   "end": 13.808
+  },
+  {
+   "set": {
+    "type": "sky",
+    "time": "dusk"
+   },
+   "cast": [
+    {
+     "id": "gambler",
+     "x": 0.5,
+     "pose": "cheer",
+     "expr": "happy",
+     "scale": 1.6
+    }
+   ],
+   "speaker": "narrator",
+   "start": 13.808,
+   "end": 15.72
+  },
+  {
+   "set": {
+    "type": "sky",
+    "time": "dusk"
+   },
+   "cast": [
+    {
+     "id": "gambler",
+     "x": 0.5,
+     "pose": "cheer",
+     "expr": "happy",
+     "scale": 1.6,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "narrator",
+   "start": 15.72,
+   "end": 17.631
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "happy",
+     "scale": 1.6
+    }
+   ],
+   "ui": {
+    "type": "card",
+    "text": "THE FINAL SCORE",
+    "sub": "CORN 1, DRONES 0",
+    "color": "#2FBF71"
+   },
+   "speaker": "bit",
+   "start": 17.631,
+   "end": 23.125
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0.5,
+     "pose": "facepalm",
+     "expr": "sad",
+     "scale": 1.8
+    }
+   ],
+   "camera": {
+    "zoom": 1.1,
+    "y": 0.6
+   },
+   "speaker": "boss",
+   "start": 23.125,
+   "end": 24.684
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "boss",
+     "x": 0.5,
+     "pose": "facepalm",
+     "expr": "sad",
+     "scale": 1.8,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.43,
+    "y": 0.55,
+    "x": 0.5,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "boss",
+   "start": 24.684,
+   "end": 26.244
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "pose": "point",
+     "expr": "happy",
+     "scale": 1.7
+    }
+   ],
+   "speaker": "scientist",
+   "start": 26.244,
+   "end": 29.488
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "pose": "point",
+     "expr": "happy",
+     "scale": 1.7,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "scientist",
+   "start": 29.488,
+   "end": 32.733
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.5,
+     "pose": "cheer",
+     "expr": "grin",
+     "scale": 1.8
+    }
+   ],
+   "ui": {
+    "type": "card",
+    "text": "MEDAL FOR BRAVERY",
+    "sub": "MILO (AND AN EMU)",
+    "color": "#FFD400"
+   },
+   "speaker": "narrator",
+   "start": 32.733,
+   "end": 36.3
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [],
+   "fx": [
+    {
+     "type": "emus",
+     "count": 1,
+     "dir": 1,
+     "speed": 1,
+     "scale": 1.6
+    }
+   ],
+   "speaker": "narrator",
+   "start": 36.3,
+   "end": 38.629
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "smug",
+     "scale": 1.7
+    }
+   ],
+   "ui": {
+    "type": "card",
+    "text": "BIT'S NEW RULE",
+    "sub": "LOSING TO BIRDS? FIX THE FENCE.",
+    "color": "#2F7BFF"
+   },
+   "speaker": "bit",
+   "start": 38.629,
+   "end": 43.673
+  }
+ ],
+ "endStart": 43.673,
+ "endText": "THE END",
+ "endSub": "Follow for a new What if every day",
+ "partLabel": "PART 8/8"
+}
