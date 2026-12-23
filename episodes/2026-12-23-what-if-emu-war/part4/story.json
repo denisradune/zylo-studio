@@ -1,0 +1,324 @@
+{
+ "mood": "warm",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "owner": "SKY PATROL",
+  "gambler": "FARMER LEWIS"
+ },
+ "title": "What If Your Town Declared War on Birds and Lost? (Part 4)",
+ "seed": 9304,
+ "partLabel": "PART 4/8",
+ "end": {
+  "text": "PART 5",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part four. The emus do something nobody *expected*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "ufo",
+      "x": 300
+     },
+     {
+      "type": "ufo",
+      "x": 780
+     },
+     {
+      "type": "emus",
+      "count": 10,
+      "dir": -1,
+      "speed": 14,
+      "scale": 1.0
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "narrator",
+   "say": "They *split up*. Every direction. All at once.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "ufo",
+      "x": 300
+     },
+     {
+      "type": "ufo",
+      "x": 780
+     },
+     {
+      "type": "emus",
+      "count": 8,
+      "dir": 1,
+      "speed": 15,
+      "scale": 1.0
+     },
+     {
+      "type": "emus",
+      "count": 8,
+      "dir": -1,
+      "speed": 15,
+      "scale": 1.0
+     }
+    ],
+    "sfx": [
+     {
+      "type": "whoosh"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "That's *exactly* what happened in 1932.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "grin",
+      "scale": 1.8
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "The army aimed at a big flock. The flock broke into tiny groups. And *ran*.",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "emus",
+      "count": 6,
+      "dir": 1,
+      "speed": 15,
+      "scale": 1.0
+     },
+     {
+      "type": "emus",
+      "count": 6,
+      "dir": -1,
+      "speed": 15,
+      "scale": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Meredith found it took about ten bullets for every *emu*.",
+   "shot": {
+    "set": {
+     "type": "wasteland",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "shocked",
+      "scale": 0.9
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 0,
+     "to": 10,
+     "label": "ROUNDS PER EMU"
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Some reports say: by November eighth, two and a half thousand rounds. About fifty *birds*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "2,500 ROUNDS. ~50 BIRDS."
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "smug",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "Fifty out of *twenty thousand*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "facepalm",
+      "expr": "grin",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Here, the drones chase one group. The other *forty* walk into the mall.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.15,
+      "pose": "idle",
+      "expr": "shocked",
+      "depth": 0.5
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "idle",
+      "expr": "shocked",
+      "depth": 0.6
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "idle",
+      "expr": "shocked",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "idle",
+      "expr": "shocked",
+      "depth": 0.5
+     }
+    ],
+    "fx": [
+     {
+      "type": "ufo",
+      "x": 300
+     },
+     {
+      "type": "ufo",
+      "x": 780
+     },
+     {
+      "type": "emus",
+      "count": 7,
+      "dir": -1,
+      "speed": 6,
+      "scale": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "An emu rides the *escalator*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "emus",
+      "count": 1,
+      "dir": 1,
+      "speed": 3,
+      "scale": 1.3
+     }
+    ],
+    "sfx": [
+     {
+      "type": "ding"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "owner",
+   "say": "Okay. Plan B. The *truck*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "owner",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "angry",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part five.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}

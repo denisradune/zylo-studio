@@ -57,6 +57,8 @@ export type FxSpec =
   /** A flock of emus running across the ground line: `count` birds, `dir` 1 = to the right, -1 = left,
    *  `speed` px/frame, `y` ground line, `scale`. */
   | { type: 'emus'; count?: number; dir?: number; speed?: number; y?: number; scale?: number; back?: boolean }
+  /** A small quadcopter drone hovering at (x, y), bobbing; `blink` red light. */
+  | { type: 'drone'; x?: number; y?: number; scale?: number; back?: boolean }
   | { type: 'smog'; density?: number; thicken?: number; lamps?: [number, number][]; color?: string; back?: boolean };
 
 /** Camera shake offset for a shot that contains an impact (or `shake: true`). */
@@ -587,6 +589,26 @@ export const FxLayer: React.FC<{ fx: FxSpec[]; f: number; fps: number; layer?: '
                   </g>
                 );
               })}
+            </g>
+          );
+        }
+        case 'drone': {
+          const sc = e.scale ?? 1;
+          const dx = (e.x ?? 540) + Math.sin(f / 11 + (e.x ?? 0)) * 30;
+          const dy = (e.y ?? 420) + Math.sin(f / 7 + (e.x ?? 0)) * 14;
+          const spin = (f * 40) % 360;
+          return (
+            <g key={i} transform={`translate(${dx} ${dy}) scale(${sc})`}>
+              {[-110, 110].map((ox) => (
+                <g key={ox}>
+                  <line x1={0} y1={0} x2={ox} y2={-18} stroke={INK} strokeWidth={10} />
+                  <rect x={ox - 6} y={-40} width={12} height={24} fill={INK} />
+                  <ellipse cx={ox} cy={-42} rx={70 * Math.abs(Math.cos((spin * Math.PI) / 180)) + 10} ry={8} fill="#C9D3DC" stroke={INK} strokeWidth={4} opacity={0.9} />
+                </g>
+              ))}
+              <rect x={-60} y={-24} width={120} height={50} rx={16} fill="#E8ECF0" stroke={INK} strokeWidth={7} />
+              <circle cx={0} cy={36} r={16} fill="#2A2F3A" stroke={INK} strokeWidth={5} />
+              <circle cx={40} cy={-6} r={7} fill={Math.floor(f / 8) % 2 ? '#FF4A3D' : '#5A1E1E'} />
             </g>
           );
         }

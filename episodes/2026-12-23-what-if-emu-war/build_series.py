@@ -43,10 +43,10 @@ def masked(x=.5, scale=1.6, **kw): return c("bossMask", x, pose=kw.pop("pose", "
 
 DARK = [{"type": "vignette", "color": "#000000"}]
 SKYD = {"type": "sky", "time": "day"}
-WILD = {"type": "wasteland", "time": "day"}; WILDK = {"type": "wasteland", "time": "dusk"}
+WILD = {"type": "sky", "time": "day"}; WILDK = {"type": "sky", "time": "dusk"}
 def emus(n=9, d=1, sp=9, s=1.0): return {"type": "emus", "count": n, "dir": d, "speed": sp, "scale": s}
 def mayor(expr="neutral", pose="idle", x=.5, s=1.8): return c("boss", x, pose=pose, expr=expr, scale=s)
-DRONES = [{"type": "ufo", "x": 300}, {"type": "ufo", "x": 780}]
+DRONES = [{"type": "drone", "x": 260, "y": 380}, {"type": "drone", "x": 800, "y": 300, "scale": .8}, {"type": "drone", "x": 540, "y": 520, "scale": .9}]
 
 p1 = [
  L(N, "What if your town declared war on birds. And *lost*?", SD, [mayor("shocked", "panic", .5, 1.2)], fx=[emus(12, 1, 11)], camera=PUSH, sfx=[{"type": "riser"}]),
@@ -99,7 +99,7 @@ p4 = [
  L("bit", "Some reports say: by November eighth, two and a half thousand rounds. About fifty *birds*.", news("2,500 ROUNDS. ~50 BIRDS."), [c("bit", .8, expr="smug", scale=.9)]),
  L("hero", "Fifty out of *twenty thousand*.", RD, [c("hero", .5, pose="facepalm", expr="grin", scale=1.9)], camera=CU),
  L(N, "Here, the drones chase one group. The other *forty* walk into the mall.", SD, town("shocked"), fx=[*DRONES, emus(7, -1, 6)]),
- L(N, "An emu rides the *escalator*.", RD, [], fx=[emus(1, 1, 3, 1.3)], sfx=[{"type": "ding"}]),
+ L(N, "An emu rides the *escalator*. Another one buys *nothing* at the shoe store.", SD, [c("kid", .8, pose="point", expr="grin", scale=1.0)], fx=[emus(3, 1, 3, 1.2)], sfx=[{"type": "ding"}]),
  L("owner", "Okay. Plan B. The *truck*.", SD, [c("owner", .5, pose="point", expr="angry", scale=1.9)], camera=PUSH, sfx=CLIFF),
  end("Follow so you don't miss part five."),
 ]
