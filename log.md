@@ -200,3 +200,8 @@
 | 196 | 2026-12-24 | What If Your Window Was the Danger? 💥 Part 5 #shorts | what-if: disaster (real history) (part5) | sources.md | https://youtube.com/shorts/3i3WYO_SmyY |
 | 197 | 2026-12-24 | What If You Hid in a River All Night? 🔥 Part 4 #shorts | what-if: disaster (real history) (part4) | sources.md | https://youtube.com/shorts/0atiWmBvCi8 |
 | 198 | 2026-12-24 | What If the Wind Never Came? 🌫️ Part 8 #shorts | what-if: disaster (real history) (part8) | sources.md | https://youtube.com/shorts/I8jRUNp20Bw |
+| 199 | 2026-12-23 | What If Your Town Declared War on Birds? 🐦 Part 1 #shorts | what-if: disaster (real history) (part1) | sources.md | https://youtube.com/shorts/TqmlIEMIgyc |
+| 200 | 2026-12-24 | What If Your Town Couldn't Stop Dancing? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/MiSnKzXesVY |
+| 201 | 2026-12-25 | What If the Cure Was More Dancing? 💃 Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/XOe78pp3ezQ |
+| 202 | 2026-12-25 | What If 20,000 Emus Ate Your Farm? 🐦 Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/goNGoUVvTpg |
+| 203 | 2026-12-25 | What If Your Town Declared War on Birds? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/Rqk0Cp2atlo |
