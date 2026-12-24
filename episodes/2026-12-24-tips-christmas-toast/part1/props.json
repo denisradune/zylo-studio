@@ -1,0 +1,1268 @@
+{
+ "voiceover": "audio/voiceover.mp3",
+ "voiceoverSeconds": 44.081,
+ "tailSeconds": 0.8,
+ "words": [
+  {
+   "text": "Bit.",
+   "startMs": 121,
+   "endMs": 569,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "Grandma",
+   "startMs": 871,
+   "endMs": 1281,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "just",
+   "startMs": 1281,
+   "endMs": 1451,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "said:",
+   "startMs": 1451,
+   "endMs": 1751,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "Jay,",
+   "startMs": 1751,
+   "endMs": 2051,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "say",
+   "startMs": 2051,
+   "endMs": 2201,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 2201,
+   "endMs": 2341,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "toast.",
+   "startMs": 2341,
+   "endMs": 2791,
+   "line": 0,
+   "emph": true
+  },
+  {
+   "text": "In",
+   "startMs": 3113,
+   "endMs": 3323,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "ten",
+   "startMs": 3323,
+   "endMs": 3473,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "minutes.",
+   "startMs": 3473,
+   "endMs": 3945,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "And",
+   "startMs": 4248,
+   "endMs": 4448,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 4448,
+   "endMs": 4568,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "AI",
+   "startMs": 4568,
+   "endMs": 5058,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "wrote?",
+   "startMs": 5058,
+   "endMs": 5592,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "Twas",
+   "startMs": 5873,
+   "endMs": 6153,
+   "line": 2,
+   "emph": true
+  },
+  {
+   "text": "the",
+   "startMs": 6153,
+   "endMs": 6243,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "night",
+   "startMs": 6243,
+   "endMs": 6493,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "before",
+   "startMs": 6493,
+   "endMs": 6663,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "Christmas.",
+   "startMs": 6663,
+   "endMs": 7239,
+   "line": 2,
+   "emph": true
+  },
+  {
+   "text": "Forty",
+   "startMs": 7604,
+   "endMs": 7874,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "lines.",
+   "startMs": 7874,
+   "endMs": 8393,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "It",
+   "startMs": 8716,
+   "endMs": 8846,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "rhymes.",
+   "startMs": 8846,
+   "endMs": 9377,
+   "line": 2,
+   "emph": true
+  },
+  {
+   "text": "Nobody",
+   "startMs": 9701,
+   "endMs": 10241,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "wants",
+   "startMs": 10241,
+   "endMs": 10481,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 10481,
+   "endMs": 10571,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "poem.",
+   "startMs": 10571,
+   "endMs": 11109,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "They",
+   "startMs": 11432,
+   "endMs": 11652,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "want",
+   "startMs": 11652,
+   "endMs": 11882,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "to",
+   "startMs": 11882,
+   "endMs": 11972,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "hear",
+   "startMs": 11972,
+   "endMs": 12182,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "their",
+   "startMs": 12182,
+   "endMs": 12322,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "names.",
+   "startMs": 12322,
+   "endMs": 12968,
+   "line": 3,
+   "emph": true
+  },
+  {
+   "text": "Step",
+   "startMs": 13252,
+   "endMs": 13602,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "one.",
+   "startMs": 13602,
+   "endMs": 14084,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "A",
+   "startMs": 14428,
+   "endMs": 14588,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "time",
+   "startMs": 14588,
+   "endMs": 14898,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "limit.",
+   "startMs": 14898,
+   "endMs": 15431,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "Thirty",
+   "startMs": 15793,
+   "endMs": 16183,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "seconds.",
+   "startMs": 16183,
+   "endMs": 16945,
+   "line": 4,
+   "emph": true
+  },
+  {
+   "text": "Step",
+   "startMs": 17227,
+   "endMs": 17587,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "two.",
+   "startMs": 17587,
+   "endMs": 17973,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "Three",
+   "startMs": 18296,
+   "endMs": 18636,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "real",
+   "startMs": 18636,
+   "endMs": 18926,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "moments",
+   "startMs": 18926,
+   "endMs": 19426,
+   "line": 5,
+   "emph": true
+  },
+  {
+   "text": "from",
+   "startMs": 19426,
+   "endMs": 19586,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "this",
+   "startMs": 19586,
+   "endMs": 19776,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "year.",
+   "startMs": 19776,
+   "endMs": 20173,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "Step",
+   "startMs": 20457,
+   "endMs": 20797,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "three.",
+   "startMs": 20797,
+   "endMs": 21268,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "One",
+   "startMs": 21591,
+   "endMs": 21921,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "small",
+   "startMs": 21921,
+   "endMs": 22291,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "joke.",
+   "startMs": 22291,
+   "endMs": 22828,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "No",
+   "startMs": 23151,
+   "endMs": 23451,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "rhymes.",
+   "startMs": 23451,
+   "endMs": 24111,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "And",
+   "startMs": 24433,
+   "endMs": 24593,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 24593,
+   "endMs": 24653,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "line",
+   "startMs": 24653,
+   "endMs": 25103,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "everyone",
+   "startMs": 25103,
+   "endMs": 25643,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "can",
+   "startMs": 25643,
+   "endMs": 25813,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "repeat.",
+   "startMs": 25813,
+   "endMs": 26439,
+   "line": 6,
+   "emph": true
+  },
+  {
+   "text": "All",
+   "startMs": 26701,
+   "endMs": 26961,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "together.",
+   "startMs": 26961,
+   "endMs": 27619,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "And",
+   "startMs": 27921,
+   "endMs": 28071,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "here's",
+   "startMs": 28071,
+   "endMs": 28401,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "how",
+   "startMs": 28401,
+   "endMs": 28581,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "it",
+   "startMs": 28581,
+   "endMs": 28701,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "ends.",
+   "startMs": 28701,
+   "endMs": 29265,
+   "line": 8,
+   "emph": true
+  },
+  {
+   "text": "To",
+   "startMs": 29568,
+   "endMs": 29658,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "this",
+   "startMs": 29658,
+   "endMs": 29838,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "table.",
+   "startMs": 29838,
+   "endMs": 30379,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "Even",
+   "startMs": 30659,
+   "endMs": 30929,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "I",
+   "startMs": 30929,
+   "endMs": 31089,
+   "line": 9,
+   "emph": true
+  },
+  {
+   "text": "would",
+   "startMs": 31089,
+   "endMs": 31149,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "raise",
+   "startMs": 31129,
+   "endMs": 31349,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 31349,
+   "endMs": 31439,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "glass",
+   "startMs": 31439,
+   "endMs": 31769,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "to",
+   "startMs": 31769,
+   "endMs": 31889,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "that.",
+   "startMs": 31889,
+   "endMs": 32259,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "Time",
+   "startMs": 32561,
+   "endMs": 32911,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "limit.",
+   "startMs": 32911,
+   "endMs": 33479,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "Real",
+   "startMs": 33801,
+   "endMs": 34161,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "moments.",
+   "startMs": 34161,
+   "endMs": 34847,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "One",
+   "startMs": 35169,
+   "endMs": 35519,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "joke.",
+   "startMs": 35519,
+   "endMs": 36023,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "A",
+   "startMs": 36367,
+   "endMs": 36487,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "line",
+   "startMs": 36487,
+   "endMs": 36837,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "to",
+   "startMs": 36837,
+   "endMs": 36937,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "repeat.",
+   "startMs": 36937,
+   "endMs": 37625,
+   "line": 10,
+   "emph": true
+  },
+  {
+   "text": "Twelve",
+   "startMs": 37907,
+   "endMs": 38217,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "people",
+   "startMs": 38217,
+   "endMs": 38567,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "said",
+   "startMs": 38567,
+   "endMs": 38757,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "to",
+   "startMs": 38757,
+   "endMs": 38847,
+   "line": 11,
+   "emph": true
+  },
+  {
+   "text": "this",
+   "startMs": 38847,
+   "endMs": 39037,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "table.",
+   "startMs": 39037,
+   "endMs": 39485,
+   "line": 11,
+   "emph": true
+  },
+  {
+   "text": "Grandma",
+   "startMs": 39829,
+   "endMs": 40269,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "cried.",
+   "startMs": 40269,
+   "endMs": 40683,
+   "line": 11,
+   "emph": true
+  },
+  {
+   "text": "In",
+   "startMs": 41027,
+   "endMs": 41117,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 41117,
+   "endMs": 41227,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "good",
+   "startMs": 41227,
+   "endMs": 41457,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "way.",
+   "startMs": 41457,
+   "endMs": 41795,
+   "line": 11,
+   "emph": false
+  },
+  {
+   "text": "Follow",
+   "startMs": 42140,
+   "endMs": 42540,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "for",
+   "startMs": 42540,
+   "endMs": 42700,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "one",
+   "startMs": 42700,
+   "endMs": 42950,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "AI",
+   "startMs": 42950,
+   "endMs": 43330,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "trick",
+   "startMs": 43330,
+   "endMs": 43570,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 43570,
+   "endMs": 43650,
+   "line": 12,
+   "emph": false
+  },
+  {
+   "text": "day.",
+   "startMs": 43650,
+   "endMs": 44039,
+   "line": 12,
+   "emph": false
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "hero",
+   "start": 0.1,
+   "end": 4.007
+  },
+  {
+   "speaker": "bit",
+   "start": 4.227,
+   "end": 5.632
+  },
+  {
+   "speaker": "hero",
+   "start": 5.852,
+   "end": 9.46
+  },
+  {
+   "speaker": "bit",
+   "start": 9.68,
+   "end": 13.011
+  },
+  {
+   "speaker": "bit",
+   "start": 13.231,
+   "end": 16.985
+  },
+  {
+   "speaker": "bit",
+   "start": 17.205,
+   "end": 20.216
+  },
+  {
+   "speaker": "bit",
+   "start": 20.436,
+   "end": 26.46
+  },
+  {
+   "speaker": "bit",
+   "start": 26.68,
+   "end": 27.68
+  },
+  {
+   "speaker": "bit",
+   "start": 27.9,
+   "end": 29.327
+  },
+  {
+   "speaker": "hero",
+   "start": 29.547,
+   "end": 32.32
+  },
+  {
+   "speaker": "bit",
+   "start": 32.54,
+   "end": 37.665
+  },
+  {
+   "speaker": "hero",
+   "start": 37.885,
+   "end": 41.899
+  },
+  {
+   "speaker": "bit",
+   "start": 42.119,
+   "end": 44.081
+  }
+ ],
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT"
+ },
+ "music": "audio/music.mp3",
+ "musicVolume": 0.15,
+ "shots": [
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "panic",
+     "expr": "scared",
+     "scale": 3.4,
+     "lift": -950
+    }
+   ],
+   "sfx": [
+    {
+     "type": "riser"
+    }
+   ],
+   "speaker": "hero",
+   "start": 0.0,
+   "end": 2.084
+  },
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "panic",
+     "expr": "scared",
+     "scale": 3.4,
+     "lift": -950,
+     "enter": "none"
+    }
+   ],
+   "sfx": [],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "speaker": "hero",
+   "start": 2.084,
+   "end": 4.167
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.12,
+     "pose": "sit",
+     "expr": "scared",
+     "scale": 1.45
+    },
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "smug",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "stat",
+    "label": "TIME TO TOAST",
+    "value": 10,
+    "suffix": " MIN",
+    "sub": "12 people listening"
+   },
+   "sfx": [
+    {
+     "type": "tick"
+    }
+   ],
+   "speaker": "bit",
+   "start": 4.167,
+   "end": 5.792
+  },
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "facepalm",
+     "expr": "sad",
+     "scale": 3.4,
+     "lift": -950
+    }
+   ],
+   "speaker": "hero",
+   "start": 5.792,
+   "end": 7.706
+  },
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "facepalm",
+     "expr": "sad",
+     "scale": 3.4,
+     "lift": -950,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "hero",
+   "start": 7.706,
+   "end": 9.62
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "think",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "compare",
+    "bad": "write a christmas toast",
+    "good": "here are 3 real moments"
+   },
+   "sfx": [
+    {
+     "type": "tick"
+    }
+   ],
+   "speaker": "bit",
+   "start": 9.62,
+   "end": 13.171
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "neutral",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "title",
+    "text": "30 SECONDS",
+    "sub": "before the food gets cold"
+   },
+   "sfx": [
+    {
+     "type": "ding"
+    }
+   ],
+   "speaker": "bit",
+   "start": 13.171,
+   "end": 17.145
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "think",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "list",
+    "title": "THIS YEAR",
+    "items": [
+     "Grandma's new apartment",
+     "Cousin's new baby",
+     "We all survived"
+    ]
+   },
+   "sfx": [
+    {
+     "type": "ding"
+    },
+    {
+     "type": "ding",
+     "at": 0.4
+    }
+   ],
+   "speaker": "bit",
+   "start": 17.145,
+   "end": 20.376
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "smug",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "title",
+    "text": "A LINE TO REPEAT",
+    "sub": "so the whole table joins in"
+   },
+   "sfx": [
+    {
+     "type": "ding"
+    }
+   ],
+   "speaker": "bit",
+   "start": 20.376,
+   "end": 26.62
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "happy",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "chat",
+    "from": "hero",
+    "text": "Christmas dinner toast, 30 seconds max, 12 people. Mention: Grandma's first Christmas in her new apartment, my cousin's new baby, and that we all survived the year. Warm, one small joke, no cheesy rhymes. End with a line everyone can repeat."
+   },
+   "sfx": [
+    {
+     "type": "tick"
+    }
+   ],
+   "speaker": "bit",
+   "start": 26.62,
+   "end": 27.84
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "happy",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "chat",
+    "from": "hero",
+    "text": "Show me the last two lines.",
+    "reply": "To Grandma's new place, the newest baby, and all of us still here. To this table!"
+   },
+   "sfx": [
+    {
+     "type": "pop"
+    }
+   ],
+   "speaker": "bit",
+   "start": 27.84,
+   "end": 29.487
+  },
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "point",
+     "expr": "grin",
+     "scale": 3.4,
+     "lift": -950
+    }
+   ],
+   "speaker": "hero",
+   "start": 29.487,
+   "end": 32.48
+  },
+  {
+   "set": {
+    "type": "desk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "happy",
+     "scale": 1.65,
+     "lift": -312
+    }
+   ],
+   "screen": {
+    "kind": "slots",
+    "title": "THE TRICK",
+    "items": [
+     {
+      "icon": "star",
+      "label": "30 SEC"
+     },
+     {
+      "icon": "check",
+      "label": "MOMENTS"
+     },
+     {
+      "icon": "chat",
+      "label": "1 JOKE"
+     },
+     {
+      "icon": "star",
+      "label": "REPEAT"
+     }
+    ]
+   },
+   "speaker": "bit",
+   "start": 32.48,
+   "end": 37.825
+  },
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "cheer",
+     "expr": "grin",
+     "scale": 3.4,
+     "lift": -950
+    }
+   ],
+   "sfx": [
+    {
+     "type": "powerup"
+    }
+   ],
+   "speaker": "hero",
+   "start": 37.825,
+   "end": 39.942
+  },
+  {
+   "set": {
+    "type": "desk",
+    "view": "close"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "cheer",
+     "expr": "grin",
+     "scale": 3.4,
+     "lift": -950,
+     "enter": "none"
+    }
+   ],
+   "sfx": [],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "speaker": "hero",
+   "start": 39.942,
+   "end": 42.059
+  }
+ ],
+ "endStart": 42.059,
+ "endText": "1 AI TRICK A DAY",
+ "endSub": "Follow so you don't miss tomorrow's",
+ "look": "tips"
+}
