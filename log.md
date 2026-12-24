@@ -205,3 +205,8 @@
 | 201 | 2026-12-25 | What If the Cure Was More Dancing? 💃 Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/XOe78pp3ezQ |
 | 202 | 2026-12-25 | What If 20,000 Emus Ate Your Farm? 🐦 Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/goNGoUVvTpg |
 | 203 | 2026-12-25 | What If Your Town Declared War on Birds? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/Rqk0Cp2atlo |
+| 204 | 2026-12-24 | Asked to Give a Christmas Toast? Ask AI This #shorts | tips: AI (prompting) (part1) | original fiction | https://youtube.com/shorts/pVdY0c1JXcU |
+| 205 | 2026-12-26 | What If a Theater Hid a Beer Flood? 🍺 Part 8 #shorts | what-if: disaster (real history) (part8) | sources.md | https://youtube.com/shorts/zpv9a4JDb_s |
+| 206 | 2026-12-26 | What If They Called It an Act of God? 🌊 Part 7 #shorts | what-if: disaster (real history) (part7) | sources.md | https://youtube.com/shorts/HAIZR3eN52I |
+| 207 | 2026-12-26 | What If a Blizzard Came Next? 💥 Part 6 #shorts | what-if: disaster (real history) (part6) | sources.md | https://youtube.com/shorts/Fcx6zmZGRmQ |
+| 208 | 2026-12-26 | What If 40 Miles Burned in 2 Hours? 🔥 Part 5 #shorts | what-if: disaster (real history) (part5) | sources.md | https://youtube.com/shorts/vNLLp9HXch8 |
