@@ -1,0 +1,302 @@
+{
+ "mood": "mystery",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "owner": "RIG 7 DRILLING"
+ },
+ "title": "What If Your Lake Drained Into a Hole in One Afternoon? (Part 3)",
+ "seed": 9403,
+ "partLabel": "PART 3/8",
+ "end": {
+  "text": "PART 4",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part three. The current is pulling Milo *in*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "whirlpool",
+      "back": true,
+      "barges": 1
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "scientist",
+   "say": "In 1980, the fresh water started *dissolving* the salt.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "1980: THE HOLE GETS BIGGER"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "shocked",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Every second, the hole got *wider*. And the whirlpool got *bigger*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "shocked",
+      "scale": 0.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "whirlpool",
+      "back": true,
+      "barges": 2
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "It swallowed the drilling platform. Eleven barges. A *tugboat*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "whirlpool",
+      "back": true,
+      "barges": 6
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 0,
+     "to": 11,
+     "label": "BARGES SWALLOWED"
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "And about sixty-five acres of land. With the *trees* on it.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "shocked",
+      "scale": 0.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "whirlpool",
+      "back": true,
+      "barges": 4
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "SWALLOWED",
+     "sub": "65 ACRES OF LAND",
+     "color": "#FF4A3D"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Here, Rig 7 tips over. And slides into the *spin*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "whirlpool",
+      "back": true,
+      "barges": 3
+     },
+     {
+      "type": "ship",
+      "x": 560,
+      "y": 1150,
+      "scale": 0.7,
+      "label": "RIG 7",
+      "color": "#5A5F6A",
+      "back": true
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "boom"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Jay grabs a rope. Nia grabs the rescue *boat*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.3,
+      "pose": "run",
+      "expr": "angry",
+      "scale": 1.2
+     },
+     {
+      "id": "friend",
+      "x": 0.65,
+      "pose": "run",
+      "expr": "angry",
+      "scale": 1.2
+     }
+    ],
+    "fx": [
+     {
+      "type": "speedLines"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "kid",
+   "say": "Guys? The paddles don't *work* anymore!",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "panic",
+      "expr": "scared",
+      "scale": 1.6
+     }
+    ],
+    "fx": [
+     {
+      "type": "whirlpool",
+      "back": true,
+      "barges": 2
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Jay throws the rope. It *misses*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.3,
+      "pose": "throw",
+      "expr": "angry",
+      "scale": 1.2
+     }
+    ],
+    "fx": [
+     {
+      "type": "whirlpool",
+      "back": true,
+      "barges": 2
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Milo's boat goes round the edge. Faster. And *lower*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "whirlpool",
+      "back": true,
+      "barges": 1,
+      "drain": 0.3
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part four.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}

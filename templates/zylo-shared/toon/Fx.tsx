@@ -623,12 +623,12 @@ export const FxLayer: React.FC<{ fx: FxSpec[]; f: number; fps: number; layer?: '
           return (
             <g key={i}>
               <rect x={0} y={top} width={W} height={H - top} fill={water} stroke={INK} strokeWidth={6} />
-              {Array.from({ length: 6 }).map((_, k) => {
-                const rx = 420 - k * 66;
-                const ry = 80 - k * 11;
-                return <ellipse key={k} cx={wx} cy={top + 120 + k * 22} rx={rx} ry={ry} fill="none" stroke={k % 2 ? '#9CCAE8' : '#2C5F86'} strokeWidth={10 - k} strokeDasharray="60 40" transform={`rotate(0)`} style={{ strokeDashoffset: (rot * (k + 1)) % 1000 }} />;
+              {Array.from({ length: 9 }).map((_, k) => {
+                const rx = 520 - k * 54;
+                const ry = 120 - k * 12;
+                return <ellipse key={k} cx={wx} cy={top + 110 + k * 26} rx={rx} ry={ry} fill={k === 8 ? '#0E2238' : k > 4 ? '#24527A' : 'none'} stroke={k % 2 ? '#CFE6F5' : '#1E4568'} strokeWidth={16 - k} strokeDasharray="70 36" style={{ strokeDashoffset: (rot * (k + 1)) % 1000 }} />;
               })}
-              <ellipse cx={wx} cy={top + 260} rx={70} ry={26} fill="#0E2238" />
+              <ellipse cx={wx} cy={top + 330} rx={80} ry={30} fill="#06121F" />
               {Array.from({ length: e.barges ?? 0 }).map((_, k) => {
                 const a = (rot * (1 + k * 0.2) + k * 70) * Math.PI / 180;
                 const rr = 340 - ((f * 1.2 + k * 60) % 260);

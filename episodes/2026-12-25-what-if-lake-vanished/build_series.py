@@ -85,7 +85,7 @@ p3 = [
  L(N, "Here, Rig 7 tips over. And slides into the *spin*.", SKYD, [], fx=[pool(barges=3), rig(560)], camera=SHAKE, sfx=[{"type": "boom"}]),
  L(N, "Jay grabs a rope. Nia grabs the rescue *boat*.", HD, [c("hero", .3, pose="run", expr="angry", scale=1.2), c("friend", .65, pose="run", expr="angry", scale=1.2)], fx=[{"type": "speedLines"}]),
  L("kid", "Guys? The paddles don't *work* anymore!", SKYD, [c("kid", .5, pose="panic", expr="scared", scale=1.6)], fx=[pool(barges=2)], camera=CU),
- L(N, "Jay throws the rope. It *misses*.", SKYD, [c("hero", .3, pose="throw", expr="angry", scale=1.2)], fx=[pool(barges=2)]),
+ L(N, "Jay throws the rope from the dock. It *misses*.", HD, [c("hero", .4, pose="throw", expr="angry", scale=1.3)]),
  L(N, "Milo's boat goes round the edge. Faster. And *lower*.", SKYD, [], fx=[pool(barges=1, drain=.3)], camera=PUSH, sfx=CLIFF),
  end("Follow so you don't miss part four."),
 ]
