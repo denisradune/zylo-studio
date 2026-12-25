@@ -25,6 +25,9 @@ Audience: English-speaking 16–35, loves "wait, really?" moments. Talk to the o
 - Slots 13:00 / 15:00 / 17:00 / 19:00 Asia/Jerusalem, chosen so parallel series never collide
   (`scripts/publish_series.py schedule`); uploads go out up to 3 days ahead (`publish_series.py upload`).
 - YouTube API default quota ≈ 6 uploads/day; 9 uploads per series every 2 days fits.
+- Output volume (owner 2026-12-25: "Нет зачем?" / "Ок, продолжай как было"): keep a new series every 2 days
+  even with many series running in parallel; don't propose cutting output again unless reach collapses anew.
+  Uploads are capped at 6 per run (channel upload limit ~10 per rolling 24h).
 - Every day starts with `scripts/channel_stats.py` (stats/latest.md): HITs get follow-ups, promised seasons are
   always delivered (sequel within 5 days of the finale), otherwise the best current trend. Details: /zylo-daily.
 - Holiday specials are prepared ahead with `"startOn"` (backlog), e.g. AI Santa (moved up by the owner: Nov 1–16).
