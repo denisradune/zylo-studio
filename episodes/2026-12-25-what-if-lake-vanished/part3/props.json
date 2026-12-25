@@ -1140,23 +1140,16 @@
   },
   {
    "set": {
-    "type": "sky",
+    "type": "harbor",
     "time": "day"
    },
    "cast": [
     {
      "id": "hero",
-     "x": 0.3,
+     "x": 0.4,
      "pose": "throw",
      "expr": "angry",
-     "scale": 1.2
-    }
-   ],
-   "fx": [
-    {
-     "type": "whirlpool",
-     "back": true,
-     "barges": 2
+     "scale": 1.3
     }
    ],
    "speaker": "narrator",

@@ -1,0 +1,281 @@
+{
+ "mood": "mystery",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "owner": "RIG 7 DRILLING"
+ },
+ "title": "What If Your Lake Drained Into a Hole in One Afternoon? (Part 4)",
+ "seed": 9404,
+ "partLabel": "PART 4/8",
+ "end": {
+  "text": "PART 5",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part four. Milo is circling the *drain*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "whirlpool",
+      "back": true,
+      "barges": 1,
+      "drain": 0.3
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "narrator",
+   "say": "Second throw. Milo *catches* it.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "cheer",
+      "expr": "scared",
+      "scale": 1.5
+     }
+    ],
+    "fx": [
+     {
+      "type": "whirlpool",
+      "back": true,
+      "drain": 0.3
+     }
+    ],
+    "sfx": [
+     {
+      "type": "ding"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Jay and Nia pull. Hand over *hand*. Out of the spin.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.3,
+      "pose": "throw",
+      "expr": "angry",
+      "scale": 1.2
+     },
+     {
+      "id": "friend",
+      "x": 0.65,
+      "pose": "throw",
+      "expr": "angry",
+      "scale": 1.2
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Milo's safe. But Jay. The *tour group*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "scared",
+      "scale": 1.6
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Thirteen hundred feet down. Twelve visitors and a guide. Water pouring into the *tunnels*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "panic",
+      "expr": "scared",
+      "scale": 1.4
+     }
+    ],
+    "sfx": [
+     {
+      "type": "alarm"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "In 1980, there were fifty-five people working in that *mine*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "1980: 55 MINERS UNDERGROUND"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "scared",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "The water came roaring in. The lights went *out*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "scared",
+      "scale": 1.7
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "And all fifty-five got out. *Every single one*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "happy",
+      "scale": 1.6
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 0,
+     "to": 55,
+     "label": "MINERS WHO ESCAPED"
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Six of them later got awards. For *heroism*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "happy",
+      "scale": 1.7
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Here, Bit connects to the mine's emergency *speakers*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "angry",
+      "scale": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Tour group. Listen to my voice. Turn *left*. Now *run*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "angry",
+      "scale": 1.8
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part five.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}

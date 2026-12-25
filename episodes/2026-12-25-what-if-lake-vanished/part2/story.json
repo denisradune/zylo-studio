@@ -1,0 +1,281 @@
+{
+ "mood": "mystery",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "owner": "RIG 7 DRILLING"
+ },
+ "title": "What If Your Lake Drained Into a Hole in One Afternoon? (Part 2)",
+ "seed": 9402,
+ "partLabel": "PART 2/8",
+ "end": {
+  "text": "PART 3",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part two. A spinning lake. Just like *Peigneur*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "whirlpool",
+      "back": true,
+      "level": 1200
+     },
+     {
+      "type": "ship",
+      "x": 700,
+      "y": 1150,
+      "scale": 0.7,
+      "label": "RIG 7",
+      "color": "#5A5F6A",
+      "back": true
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "scientist",
+   "say": "Louisiana. November twentieth, 1980. A shallow lake. About ten feet *deep*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "NOV 20, 1980: LAKE PEIGNEUR"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "think",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "An oil rig, working for Texaco, was drilling in the *middle*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "ship",
+      "x": 560,
+      "y": 1150,
+      "scale": 0.7,
+      "label": "RIG 7",
+      "color": "#5A5F6A",
+      "back": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "And under the lake: the Diamond Crystal salt mine. Tunnels. Huge ones.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "shocked",
+      "scale": 1.6
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "UNDER THE LAKE",
+     "sub": "A SALT MINE",
+     "color": "#FF8A3D"
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "The drill got stuck. Then the rig *tilted*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "ship",
+      "x": 560,
+      "y": 1150,
+      "scale": 0.7,
+      "label": "RIG 7",
+      "color": "#5A5F6A",
+      "back": true
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "Because they hit the *mine*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "shocked",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "And lake water started pouring into the *tunnels*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "whirlpool",
+      "back": true,
+      "level": 1180
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Here, the water around Rig 7 starts to *drop*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "whirlpool",
+      "back": true,
+      "level": 1150,
+      "drain": 0.2
+     },
+     {
+      "type": "ship",
+      "x": 680,
+      "y": 1150,
+      "scale": 0.7,
+      "label": "RIG 7",
+      "color": "#5A5F6A",
+      "back": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Milo's paddleboat is *two hundred meters* from the center.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.2,
+      "expr": "scared",
+      "scale": 1.0
+     }
+    ],
+    "fx": [
+     {
+      "type": "whirlpool",
+      "back": true,
+      "level": 1150
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 300,
+     "to": 200,
+     "suffix": " M",
+     "label": "MILO TO THE WHIRLPOOL"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "And the current is pulling him *in*.",
+   "shot": {
+    "set": {
+     "type": "sky",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "whirlpool",
+      "back": true,
+      "level": 1150,
+      "barges": 1
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part three.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}

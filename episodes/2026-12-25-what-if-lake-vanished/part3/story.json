@@ -234,26 +234,19 @@
   },
   {
    "speaker": "narrator",
-   "say": "Jay throws the rope. It *misses*.",
+   "say": "Jay throws the rope from the dock. It *misses*.",
    "shot": {
     "set": {
-     "type": "sky",
+     "type": "harbor",
      "time": "day"
     },
     "cast": [
      {
       "id": "hero",
-      "x": 0.3,
+      "x": 0.4,
       "pose": "throw",
       "expr": "angry",
-      "scale": 1.2
-     }
-    ],
-    "fx": [
-     {
-      "type": "whirlpool",
-      "back": true,
-      "barges": 2
+      "scale": 1.3
      }
     ]
    }
