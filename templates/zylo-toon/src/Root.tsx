@@ -1,6 +1,7 @@
 import React from 'react';
 import { CalculateMetadataFunction, Composition } from 'remotion';
 import { CastSheet } from './CastSheet';
+import { ChannelAvatar, ChannelBanner } from './ChannelArt';
 import { ZyloToon } from './ZyloToon';
 import { ThumbProps, ToonThumb, ToonWide, WidePanel, WideProps } from './Wide';
 import type { StoryProps } from '../../zylo-shared/toon/types';
@@ -61,6 +62,8 @@ export const RemotionRoot: React.FC = () => (
       durationInFrames={1}
       defaultProps={{ text: 'WHAT IF *THIS*', set: { type: 'casino' }, cast: [{ id: 'heroSuit', x: 0.75, pose: 'cheer', expr: 'grin', scale: 1.6 }] } as ThumbProps}
     />
+    <Composition id="ChannelBanner" component={ChannelBanner} width={2560} height={1440} fps={30} durationInFrames={1} />
+    <Composition id="ChannelAvatar" component={ChannelAvatar} width={800} height={800} fps={30} durationInFrames={1} />
     <Composition id="CastSheet" component={CastSheet} width={1800} height={1600} fps={30} durationInFrames={90} />
   </>
 );
