@@ -59,6 +59,9 @@ export type FxSpec =
   | { type: 'emus'; count?: number; dir?: number; speed?: number; y?: number; scale?: number; back?: boolean }
   /** A small quadcopter drone hovering at (x, y), bobbing; `blink` red light. */
   | { type: 'drone'; x?: number; y?: number; scale?: number; back?: boolean }
+  /** A lake (surface at `level`) with a giant whirlpool at x; `barges` boxes circling the funnel; `drain` 0..1 how far
+   *  the lake has emptied (the surface drops toward the floor); `fall` = a waterfall pouring in from the left edge. */
+  | { type: 'whirlpool'; x?: number; level?: number; barges?: number; drain?: number; fall?: boolean; back?: boolean }
   | { type: 'smog'; density?: number; thicken?: number; lamps?: [number, number][]; color?: string; back?: boolean };
 
 /** Camera shake offset for a shot that contains an impact (or `shake: true`). */
@@ -609,6 +612,38 @@ export const FxLayer: React.FC<{ fx: FxSpec[]; f: number; fps: number; layer?: '
               <rect x={-60} y={-24} width={120} height={50} rx={16} fill="#E8ECF0" stroke={INK} strokeWidth={7} />
               <circle cx={0} cy={36} r={16} fill="#2A2F3A" stroke={INK} strokeWidth={5} />
               <circle cx={40} cy={-6} r={7} fill={Math.floor(f / 8) % 2 ? '#FF4A3D' : '#5A1E1E'} />
+            </g>
+          );
+        }
+        case 'whirlpool': {
+          const wx = e.x ?? 540;
+          const top = (e.level ?? 1150) + (e.drain ?? 0) * 320;
+          const water = '#3E7FB0';
+          const rot = f * 4;
+          return (
+            <g key={i}>
+              <rect x={0} y={top} width={W} height={H - top} fill={water} stroke={INK} strokeWidth={6} />
+              {Array.from({ length: 6 }).map((_, k) => {
+                const rx = 420 - k * 66;
+                const ry = 80 - k * 11;
+                return <ellipse key={k} cx={wx} cy={top + 120 + k * 22} rx={rx} ry={ry} fill="none" stroke={k % 2 ? '#9CCAE8' : '#2C5F86'} strokeWidth={10 - k} strokeDasharray="60 40" transform={`rotate(0)`} style={{ strokeDashoffset: (rot * (k + 1)) % 1000 }} />;
+              })}
+              <ellipse cx={wx} cy={top + 260} rx={70} ry={26} fill="#0E2238" />
+              {Array.from({ length: e.barges ?? 0 }).map((_, k) => {
+                const a = (rot * (1 + k * 0.2) + k * 70) * Math.PI / 180;
+                const rr = 340 - ((f * 1.2 + k * 60) % 260);
+                const bx = wx + Math.cos(a) * rr;
+                const by = top + 160 + Math.sin(a) * rr * 0.2;
+                return <rect key={`b${k}`} x={bx - 50} y={by - 22} width={100} height={36} rx={6} fill={k % 2 ? '#B5651D' : '#8A3A2A'} stroke={INK} strokeWidth={5} transform={`rotate(${Math.sin(a) * 20} ${bx} ${by})`} />;
+              })}
+              {e.fall && (
+                <g>
+                  <rect x={0} y={top - 260} width={150} height={260} fill="#6FA8D0" stroke={INK} strokeWidth={6} />
+                  {Array.from({ length: 6 }).map((_, k) => (
+                    <line key={`f${k}`} x1={20 + k * 22} y1={top - 260 + ((f * 9 + k * 40) % 240)} x2={20 + k * 22} y2={top - 220 + ((f * 9 + k * 40) % 240)} stroke="#DCEFFA" strokeWidth={6} />
+                  ))}
+                </g>
+              )}
             </g>
           );
         }
