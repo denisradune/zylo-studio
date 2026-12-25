@@ -210,3 +210,8 @@
 | 206 | 2026-12-26 | What If They Called It an Act of God? 🌊 Part 7 #shorts | what-if: disaster (real history) (part7) | sources.md | https://youtube.com/shorts/HAIZR3eN52I |
 | 207 | 2026-12-26 | What If a Blizzard Came Next? 💥 Part 6 #shorts | what-if: disaster (real history) (part6) | sources.md | https://youtube.com/shorts/Fcx6zmZGRmQ |
 | 208 | 2026-12-26 | What If 40 Miles Burned in 2 Hours? 🔥 Part 5 #shorts | what-if: disaster (real history) (part5) | sources.md | https://youtube.com/shorts/vNLLp9HXch8 |
+| 209 | 2026-12-25 | What If Your Lake Drained in One Afternoon? 🌀 Part 1 #shorts | what-if: disaster (real history) (part1) | sources.md | https://youtube.com/shorts/wYqRVMYTdZg |
+| 210 | 2026-12-26 | What If Your Lake Drained in One Afternoon? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/PDSXYGJKi3M |
+| 211 | 2026-12-27 | What If Dancing Could Kill You? 💃 Part 4 #shorts | what-if: disaster (real history) (part4) | sources.md | https://youtube.com/shorts/71SF4CkNLq0 |
+| 212 | 2026-12-27 | What If the Army Fought Emus? 🐦 Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/8KWLQahLlfE |
+| 213 | 2026-12-27 | What If a Salt Mine Was Under Your Lake? 🌀 Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/6zT_j8Smsns |
