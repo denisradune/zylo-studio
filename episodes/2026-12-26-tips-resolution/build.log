@@ -1,0 +1,5 @@
+
+##### part1 #####
+
+=== tts ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/tts.py --lines-json /home/user/zylo-studio/episodes/2026-12-26-tips-resolution/part1/lines.json --out-dir /home/user/zylo-studio/episodes/2026-12-26-tips-resolution/part1/public/audio
