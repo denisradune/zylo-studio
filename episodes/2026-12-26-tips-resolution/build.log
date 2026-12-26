@@ -3,3 +3,26 @@
 
 === tts ===
 + /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/tts.py --lines-json /home/user/zylo-studio/episodes/2026-12-26-tips-resolution/part1/lines.json --out-dir /home/user/zylo-studio/episodes/2026-12-26-tips-resolution/part1/public/audio
+{"seconds": 45.89, "words": 117, "lines": 13, "wpm": 153}
+
+=== music ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/music.py --mood wonder --seconds 48.889 --seed 8701 --out /home/user/zylo-studio/episodes/2026-12-26-tips-resolution/part1/public/audio/music.mp3
+/home/user/zylo-studio/episodes/2026-12-26-tips-resolution/part1/public/audio/music.mp3
+
+=== props ===
+props: 16 shots, spans [2.2, 2.2, 3.3, 2.2, 2.2, 3.7, 3.7, 3.2, 4.3, 2.5, 1.5, 2.0, 2.0, 5.0, 2.0, 2.0], end card at 43.87s, VO 45.89s
+
+=== render ===
++ npx remotion render zylo-toon/src/index.ts ZyloToon /home/user/zylo-studio/episodes/2026-12-26-tips-resolution/part1/out/short.raw.mp4 --props=/home/user/zylo-studio/episodes/2026-12-26-tips-resolution/part1/props.json --public-dir=/home/user/zylo-studio/episodes/2026-12-26-tips-resolution/part1/public --codec=h264 --crf=18 --audio-bitrate=192k --log=error
++ ffmpeg -loglevel error -y -i /home/user/zylo-studio/episodes/2026-12-26-tips-resolution/part1/out/short.raw.mp4 -c:v copy -af loudnorm=I=-14:TP=-1:LRA=11 -ar 48000 -c:a aac -b:a 192k -movflags +faststart /home/user/zylo-studio/episodes/2026-12-26-tips-resolution/part1/out/short.mp4
+
+=== qc ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/check_render.py /home/user/zylo-studio/episodes/2026-12-26-tips-resolution/part1/out/short.mp4 --props /home/user/zylo-studio/episodes/2026-12-26-tips-resolution/part1/props.json --min 35 --max 90
+[WARN] visual held >3.6s: [2.25, 2.24, 3.27, 2.17, 2.17, 3.74, 3.66, 3.23, 4.3, 2.46, 1.5, 1.99, 1.99, 4.96, 1.98, 1.98]
+[ok] resolution 1080x1920 (want 1080x1920)
+[ok] fps 30
+[ok] duration 46.80s (target 35-90s)
+[ok] ends with VO: video 46.80s vs VO+tail 46.69s
+[ok] loudness -13.9 LUFS (target -14)
+[ok] black gaps: none
+[ok] frames: /home/user/zylo-studio/episodes/2026-12-26-tips-resolution/part1/out/frames/frame_000.8s.jpg, /home/user/zylo-studio/episodes/2026-12-26-tips-resolution/part1/out/frames/frame_023.4s.jpg, /home/user/zylo-studio/episodes/2026-12-26-tips-resolution/part1/out/frames/frame_030.0s.jpg
