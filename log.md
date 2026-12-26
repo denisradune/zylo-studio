@@ -215,3 +215,7 @@
 | 211 | 2026-12-27 | What If Dancing Could Kill You? 💃 Part 4 #shorts | what-if: disaster (real history) (part4) | sources.md | https://youtube.com/shorts/71SF4CkNLq0 |
 | 212 | 2026-12-27 | What If the Army Fought Emus? 🐦 Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/8KWLQahLlfE |
 | 213 | 2026-12-27 | What If a Salt Mine Was Under Your Lake? 🌀 Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/6zT_j8Smsns |
+| 214 | 2026-12-26 | New Year's Resolution That Sticks? Ask AI This #shorts | tips: AI (prompting) (part1) | original fiction | https://youtube.com/shorts/p0j2F7YGl2c |
+| 215 | 2026-12-28 | What If Help Stayed for Five Months? 🌊 Part 8 #shorts | what-if: disaster (real history) (part8) | sources.md | https://youtube.com/shorts/r5Rm396Jd_w |
+| 216 | 2026-12-28 | What If Both Ships Were to Blame? 💥 Part 7 #shorts | what-if: disaster (real history) (part7) | sources.md | https://youtube.com/shorts/AgkjFsGsU9g |
+| 217 | 2026-12-28 | What If Chicago Stole Your Headlines? 🔥 Part 6 #shorts | what-if: disaster (real history) (part6) | sources.md | https://youtube.com/shorts/p6Y39vD35Rw |
