@@ -1,78 +1,95 @@
 {
- "_doc": "Speaker -> Kokoro voice. Owner 2026-12-16: 'not like a robot' -> the most natural Kokoro voices (af_heart A, af_bella A-, bf_emma/af_nicole B-), no robot fx on Bit any more. Old table in git history.",
+ "_doc": "Speaker -> voice. Owner 2026-12-26: 'next video only with these voices' -> Microsoft neural voices via the free Edge read-aloud service ('edge', no key; speed -> rate %, optional pitch). If the service fails, tts.py falls back to the Kokoro 'voice'/'lang'. Series rendered earlier keep their audio. Old tables in git history.",
  "narrator": {
   "voice": "af_heart",
   "lang": "en-us",
-  "speed": 1.0
+  "speed": 1.0,
+  "edge": "en-US-BrianMultilingualNeural"
  },
  "hero": {
   "voice": "am_puck",
   "lang": "en-us",
-  "speed": 1.02
+  "speed": 1.04,
+  "edge": "en-US-AndrewMultilingualNeural"
  },
  "bit": {
   "voice": "bf_emma",
   "lang": "en-gb",
-  "speed": 1.0
+  "speed": 1.06,
+  "edge": "en-US-AvaMultilingualNeural"
  },
  "friend": {
   "voice": "af_bella",
   "lang": "en-us",
-  "speed": 1.0
+  "speed": 1.0,
+  "edge": "en-US-EmmaMultilingualNeural"
  },
  "boss": {
   "voice": "bm_george",
   "lang": "en-gb",
-  "speed": 0.97
+  "speed": 0.97,
+  "edge": "en-US-ChristopherNeural"
  },
  "scientist": {
   "voice": "am_michael",
   "lang": "en-us",
-  "speed": 0.95
+  "speed": 0.95,
+  "edge": "en-US-RogerNeural"
  },
  "kid": {
   "voice": "af_nicole",
   "lang": "en-us",
-  "speed": 1.05
+  "speed": 1.0,
+  "edge": "en-US-AnaNeural"
  },
  "soldier": {
   "voice": "am_fenrir",
   "lang": "en-us",
-  "speed": 1.0
+  "speed": 1.0,
+  "edge": "en-US-SteffanNeural"
  },
  "owner": {
   "voice": "bm_lewis",
   "lang": "en-gb",
-  "speed": 0.95
+  "speed": 0.93,
+  "edge": "en-US-ChristopherNeural"
  },
  "dealer": {
   "voice": "af_sarah",
   "lang": "en-us",
-  "speed": 1.0
+  "speed": 1.0,
+  "edge": "en-US-AriaNeural"
  },
  "gambler": {
   "voice": "am_eric",
   "lang": "en-us",
-  "speed": 1.05
+  "speed": 1.03,
+  "edge": "en-US-EricNeural"
  },
  "santa": {
   "voice": "am_santa",
   "lang": "en-us",
-  "speed": 0.95
+  "speed": 0.93,
+  "edge": "en-US-GuyNeural",
+  "pitch": "-8Hz"
  },
  "elf": {
   "voice": "af_sky",
   "lang": "en-us",
-  "speed": 1.08
+  "speed": 1.08,
+  "edge": "en-US-AnaNeural"
  },
  "zombie": {
   "voice": "am_onyx",
   "lang": "en-us",
-  "speed": 0.85
+  "speed": 0.85,
+  "edge": "en-US-GuyNeural",
+  "pitch": "-20Hz"
  },
  "mom": {
   "voice": "af_sarah",
   "lang": "en-us",
-  "speed": 0.95
+  "speed": 0.97,
+  "edge": "en-US-JennyNeural"
  }
 }

@@ -41,9 +41,10 @@ Audience: English-speaking 16–35, loves "wait, really?" moments. Talk to the o
 - Topic must not repeat anything in `log.md`.
 - No realistic fake people or fake events in visuals. Then "altered/synthetic content" = No.
 - Brand: dark background, yellow accent #FFD400, Anton display type. Voice: `brand/voice.json` only.
-- Voices (owner 2026-12-16: "не как у робота", must stay free): Kokoro's most natural voices in `brand/voices.json`
-  (narrator af_heart), no robot filter on Bit. Series already rendered keep their old voices until they finish;
-  every new series and Short uses the new ones. A free upgrade path, if ever needed: Azure Speech F0 tier (needs an account).
+- Voices (owner 2026-12-26, after an A/B sample: "Следующее видео делай только этими голосами"; must stay free):
+  Microsoft neural voices via the free Edge read-aloud service (`edge` in `brand/voices.json`: narrator Brian, Jay Andrew,
+  Bit Ava; word timings from the service). Every new series and Short uses them. If the service is down, `tts.py`
+  falls back to each speaker's Kokoro voice automatically. Series already rendered keep their audio.
 
 ## Pipeline (all local, no external editor)
 | Stage | Tool |

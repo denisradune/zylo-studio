@@ -17,6 +17,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import sys
 import subprocess
 from pathlib import Path
 
@@ -46,6 +47,13 @@ def speaker_voice(k, speaker: str):
     return style, cfg
 
 
+def fallback_voice(k, speaker: str):
+    """The speaker's Kokoro voice (used when the Edge service is down)."""
+    _, cfg = speaker_voice(k, speaker)
+    cfg = {x: y for x, y in cfg.items() if x not in ('edge', 'pitch')}
+    return k.get_voice_style(cfg['voice']), cfg
+
+
 def robot(y: np.ndarray) -> np.ndarray:
     """Bit's voice tint: light phaser + very short slap echo, same length as the input."""
     import tempfile
@@ -63,6 +71,80 @@ def say(k, style, cfg, text: str, speed: float) -> np.ndarray:
     audio, sr = k.create(text, voice=style, speed=speed, lang=cfg['lang'])
     assert sr == SR
     return audio.astype(np.float32)
+
+
+def _edge_once(text: str, cfg: dict):
+    """One Microsoft neural (Edge read-aloud) request -> (mp3 bytes, [(word, start_s, end_s)])."""
+    import asyncio, ssl
+    import edge_tts
+    import edge_tts.communicate as ec
+    ca = '/root/.ccr/ca-bundle.crt'
+    if Path(ca).exists():
+        ec.SSL_CTX = ssl.create_default_context(cafile=ca)
+    rate = f"{round((cfg.get('speed', 1.0) - 1) * 100):+d}%"
+
+    async def go():
+        com = edge_tts.Communicate(text, cfg['edge'], rate=rate, pitch=cfg.get('pitch', '+0Hz'), boundary='WordBoundary')
+        audio, words = bytearray(), []
+        async for m in com.stream():
+            if m['type'] == 'audio':
+                audio += m['data']
+            elif m['type'] == 'WordBoundary':
+                words.append((m['text'], m['offset'] / 1e7, (m['offset'] + m['duration']) / 1e7))
+        return bytes(audio), words
+    return asyncio.run(go())
+
+
+def edge_say(text: str, cfg: dict):
+    """Edge neural voice with retries -> (float32 audio @SR, word boundaries). Raises after 6 failures."""
+    import tempfile, time
+    err = None
+    for n in range(6):
+        try:
+            mp3, words = _edge_once(text, cfg)
+            if not mp3:
+                raise RuntimeError('no audio')
+            with tempfile.TemporaryDirectory() as d:
+                a, b = Path(d) / 'a.mp3', Path(d) / 'b.wav'
+                a.write_bytes(mp3)
+                subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', str(a), '-ac', '1', '-ar', str(SR), str(b)], check=True)
+                y, _ = sf.read(b, dtype='float32')
+            return y, words
+        except Exception as e:  # service hiccups (close 1006) are common and transient
+            err = e
+            time.sleep(3 * (n + 1))
+    raise RuntimeError(f'edge tts failed: {err}')
+
+
+def _norm(w: str) -> str:
+    return re.sub(r'[^a-z0-9]', '', w.lower())
+
+
+def map_words(toks: list[str], bounds: list, total: float) -> list[tuple[float, float]]:
+    """Our space-split tokens -> times, from the service's word boundaries (greedy text match, else proportional)."""
+    out, j = [], 0
+    for t in toks:
+        want, got, start, end = _norm(t), '', None, None
+        while j < len(bounds) and len(got) < len(want):
+            w, a, b = bounds[j]
+            nw = _norm(w)
+            j += 1
+            if not nw:
+                continue
+            start = a if start is None else start
+            got += nw
+            end = b
+        if start is None:
+            break
+        out.append((start, end))
+    if len(out) == len(toks) and all(b >= a for a, b in out):
+        return out
+    lens = [max(1, len(_norm(t))) for t in toks]
+    tot, acc, res = sum(lens), 0, []
+    for L in lens:
+        res.append((total * acc / tot, total * (acc + L) / tot))
+        acc += L
+    return res
 
 
 def sentences(text: str) -> list[str]:
@@ -174,12 +256,28 @@ def story(k, lines: list[dict], out: Path) -> None:
         for si, s in enumerate(sents):
             toks = s.split(' ')
             clean = ' '.join(x.replace('*', '') for x in toks)
-            audio = say(k, style, cfg, clean, cfg.get('speed', 1.0))
-            _, (a0, a1) = librosa.effects.trim(audio, top_db=40)
-            pad = int(0.04 * SR)
-            audio = audio[max(0, a0 - pad): a1 + pad]
             plain = [x.replace('*', '') for x in toks]
-            for tok, (a, b) in zip(toks, align(k, style, cfg, audio, plain, cfg.get('speed', 1.0))):
+            times = None
+            if cfg.get('edge'):
+                try:
+                    audio, bounds = edge_say(clean, cfg)
+                    _, (a0, a1) = librosa.effects.trim(audio, top_db=40)
+                    pad = int(0.04 * SR)
+                    cut = max(0, a0 - pad)
+                    audio = audio[cut: a1 + pad]
+                    dur = len(audio) / SR
+                    times = [(min(max(0.0, a - cut / SR), dur), min(max(0.0, b - cut / SR), dur))
+                             for a, b in map_words(plain, bounds, dur)]
+                except RuntimeError as e:
+                    print(f'[warn] {e} -> Kokoro fallback for {line["speaker"]}', file=sys.stderr)
+                    style, cfg = fallback_voice(k, line['speaker'])
+            if times is None:
+                audio = say(k, style, cfg, clean, cfg.get('speed', 1.0))
+                _, (a0, a1) = librosa.effects.trim(audio, top_db=40)
+                pad = int(0.04 * SR)
+                audio = audio[max(0, a0 - pad): a1 + pad]
+                times = align(k, style, cfg, audio, plain, cfg.get('speed', 1.0))
+            for tok, (a, b) in zip(toks, times):
                 words.append({'text': tok.replace('*', ''), 'startMs': round((t + a) * 1000), 'endMs': round((t + b) * 1000),
                               'line': li, 'emph': tok.startswith('*') or tok.rstrip('.,!?…').endswith('*')})
             if cfg.get('fx') == 'robot':
