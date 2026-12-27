@@ -1,0 +1,1906 @@
+{
+ "mood": "tension",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "gambler": "GUS"
+ },
+ "title": "What If the Ground Under Your Town Was on Fire?",
+ "seed": 9500,
+ "end": {
+  "text": "THE END",
+  "sub": "Follow for a new What if every day"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "What if the ground under your town was on fire. For *sixty years*?",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "y": 1380,
+      "spread": 1
+     },
+     {
+      "type": "vents",
+      "back": true,
+      "y": 1380,
+      "glow": true,
+      "count": 6
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "whoosh",
+      "at": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Ashvale. Spring cleaning day. The town dump is *overflowing*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.15,
+      "pose": "idle",
+      "expr": "neutral",
+      "depth": 0.5
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "idle",
+      "expr": "neutral",
+      "depth": 0.6
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "idle",
+      "expr": "neutral",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "idle",
+      "expr": "neutral",
+      "depth": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "boss",
+   "say": "Same as every year. Burn it. Done by *lunch*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "happy",
+      "scale": 1.8
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The dump sits in an old pit. Above the old coal *mines*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "y": 1250,
+      "spread": 0
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "UNDER ASHVALE",
+     "sub": "OLD COAL MINES",
+     "color": "#FF8A3D"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Flames. Smoke. Then water. The fire is *out*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "happy",
+      "scale": 1.4
+     }
+    ],
+    "sfx": [
+     {
+      "type": "whoosh"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Two days later. Behind the school, the ground is *smoking*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.45,
+      "pose": "point",
+      "expr": "shocked",
+      "scale": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "count": 3
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "kid",
+   "say": "Jay! The dirt is *warm*. Like a heater!",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "panic",
+      "expr": "grin",
+      "scale": 1.7
+     }
+    ],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "count": 2
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Jay. There's carbon monoxide coming out of that *crack*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "scared",
+      "scale": 1.6
+     }
+    ],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "count": 3,
+      "glow": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Grandpa Ezra kneels. Touches the ground. And goes *pale*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "scared",
+      "scale": 1.6
+     }
+    ],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "count": 3
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "A burned dump. Old coal mines. Smoke from the ground. That's *Centralia*. 1962.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "scared",
+      "scale": 1.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "count": 4
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Centralia, Pennsylvania. May twenty-seventh, 1962.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "MAY 27, 1962: CENTRALIA, PA"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "think",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Five volunteer firefighters burned the town dump. Like they had *before*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "neutral",
+      "scale": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "type": "wildfire",
+      "h": 220,
+      "front": 0.6,
+      "back": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "But the pit had an unsealed opening. Into the abandoned coal *mines*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "shocked",
+      "scale": 0.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "y": 1150,
+      "spread": 0.25,
+      "grow": 3
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "The fire crawled inside. And it found *coal*. Miles of it.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "y": 1000,
+      "spread": 0.45,
+      "grow": 4
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    }
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "So you just dig it *out*. Right?",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "shrug",
+      "expr": "neutral",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "One local man offered to dig it out with a steam shovel. For a hundred and seventy-five *dollars*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "smug",
+      "scale": 1.6
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "THE OFFER",
+     "sub": "$175",
+     "color": "#2FBF71"
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Instead, a bigger dig started. Estimated twenty thousand dollars. It ran out of money by *October*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "OCT 1962: MONEY RUNS OUT"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "sad",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Here, Mayor Doyle orders a *trench*. Today.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "angry",
+      "scale": 1.8
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The diggers hit the coal. And the coal is *glowing red*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "hole": 540,
+      "holeW": 190,
+      "glow": true
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "The second dig cost forty-two thousand dollars. The money ran out in March, *1963*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "MARCH 1963: SECOND DIG STOPS"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "sad",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "A third plan cost two hundred seventy-seven thousand. The state *abandoned* it.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "sad",
+      "scale": 1.6
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 0,
+     "to": 277490,
+     "prefix": "$",
+     "label": "PLAN THREE, 1963"
+    }
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "So they just let it *burn*?",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "facepalm",
+      "expr": "shocked",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "For years, it burned quietly. Under the houses. Under the *roads*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "y": 1000,
+      "spread": 0.7,
+      "grow": 4
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "boss",
+   "say": "It's deep down. It's *fine*. It'll burn itself out.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "shrug",
+      "expr": "happy",
+      "scale": 1.8
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Coal fires can burn for centuries, Mayor. Not *weeks*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "angry",
+      "scale": 1.7
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Here, Bit maps the heat. Every street. Every *house*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "think",
+      "scale": 1.5
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "HEAT MAP",
+     "sub": "ASHVALE, UNDERGROUND",
+     "color": "#FF4A3D"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "A red line. Moving east. *Toward Main Street*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "y": 1000,
+      "spread": 0.95,
+      "grow": 3
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Main Street. Gus's gas station. Open twenty-four *seven*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "gambler",
+      "x": 0.5,
+      "pose": "wave",
+      "expr": "happy",
+      "scale": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "gambler",
+   "say": "Weird thing, Jay. My gas tanks feel... *warm*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "gambler",
+      "x": 0.5,
+      "pose": "shrug",
+      "expr": "neutral",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "That happened in Centralia too. In 1979. The gas station owner was the *mayor*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "1979: THE MAYOR'S GAS STATION"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "shocked",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "He checked his underground tank. The gasoline inside was one hundred seventy-two *degrees*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "shocked",
+      "scale": 1.7
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 60,
+     "to": 172,
+     "suffix": "\u00b0F",
+     "label": "GASOLINE IN THE TANK"
+    }
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "Gasoline. At a hundred seventy-two degrees. Under a *gas station*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "panic",
+      "expr": "scared",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Gus. Shut the pumps. *Now*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "angry",
+      "scale": 1.8
+     }
+    ],
+    "sfx": [
+     {
+      "type": "alarm"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The pumps go dark. The station *empties*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "gambler",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "sad",
+      "scale": 1.4
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "And three streets away, Milo's backyard starts to *steam*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "scared",
+      "scale": 1.4
+     }
+    ],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "count": 5,
+      "glow": true
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Valentine's Day. Milo is out back. Kicking a *ball*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "run",
+      "expr": "grin",
+      "scale": 1.5
+     }
+    ],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "count": 3
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Then the ground under his feet just... *opens*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "panic",
+      "expr": "scared",
+      "scale": 1.4
+     }
+    ],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "hole": 540,
+      "holeW": 200
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "boom"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Centralia, February fourteenth, 1981. A twelve-year-old boy named Todd Domboski fell into a *sinkhole*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "FEB 14, 1981: BOY FALLS IN SINKHOLE"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "scared",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "About four feet wide. A hundred and fifty feet deep. Full of hot, poisonous *gas*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "scared",
+      "scale": 0.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "hole": 540,
+      "holeW": 200,
+      "glow": true
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "THE HOLE",
+     "sub": "150 FEET DEEP",
+     "color": "#FF4A3D"
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Todd grabbed a *tree root*. And held on.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "scared",
+      "scale": 1.7
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "kid",
+   "say": "JAY! I'm holding a root! It's *slipping*!",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "hole": 540,
+      "holeW": 300,
+      "glow": true
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Jay runs. Drops flat on the grass. Reaches *down*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "run",
+      "expr": "angry",
+      "scale": 1.4
+     }
+    ],
+    "fx": [
+     {
+      "type": "speedLines"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "Milo. Look at me. Give me your *hand*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.3,
+      "pose": "point",
+      "expr": "angry",
+      "scale": 1.6
+     }
+    ],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "hole": 780,
+      "holeW": 200,
+      "glow": true
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Milo lets go of the root. And the edge *crumbles*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "hole": 540,
+      "holeW": 240,
+      "glow": true
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Jay's hand closes. On Milo's *sleeve*. He pulls.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "throw",
+      "expr": "angry",
+      "scale": 1.8
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    },
+    "sfx": [
+     {
+      "type": "hit"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Milo rolls out onto the grass. Coughing. *Safe*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.4,
+      "pose": "sit",
+      "expr": "sad",
+      "scale": 1.3
+     },
+     {
+      "id": "hero",
+      "x": 0.7,
+      "pose": "idle",
+      "expr": "happy",
+      "scale": 1.3
+     }
+    ],
+    "sfx": [
+     {
+      "type": "powerup"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Todd was saved too. His fourteen-year-old cousin, Eric Wolfgang, pulled him *out*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "1981: COUSIN PULLS BOY OUT"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "happy",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "After that, America finally *noticed* Centralia.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "think",
+      "scale": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Congress set aside more than forty-two million dollars. To move the town *away*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "neutral",
+      "scale": 1.7
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 0,
+     "to": 42,
+     "prefix": "$",
+     "suffix": "M",
+     "label": "TO MOVE A TOWN"
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Over a thousand people left. Five hundred buildings were *torn down*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "sad",
+      "scale": 0.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "count": 4,
+      "dead": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Here, Ashvale holds a town meeting. One question: *stay or go*?",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.15,
+      "pose": "idle",
+      "expr": "scared",
+      "depth": 0.5
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "idle",
+      "expr": "scared",
+      "depth": 0.6
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "idle",
+      "expr": "scared",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "idle",
+      "expr": "scared",
+      "depth": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "boss",
+   "say": "All in favor of *leaving*?",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "sad",
+      "scale": 1.8
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Every hand goes up. Except *one*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "angry",
+      "scale": 1.8
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "I was born on this street. I'm not leaving because of a *dump fire*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "angry",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Some Centralia residents said that *too*. So the state stepped in.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "think",
+      "scale": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "In 1992, the governor used eminent domain. Every building in town was *condemned*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "1992: THE WHOLE TOWN CONDEMNED"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "shocked",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "The main highway cracked and buckled. It closed in 1993. People covered it in *graffiti*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "shocked",
+      "scale": 0.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "count": 6
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "ROUTE 61",
+     "sub": "THE GRAFFITI HIGHWAY",
+     "color": "#FF8A3D"
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "In 2002, the Post Office took away Centralia's ZIP code. The town *vanished* from the mail.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "sad",
+      "scale": 1.7
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "ZIP CODE 17927",
+     "sub": "DISCONTINUED",
+     "color": "#FF4A3D"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Here, the moving trucks roll. House after *house*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.15,
+      "pose": "walk",
+      "expr": "sad",
+      "depth": 0.5
+     },
+     {
+      "id": "friend",
+      "x": 0.38,
+      "pose": "walk",
+      "expr": "sad",
+      "depth": 0.6
+     },
+     {
+      "id": "boss",
+      "x": 0.62,
+      "pose": "idle",
+      "expr": "sad",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.85,
+      "pose": "walk",
+      "expr": "sad",
+      "depth": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Milo hugs Grandpa Ezra. Then climbs into the *truck*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.35,
+      "pose": "wave",
+      "expr": "sad",
+      "scale": 1.4
+     },
+     {
+      "id": "scientist",
+      "x": 0.65,
+      "pose": "wave",
+      "expr": "sad",
+      "scale": 1.4
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "That night, a letter arrives. Stamped: *ADDRESS DOES NOT EXIST*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "shocked",
+      "scale": 1.6
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "RETURN TO SENDER",
+     "sub": "ADDRESS DOES NOT EXIST",
+     "color": "#FF4A3D"
+    },
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "A man with no address. On a street with no *houses*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "sad",
+      "scale": 1.7
+     }
+    ],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "count": 5,
+      "glow": true,
+      "dead": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "In 2013, the last seven Centralia residents won a deal. They could stay for the rest of their *lives*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "2013: THE LAST 7 MAY STAY"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "happy",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "By 2024, the count was *one* resident.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "neutral",
+      "scale": 1.7
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 1000,
+     "to": 1,
+     "label": "PEOPLE IN CENTRALIA"
+    }
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "And the fire? Please tell me it's *out*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "shrug",
+      "expr": "scared",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Still burning. At this rate, maybe for over two hundred fifty more *years*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "sad",
+      "scale": 0.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "y": 1150,
+      "spread": 1
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "STILL BURNING",
+     "sub": "250+ YEARS TO GO",
+     "color": "#FF4A3D"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Spring. Jay and Milo drive back. With a *mailbox*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.35,
+      "pose": "walk",
+      "expr": "happy",
+      "scale": 1.3
+     },
+     {
+      "id": "kid",
+      "x": 0.6,
+      "pose": "walk",
+      "expr": "grin",
+      "scale": 1.1
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "kid",
+   "say": "Grandpa! Now you've got an address. *Bit's Server*, number one.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "cheer",
+      "expr": "grin",
+      "scale": 1.8
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Bit sorts his mail. Every day. Forever. Or for *two hundred fifty years*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.4,
+      "pose": "wave",
+      "expr": "happy",
+      "scale": 1.4
+     },
+     {
+      "id": "bit",
+      "x": 0.7,
+      "expr": "happy",
+      "scale": 1.0
+     }
+    ],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "count": 3
+     }
+    ],
+    "sfx": [
+     {
+      "type": "powerup"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "My new rule. Never, ever burn trash on top of a *coal mine*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "smug",
+      "scale": 1.7
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "BIT'S NEW RULE",
+     "sub": "DON'T BURN TRASH ON COAL.",
+     "color": "#2F7BFF"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow for a new What if every day.",
+   "end": true
+  }
+ ],
+ "chapters": [
+  {
+   "line": 10,
+   "label": "PART 2",
+   "title": "Centralia"
+  },
+  {
+   "line": 19,
+   "label": "PART 3",
+   "title": "The Red Line"
+  },
+  {
+   "line": 27,
+   "label": "PART 4",
+   "title": "172 Degrees"
+  },
+  {
+   "line": 35,
+   "label": "PART 5",
+   "title": "The Hole"
+  },
+  {
+   "line": 44,
+   "label": "PART 6",
+   "title": "Stay or Go"
+  },
+  {
+   "line": 53,
+   "label": "PART 7",
+   "title": "No Address"
+  },
+  {
+   "line": 61,
+   "label": "PART 8",
+   "title": "Still Burning"
+  }
+ ],
+ "minSeconds": 90,
+ "maxSeconds": 600
+}

@@ -1,0 +1,262 @@
+{
+ "mood": "tension",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "gambler": "GUS"
+ },
+ "title": "What If the Ground Under Your Town Was on Fire? (Part 2)",
+ "seed": 9502,
+ "partLabel": "PART 2/8",
+ "end": {
+  "text": "PART 3",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part two. The ground behind the school is *smoking*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "count": 4
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "scientist",
+   "say": "Centralia, Pennsylvania. May twenty-seventh, 1962.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "MAY 27, 1962: CENTRALIA, PA"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "think",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Five volunteer firefighters burned the town dump. Like they had *before*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "dusk"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "neutral",
+      "scale": 1.3
+     }
+    ],
+    "fx": [
+     {
+      "type": "wildfire",
+      "h": 220,
+      "front": 0.6,
+      "back": true
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "But the pit had an unsealed opening. Into the abandoned coal *mines*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "shocked",
+      "scale": 0.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "y": 1150,
+      "spread": 0.25,
+      "grow": 3
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "The fire crawled inside. And it found *coal*. Miles of it.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "y": 1000,
+      "spread": 0.45,
+      "grow": 4
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    }
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "So you just dig it *out*. Right?",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "shrug",
+      "expr": "neutral",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "One local man offered to dig it out with a steam shovel. For a hundred and seventy-five *dollars*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "smug",
+      "scale": 1.6
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "THE OFFER",
+     "sub": "$175",
+     "color": "#2FBF71"
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Instead, a bigger dig started. Estimated twenty thousand dollars. It ran out of money by *October*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "OCT 1962: MONEY RUNS OUT"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "sad",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Here, Mayor Doyle orders a *trench*. Today.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "angry",
+      "scale": 1.8
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The diggers hit the coal. And the coal is *glowing red*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "hole": 540,
+      "holeW": 190,
+      "glow": true
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part three.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}

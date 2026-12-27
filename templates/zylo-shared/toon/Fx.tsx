@@ -62,6 +62,12 @@ export type FxSpec =
   /** A lake (surface at `level`) with a giant whirlpool at x; `barges` boxes circling the funnel; `drain` 0..1 how far
    *  the lake has emptied (the surface drops toward the floor); `fall` = a waterfall pouring in from the left edge. */
   | { type: 'whirlpool'; x?: number; level?: number; barges?: number; drain?: number; fall?: boolean; back?: boolean }
+  /** Smoking ground: zig-zag cracks along the ground line `y` with steam plumes rising; `glow` = orange light in the
+   *  cracks; `hole` = x of a sinkhole (dark pit with an orange glow and a thick plume); `count` plumes; `dead` = bare grey trees. */
+  | { type: 'vents'; y?: number; count?: number; glow?: boolean; hole?: number; holeW?: number; dead?: boolean; back?: boolean }
+  /** Cut-away of the ground from `y` down: soil layers, coal seams with mine tunnels, and fire creeping along them.
+   *  `spread` 0..1 = how far the fire has crept (from the left), `grow` = seconds to animate spread from 0. */
+  | { type: 'underground'; y?: number; spread?: number; grow?: number; back?: boolean }
   | { type: 'smog'; density?: number; thicken?: number; lamps?: [number, number][]; color?: string; back?: boolean };
 
 /** Camera shake offset for a shot that contains an impact (or `shake: true`). */
@@ -644,6 +650,85 @@ export const FxLayer: React.FC<{ fx: FxSpec[]; f: number; fps: number; layer?: '
                   ))}
                 </g>
               )}
+            </g>
+          );
+        }
+        case 'vents': {
+          const gy = e.y ?? FLOOR_Y;
+          const n = e.count ?? 6;
+          const xs = Array.from({ length: n }).map((_, k) => 90 + (k + 0.5) * ((W - 180) / n) + (rnd(k + 41) - 0.5) * 80);
+          const hx = e.hole;
+          const hw = e.holeW ?? 150;
+          return (
+            <g key={i}>
+              {e.dead && [120, 330, 760, 980].map((tx, k) => (
+                <g key={`t${k}`} stroke="#5E5A55" strokeLinecap="round" fill="none">
+                  <line x1={tx} y1={gy} x2={tx} y2={gy - 360 - k * 30} strokeWidth={22} />
+                  <line x1={tx} y1={gy - 220} x2={tx - 70} y2={gy - 300} strokeWidth={12} />
+                  <line x1={tx} y1={gy - 280} x2={tx + 80} y2={gy - 370} strokeWidth={12} />
+                </g>
+              ))}
+              {xs.map((x, k) => {
+                const pts = Array.from({ length: 6 }).map((_, j) => `${x - 90 + j * 36},${gy + 10 + (j % 2 ? 26 : 4) + rnd(k * 7 + j) * 10}`).join(' ');
+                return (
+                  <g key={`c${k}`}>
+                    <polyline points={pts} fill="none" stroke={INK} strokeWidth={9} strokeLinejoin="round" />
+                    {e.glow && <ellipse cx={x} cy={gy + 20} rx={120} ry={34} fill="#FF6A2A" opacity={0.28 + 0.12 * Math.sin(f / 5 + k)} />}
+                    {e.glow && <polyline points={pts} fill="none" stroke="#FFB03D" strokeWidth={6} opacity={0.7 + 0.3 * Math.sin(f / 5 + k)} />}
+                  </g>
+                );
+              })}
+              {hx !== undefined && (
+                <g>
+                  <ellipse cx={hx} cy={gy + 30} rx={hw} ry={hw * 0.32} fill="#120C0A" stroke={INK} strokeWidth={8} />
+                  <ellipse cx={hx} cy={gy + 36} rx={hw * 0.6} ry={hw * 0.16} fill="#FF6A2A" opacity={0.45 + 0.25 * Math.sin(f / 4)} />
+                </g>
+              )}
+              {[...xs.map((x) => ({ x, big: false })), ...(hx !== undefined ? [{ x: hx, big: true }] : [])].map(({ x, big }, k) =>
+                Array.from({ length: big ? 9 : 5 }).map((_, j) => {
+                  const life = 70;
+                  const ph = ((f + j * (life / (big ? 9 : 5)) + k * 13) % life) / life;
+                  const sz = (big ? 130 : 80) * (0.5 + ph * 1.6);
+                  return (
+                    <circle key={`s${k}-${j}`} cx={x + Math.sin(ph * 6 + k + j) * 30 + ph * 60} cy={gy - ph * (big ? 900 : 620)} r={sz}
+                      fill="#D9D4CC" stroke="#A9A39A" strokeWidth={4} opacity={(1 - ph) * (big ? 0.8 : 0.7)} />
+                  );
+                }),
+              )}
+            </g>
+          );
+        }
+        case 'underground': {
+          const gy = e.y ?? FLOOR_Y - 300;
+          const sp = e.grow ? interpolate(f, [0, e.grow * fps], [0, e.spread ?? 1], clamp) : (e.spread ?? 1);
+          const seams = [gy + 140, gy + 330];
+          return (
+            <g key={i}>
+              <rect x={0} y={gy} width={W} height={H - gy} fill="#6B4A2F" />
+              <rect x={0} y={gy} width={W} height={26} fill="#4E8A3A" stroke={INK} strokeWidth={6} />
+              {Array.from({ length: 22 }).map((_, k) => (
+                <circle key={`p${k}`} cx={rnd(k + 5) * W} cy={gy + 60 + rnd(k + 9) * (H - gy - 80)} r={6 + rnd(k) * 10} fill="#57391F" />
+              ))}
+              {seams.map((sy, k) => (
+                <g key={`s${k}`}>
+                  <rect x={0} y={sy - 50} width={W} height={100} fill="#1E1A1A" />
+                  {Array.from({ length: 5 }).map((_, j) => (
+                    <rect key={j} x={30 + j * 210 + k * 60} y={sy - 34} width={150} height={68} rx={10} fill="#0B0909" stroke="#3A3330" strokeWidth={4} />
+                  ))}
+                  {Array.from({ length: 14 }).map((_, j) => {
+                    const fx_ = 20 + j * 76;
+                    if (fx_ > sp * W) return null;
+                    const fl = 46 + Math.sin(f / 3 + j * 1.7 + k) * 14;
+                    return (
+                      <g key={`f${j}`}>
+                        <path d={`M ${fx_ - 30} ${sy + 34} Q ${fx_} ${sy + 34 - fl * 2} ${fx_ + 30} ${sy + 34} Z`} fill="#FF6A2A" />
+                        <path d={`M ${fx_ - 16} ${sy + 34} Q ${fx_} ${sy + 34 - fl * 1.1} ${fx_ + 16} ${sy + 34} Z`} fill="#FFD400" />
+                      </g>
+                    );
+                  })}
+                </g>
+              ))}
+              <rect x={0} y={gy} width={W} height={H - gy} fill="none" stroke={INK} strokeWidth={6} />
             </g>
           );
         }

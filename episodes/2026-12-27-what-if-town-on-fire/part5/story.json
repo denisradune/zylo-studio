@@ -1,0 +1,297 @@
+{
+ "mood": "tension",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "gambler": "GUS"
+ },
+ "title": "What If the Ground Under Your Town Was on Fire? (Part 5)",
+ "seed": 9505,
+ "partLabel": "PART 5/8",
+ "end": {
+  "text": "PART 6",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part five. Milo's backyard is *steaming*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "night"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "count": 5,
+      "glow": true
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "narrator",
+   "say": "Valentine's Day. Milo is out back. Kicking a *ball*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "run",
+      "expr": "grin",
+      "scale": 1.5
+     }
+    ],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "count": 3
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Then the ground under his feet just... *opens*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "panic",
+      "expr": "scared",
+      "scale": 1.4
+     }
+    ],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "hole": 540,
+      "holeW": 200
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "boom"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Centralia, February fourteenth, 1981. A twelve-year-old boy named Todd Domboski fell into a *sinkhole*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "FEB 14, 1981: BOY FALLS IN SINKHOLE"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "scared",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "About four feet wide. A hundred and fifty feet deep. Full of hot, poisonous *gas*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "scared",
+      "scale": 0.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "hole": 540,
+      "holeW": 200,
+      "glow": true
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "THE HOLE",
+     "sub": "150 FEET DEEP",
+     "color": "#FF4A3D"
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Todd grabbed a *tree root*. And held on.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "scared",
+      "scale": 1.7
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "kid",
+   "say": "JAY! I'm holding a root! It's *slipping*!",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "hole": 540,
+      "holeW": 300,
+      "glow": true
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Jay runs. Drops flat on the grass. Reaches *down*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "run",
+      "expr": "angry",
+      "scale": 1.4
+     }
+    ],
+    "fx": [
+     {
+      "type": "speedLines"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "Milo. Look at me. Give me your *hand*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.3,
+      "pose": "point",
+      "expr": "angry",
+      "scale": 1.6
+     }
+    ],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "hole": 780,
+      "holeW": 200,
+      "glow": true
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Milo lets go of the root. And the edge *crumbles*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "vents",
+      "back": true,
+      "hole": 540,
+      "holeW": 240,
+      "glow": true
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part six.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}

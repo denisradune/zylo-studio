@@ -1,0 +1,1348 @@
+{
+ "voiceover": "audio/voiceover.mp3",
+ "voiceoverSeconds": 46.252,
+ "tailSeconds": 0.8,
+ "words": [
+  {
+   "text": "Final",
+   "startMs": 100,
+   "endMs": 387,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "part.",
+   "startMs": 399,
+   "endMs": 824,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "Grandpa",
+   "startMs": 1166,
+   "endMs": 1591,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "Ezra's",
+   "startMs": 1604,
+   "endMs": 2079,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "address",
+   "startMs": 2091,
+   "endMs": 2654,
+   "line": 0,
+   "emph": false
+  },
+  {
+   "text": "doesn't",
+   "startMs": 2666,
+   "endMs": 2991,
+   "line": 0,
+   "emph": true
+  },
+  {
+   "text": "exist.",
+   "startMs": 3004,
+   "endMs": 3566,
+   "line": 0,
+   "emph": true
+  },
+  {
+   "text": "A",
+   "startMs": 3877,
+   "endMs": 3973,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "man",
+   "startMs": 3986,
+   "endMs": 4262,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "with",
+   "startMs": 4275,
+   "endMs": 4433,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "no",
+   "startMs": 4446,
+   "endMs": 4683,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "address.",
+   "startMs": 4696,
+   "endMs": 5433,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "On",
+   "startMs": 5776,
+   "endMs": 5932,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 5945,
+   "endMs": 6037,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "street",
+   "startMs": 6051,
+   "endMs": 6393,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "with",
+   "startMs": 6406,
+   "endMs": 6551,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "no",
+   "startMs": 6564,
+   "endMs": 6827,
+   "line": 1,
+   "emph": false
+  },
+  {
+   "text": "houses.",
+   "startMs": 6840,
+   "endMs": 7577,
+   "line": 1,
+   "emph": true
+  },
+  {
+   "text": "In",
+   "startMs": 7868,
+   "endMs": 8025,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "2013,",
+   "startMs": 8025,
+   "endMs": 8430,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 8430,
+   "endMs": 8734,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "last",
+   "startMs": 8734,
+   "endMs": 9138,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "seven",
+   "startMs": 9138,
+   "endMs": 9644,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "Centralia",
+   "startMs": 9644,
+   "endMs": 10555,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "residents",
+   "startMs": 10555,
+   "endMs": 11466,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "won",
+   "startMs": 11466,
+   "endMs": 11770,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 11770,
+   "endMs": 11871,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "deal.",
+   "startMs": 11871,
+   "endMs": 12276,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "They",
+   "startMs": 12599,
+   "endMs": 12681,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "could",
+   "startMs": 12693,
+   "endMs": 12811,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "stay",
+   "startMs": 12811,
+   "endMs": 13153,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "for",
+   "startMs": 13165,
+   "endMs": 13282,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 13294,
+   "endMs": 13365,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "rest",
+   "startMs": 13377,
+   "endMs": 13648,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "of",
+   "startMs": 13660,
+   "endMs": 13707,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "their",
+   "startMs": 13707,
+   "endMs": 13837,
+   "line": 2,
+   "emph": false
+  },
+  {
+   "text": "lives.",
+   "startMs": 13849,
+   "endMs": 14391,
+   "line": 2,
+   "emph": true
+  },
+  {
+   "text": "By",
+   "startMs": 14696,
+   "endMs": 14795,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "2024,",
+   "startMs": 14795,
+   "endMs": 15297,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 15297,
+   "endMs": 15674,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "count",
+   "startMs": 15674,
+   "endMs": 16301,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "was",
+   "startMs": 16301,
+   "endMs": 16678,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "one",
+   "startMs": 16678,
+   "endMs": 17054,
+   "line": 3,
+   "emph": true
+  },
+  {
+   "text": "resident.",
+   "startMs": 17054,
+   "endMs": 18059,
+   "line": 3,
+   "emph": false
+  },
+  {
+   "text": "And",
+   "startMs": 18460,
+   "endMs": 18520,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "the",
+   "startMs": 18532,
+   "endMs": 18592,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "fire?",
+   "startMs": 18604,
+   "endMs": 19037,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "Please",
+   "startMs": 19499,
+   "endMs": 19631,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "tell",
+   "startMs": 19631,
+   "endMs": 19763,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "me",
+   "startMs": 19763,
+   "endMs": 19847,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "it's",
+   "startMs": 19859,
+   "endMs": 19992,
+   "line": 4,
+   "emph": false
+  },
+  {
+   "text": "out.",
+   "startMs": 19992,
+   "endMs": 20268,
+   "line": 4,
+   "emph": true
+  },
+  {
+   "text": "Still",
+   "startMs": 20591,
+   "endMs": 20945,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "burning.",
+   "startMs": 20956,
+   "endMs": 21404,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "At",
+   "startMs": 21797,
+   "endMs": 21915,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "this",
+   "startMs": 21915,
+   "endMs": 22092,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "rate,",
+   "startMs": 22092,
+   "endMs": 22351,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "maybe",
+   "startMs": 22776,
+   "endMs": 23024,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "for",
+   "startMs": 23024,
+   "endMs": 23259,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "over",
+   "startMs": 23271,
+   "endMs": 23460,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "two",
+   "startMs": 23472,
+   "endMs": 23684,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "hundred",
+   "startMs": 23696,
+   "endMs": 23955,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "fifty",
+   "startMs": 23967,
+   "endMs": 24238,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "more",
+   "startMs": 24250,
+   "endMs": 24427,
+   "line": 5,
+   "emph": false
+  },
+  {
+   "text": "years.",
+   "startMs": 24439,
+   "endMs": 25005,
+   "line": 5,
+   "emph": true
+  },
+  {
+   "text": "Spring.",
+   "startMs": 25307,
+   "endMs": 25782,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "Jay",
+   "startMs": 26135,
+   "endMs": 26337,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "and",
+   "startMs": 26337,
+   "endMs": 26605,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "Milo",
+   "startMs": 26605,
+   "endMs": 26963,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "drive",
+   "startMs": 26963,
+   "endMs": 27411,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "back.",
+   "startMs": 27411,
+   "endMs": 27769,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "With",
+   "startMs": 28084,
+   "endMs": 28197,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 28209,
+   "endMs": 28259,
+   "line": 6,
+   "emph": false
+  },
+  {
+   "text": "mailbox.",
+   "startMs": 28272,
+   "endMs": 29022,
+   "line": 6,
+   "emph": true
+  },
+  {
+   "text": "Grandpa!",
+   "startMs": 29336,
+   "endMs": 29964,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "Now",
+   "startMs": 30360,
+   "endMs": 30676,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "you've",
+   "startMs": 30688,
+   "endMs": 30926,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "got",
+   "startMs": 30938,
+   "endMs": 31188,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "an",
+   "startMs": 31201,
+   "endMs": 31301,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "address.",
+   "startMs": 31313,
+   "endMs": 31913,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "Bit's",
+   "startMs": 32259,
+   "endMs": 32553,
+   "line": 7,
+   "emph": true
+  },
+  {
+   "text": "Server,",
+   "startMs": 32565,
+   "endMs": 33078,
+   "line": 7,
+   "emph": true
+  },
+  {
+   "text": "number",
+   "startMs": 33340,
+   "endMs": 33753,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "one.",
+   "startMs": 33765,
+   "endMs": 34115,
+   "line": 7,
+   "emph": false
+  },
+  {
+   "text": "Bit",
+   "startMs": 34444,
+   "endMs": 34582,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "sorts",
+   "startMs": 34594,
+   "endMs": 34982,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "his",
+   "startMs": 34994,
+   "endMs": 35194,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "mail.",
+   "startMs": 35207,
+   "endMs": 35669,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "Every",
+   "startMs": 35998,
+   "endMs": 36273,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "day.",
+   "startMs": 36285,
+   "endMs": 36623,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "Forever.",
+   "startMs": 36979,
+   "endMs": 37529,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "Or",
+   "startMs": 37871,
+   "endMs": 38083,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "for",
+   "startMs": 38095,
+   "endMs": 38295,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "two",
+   "startMs": 38308,
+   "endMs": 38470,
+   "line": 8,
+   "emph": true
+  },
+  {
+   "text": "hundred",
+   "startMs": 38483,
+   "endMs": 38795,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "fifty",
+   "startMs": 38808,
+   "endMs": 39145,
+   "line": 8,
+   "emph": false
+  },
+  {
+   "text": "years.",
+   "startMs": 39158,
+   "endMs": 39658,
+   "line": 8,
+   "emph": true
+  },
+  {
+   "text": "My",
+   "startMs": 39976,
+   "endMs": 40094,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "new",
+   "startMs": 40106,
+   "endMs": 40377,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "rule.",
+   "startMs": 40377,
+   "endMs": 40825,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "Never,",
+   "startMs": 41182,
+   "endMs": 41500,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "ever",
+   "startMs": 41583,
+   "endMs": 41807,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "burn",
+   "startMs": 41807,
+   "endMs": 42019,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "trash",
+   "startMs": 42031,
+   "endMs": 42503,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "on",
+   "startMs": 42550,
+   "endMs": 42727,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "top",
+   "startMs": 42739,
+   "endMs": 42998,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "of",
+   "startMs": 43010,
+   "endMs": 43069,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 43069,
+   "endMs": 43128,
+   "line": 9,
+   "emph": false
+  },
+  {
+   "text": "coal",
+   "startMs": 43139,
+   "endMs": 43411,
+   "line": 9,
+   "emph": true
+  },
+  {
+   "text": "mine.",
+   "startMs": 43411,
+   "endMs": 43776,
+   "line": 9,
+   "emph": true
+  },
+  {
+   "text": "Follow",
+   "startMs": 44124,
+   "endMs": 44473,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "for",
+   "startMs": 44486,
+   "endMs": 44686,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "a",
+   "startMs": 44698,
+   "endMs": 44736,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "new",
+   "startMs": 44748,
+   "endMs": 45111,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "What",
+   "startMs": 45123,
+   "endMs": 45298,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "if",
+   "startMs": 45311,
+   "endMs": 45473,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "every",
+   "startMs": 45486,
+   "endMs": 45761,
+   "line": 10,
+   "emph": false
+  },
+  {
+   "text": "day.",
+   "startMs": 45773,
+   "endMs": 46148,
+   "line": 10,
+   "emph": false
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "start": 0.1,
+   "end": 3.657
+  },
+  {
+   "speaker": "scientist",
+   "start": 3.877,
+   "end": 7.648
+  },
+  {
+   "speaker": "bit",
+   "start": 7.868,
+   "end": 14.476
+  },
+  {
+   "speaker": "scientist",
+   "start": 14.696,
+   "end": 18.211
+  },
+  {
+   "speaker": "hero",
+   "start": 18.431,
+   "end": 20.345
+  },
+  {
+   "speaker": "bit",
+   "start": 20.565,
+   "end": 25.083
+  },
+  {
+   "speaker": "narrator",
+   "start": 25.303,
+   "end": 29.116
+  },
+  {
+   "speaker": "kid",
+   "start": 29.336,
+   "end": 34.216
+  },
+  {
+   "speaker": "narrator",
+   "start": 34.436,
+   "end": 39.743
+  },
+  {
+   "speaker": "bit",
+   "start": 39.963,
+   "end": 43.904
+  },
+  {
+   "speaker": "narrator",
+   "start": 44.124,
+   "end": 46.252
+  }
+ ],
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "gambler": "GUS"
+ },
+ "music": "audio/music.mp3",
+ "musicVolume": 0.15,
+ "shots": [
+  {
+   "set": {
+    "type": "room",
+    "time": "night"
+   },
+   "cast": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "pose": "idle",
+     "expr": "shocked",
+     "scale": 1.6
+    }
+   ],
+   "speaker": "narrator",
+   "start": 0.0,
+   "end": 1.908
+  },
+  {
+   "set": {
+    "type": "room",
+    "time": "night"
+   },
+   "cast": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "pose": "idle",
+     "expr": "shocked",
+     "scale": 1.6,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "narrator",
+   "start": 1.908,
+   "end": 3.817
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "night"
+   },
+   "cast": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "pose": "idle",
+     "expr": "sad",
+     "scale": 1.7
+    }
+   ],
+   "fx": [
+    {
+     "type": "vents",
+     "back": true,
+     "count": 5,
+     "glow": true,
+     "dead": true
+    }
+   ],
+   "speaker": "scientist",
+   "start": 3.817,
+   "end": 5.812
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "night"
+   },
+   "cast": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "pose": "idle",
+     "expr": "sad",
+     "scale": 1.7,
+     "enter": "none"
+    }
+   ],
+   "fx": [
+    {
+     "type": "vents",
+     "back": true,
+     "count": 5,
+     "glow": true,
+     "dead": true
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "sfx": [],
+   "speaker": "scientist",
+   "start": 5.812,
+   "end": 7.808
+  },
+  {
+   "set": {
+    "type": "news",
+    "headline": "2013: THE LAST 7 MAY STAY"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.8,
+     "expr": "happy",
+     "scale": 0.9
+    }
+   ],
+   "speaker": "bit",
+   "start": 7.808,
+   "end": 11.222
+  },
+  {
+   "set": {
+    "type": "news",
+    "headline": "2013: THE LAST 7 MAY STAY"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.8,
+     "expr": "happy",
+     "scale": 0.9,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.8,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "bit",
+   "start": 11.222,
+   "end": 14.636
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "scientist",
+     "x": 0.5,
+     "pose": "idle",
+     "expr": "neutral",
+     "scale": 1.7
+    }
+   ],
+   "ui": {
+    "type": "counter",
+    "from": 1000,
+    "to": 1,
+    "label": "PEOPLE IN CENTRALIA"
+   },
+   "speaker": "scientist",
+   "start": 14.636,
+   "end": 18.371
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "pose": "shrug",
+     "expr": "scared",
+     "scale": 1.9
+    }
+   ],
+   "camera": {
+    "zoom": 1.1,
+    "y": 0.6
+   },
+   "speaker": "hero",
+   "start": 18.371,
+   "end": 20.505
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "dusk"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.8,
+     "expr": "sad",
+     "scale": 0.9
+    }
+   ],
+   "fx": [
+    {
+     "type": "underground",
+     "back": true,
+     "y": 1150,
+     "spread": 1
+    }
+   ],
+   "ui": {
+    "type": "card",
+    "text": "STILL BURNING",
+    "sub": "250+ YEARS TO GO",
+    "color": "#FF4A3D"
+   },
+   "speaker": "bit",
+   "start": 20.505,
+   "end": 25.243
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.35,
+     "pose": "walk",
+     "expr": "happy",
+     "scale": 1.3
+    },
+    {
+     "id": "kid",
+     "x": 0.6,
+     "pose": "walk",
+     "expr": "grin",
+     "scale": 1.1
+    }
+   ],
+   "speaker": "narrator",
+   "start": 25.243,
+   "end": 27.26
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "hero",
+     "x": 0.35,
+     "pose": "walk",
+     "expr": "happy",
+     "scale": 1.3,
+     "enter": "none"
+    },
+    {
+     "id": "kid",
+     "x": 0.6,
+     "pose": "walk",
+     "expr": "grin",
+     "scale": 1.1,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "narrator",
+   "start": 27.26,
+   "end": 29.276
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.5,
+     "pose": "cheer",
+     "expr": "grin",
+     "scale": 1.8
+    }
+   ],
+   "camera": {
+    "zoom": 1.1,
+    "y": 0.6
+   },
+   "speaker": "kid",
+   "start": 29.276,
+   "end": 31.826
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "kid",
+     "x": 0.5,
+     "pose": "cheer",
+     "expr": "grin",
+     "scale": 1.8,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "zoom": 1.43,
+    "y": 0.55,
+    "x": 0.5,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "fx": [],
+   "sfx": [],
+   "speaker": "kid",
+   "start": 31.826,
+   "end": 34.376
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "scientist",
+     "x": 0.4,
+     "pose": "wave",
+     "expr": "happy",
+     "scale": 1.4
+    },
+    {
+     "id": "bit",
+     "x": 0.7,
+     "expr": "happy",
+     "scale": 1.0
+    }
+   ],
+   "fx": [
+    {
+     "type": "vents",
+     "back": true,
+     "count": 3
+    }
+   ],
+   "sfx": [
+    {
+     "type": "powerup"
+    }
+   ],
+   "speaker": "narrator",
+   "start": 34.376,
+   "end": 37.139
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "scientist",
+     "x": 0.4,
+     "pose": "wave",
+     "expr": "happy",
+     "scale": 1.4,
+     "enter": "none"
+    },
+    {
+     "id": "bit",
+     "x": 0.7,
+     "expr": "happy",
+     "scale": 1.0,
+     "enter": "none"
+    }
+   ],
+   "fx": [
+    {
+     "type": "vents",
+     "back": true,
+     "count": 3
+    }
+   ],
+   "sfx": [],
+   "camera": {
+    "zoom": 1.3,
+    "x": 0.5,
+    "y": 0.55,
+    "push": 0.04
+   },
+   "transition": "cut",
+   "speaker": "narrator",
+   "start": 37.139,
+   "end": 39.903
+  },
+  {
+   "set": {
+    "type": "street",
+    "time": "day"
+   },
+   "cast": [
+    {
+     "id": "bit",
+     "x": 0.5,
+     "expr": "smug",
+     "scale": 1.7
+    }
+   ],
+   "ui": {
+    "type": "card",
+    "text": "BIT'S NEW RULE",
+    "sub": "DON'T BURN TRASH ON COAL.",
+    "color": "#2F7BFF"
+   },
+   "speaker": "bit",
+   "start": 39.903,
+   "end": 44.064
+  }
+ ],
+ "endStart": 44.064,
+ "endText": "THE END",
+ "endSub": "Follow for a new What if every day",
+ "partLabel": "PART 8/8"
+}

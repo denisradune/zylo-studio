@@ -1,0 +1,70 @@
+
+##### part1 #####
+
+=== props ===
+props: 19 shots, spans [2.3, 2.3, 2.3, 2.3, 1.9, 1.9, 3.9, 2.1, 2.1, 1.9, 1.9, 1.7, 1.7, 1.7, 1.7, 2.1, 2.1, 3.8, 3.8], end card at 43.51s, VO 45.44s
+
+=== render ===
++ npx remotion render zylo-toon/src/index.ts ZyloToon /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/part1/out/short.raw.mp4 --props=/home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/part1/props.json --public-dir=/home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/part1/public --codec=h264 --crf=18 --audio-bitrate=192k --log=error
++ ffmpeg -loglevel error -y -i /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/part1/out/short.raw.mp4 -c:v copy -af loudnorm=I=-14:TP=-1:LRA=11 -ar 48000 -c:a aac -b:a 192k -movflags +faststart /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/part1/out/short.mp4
+
+=== qc ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/check_render.py /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/part1/out/short.mp4 --props /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/part1/props.json --min 35 --max 90
+[WARN] visual held >3.6s: [2.29, 2.29, 2.27, 2.27, 1.88, 1.88, 3.93, 2.07, 2.07, 1.94, 1.94, 1.74, 1.74, 1.7, 1.7, 2.13, 2.13, 3.77, 3.77]
+[ok] resolution 1080x1920 (want 1080x1920)
+[ok] fps 30
+[ok] duration 46.40s (target 35-90s)
+[ok] ends with VO: video 46.40s vs VO+tail 46.24s
+[ok] loudness -14.6 LUFS (target -14)
+[ok] black gaps: none
+[ok] frames: /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/part1/out/frames/frame_000.8s.jpg, /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/part1/out/frames/frame_023.2s.jpg, /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/part1/out/frames/frame_030.0s.jpg
+
+##### part5 #####
+
+=== props ===
+props: 17 shots, spans [1.6, 1.6, 2.1, 2.1, 1.6, 1.6, 4.7, 4.7, 6.2, 2.9, 1.7, 1.7, 2.1, 2.1, 2.7, 1.7, 1.7], end card at 42.76s, VO 44.80s
+
+=== render ===
++ npx remotion render zylo-toon/src/index.ts ZyloToon /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/part5/out/short.raw.mp4 --props=/home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/part5/props.json --public-dir=/home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/part5/public --codec=h264 --crf=18 --audio-bitrate=192k --log=error
++ ffmpeg -loglevel error -y -i /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/part5/out/short.raw.mp4 -c:v copy -af loudnorm=I=-14:TP=-1:LRA=11 -ar 48000 -c:a aac -b:a 192k -movflags +faststart /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/part5/out/short.mp4
+
+=== qc ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/check_render.py /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/part5/out/short.mp4 --props /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/part5/props.json --min 35 --max 90
+[WARN] visual held >3.6s: [1.6, 1.6, 2.11, 2.11, 1.61, 1.61, 4.68, 4.68, 6.21, 2.9, 1.7, 1.7, 2.06, 2.06, 2.69, 1.72, 1.72]
+[ok] resolution 1080x1920 (want 1080x1920)
+[ok] fps 30
+[ok] duration 45.70s (target 35-90s)
+[ok] ends with VO: video 45.70s vs VO+tail 45.60s
+[ok] loudness -13.9 LUFS (target -14)
+[ok] black gaps: none
+[ok] frames: /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/part5/out/frames/frame_000.8s.jpg, /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/part5/out/frames/frame_022.9s.jpg, /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/part5/out/frames/frame_030.0s.jpg
+
+##### full #####
+
+=== props ===
+props: 118 shots, spans [2.3, 2.3, 2.3, 2.3, 1.9, 1.9, 3.9, 2.1, 2.1, 1.9, 1.9, 1.7, 1.7, 1.7, 1.7, 2.1, 2.1, 3.8, 3.8, 2.9, 2.9, 2.4, 2.4, 2.2, 2.2, 2.2, 2.2, 1.8, 5.9, 3.7, 3.7, 1.6, 1.6, 1.9, 1.9, 3.6, 3.6, 4.8, 1.3, 2.6, 2.6, 2.0, 2.0, 2.1, 2.1, 4.0, 1.9, 1.9, 2.3, 2.3, 2.1, 2.1, 3.5, 3.5, 5.9, 2.2, 2.2, 2.8, 2.9, 2.1, 2.1, 2.1, 2.1, 1.6, 1.6, 4.7, 4.7, 6.2, 2.9, 1.7, 1.7, 2.1, 2.1, 2.7, 1.7, 1.7, 1.9, 1.9, 2.0, 2.0, 2.9, 2.9, 1.6, 1.6, 5.3, 2.1, 2.1, 2.5, 2.5, 1.8, 2.8, 2.1, 2.1, 2.2, 2.2, 3.3, 3.3, 6.3, 7.6, 1.7, 1.7, 2.0, 2.0, 5.3, 2.0, 2.0, 3.4, 3.4, 3.7, 2.1, 4.7, 2.0, 2.0, 2.6, 2.5, 2.8, 2.8, 4.2], end card at 313.09s, VO 315.28s
+
+=== render ===
++ npx remotion render zylo-toon/src/index.ts ZyloToon /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/short.raw.mp4 --props=/home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/props.json --public-dir=/home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/public --codec=h264 --crf=18 --audio-bitrate=192k --log=error
++ ffmpeg -loglevel error -y -i /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/short.raw.mp4 -c:v copy -af loudnorm=I=-14:TP=-1:LRA=11 -ar 48000 -c:a aac -b:a 192k -movflags +faststart /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/short.mp4
+
+=== qc ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/check_render.py /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/short.mp4 --props /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/props.json --min 90 --max 600
+[WARN] visual held >3.6s: [2.29, 2.29, 2.27, 2.27, 1.88, 1.88, 3.95, 2.07, 2.07, 1.94, 1.94, 1.74, 1.74, 1.7, 1.7, 2.13, 2.13, 3.77, 3.77, 2.94, 2.95, 2.44, 2.44, 2.18, 2.18, 2.23, 2.23, 1.75, 5.89, 3.71, 3.71, 1.59, 1.59, 1.86, 1.86, 3.64, 3.64, 4.78, 1.28, 2.6, 2.6, 2.03, 2.03, 2.12, 2.12, 3.97, 1.88, 1.88, 2.29, 2.29, 2.12, 2.12, 3.47, 3.47, 5.93, 2.19, 2.19, 2.84, 2.94, 2.07, 2.07, 2.11, 2.11, 1.61, 1.61, 4.68, 4.68, 6.21, 2.9, 1.7, 1.7, 2.06, 2.06, 2.69, 1.72, 1.72, 1.93, 1.93, 2.0, 2.0, 2.94, 2.94, 1.6, 1.6, 5.29, 2.08, 2.08, 2.48, 2.47, 1.75, 2.75, 2.11, 2.11, 2.19, 2.19, 3.33, 3.33, 6.32, 7.55, 1.71, 1.71, 1.97, 1.97, 5.29, 2.0, 2.0, 3.41, 3.41, 3.73, 2.14, 4.74, 2.02, 2.02, 2.55, 2.55, 2.76, 2.76, 4.16]
+[ok] resolution 1080x1920 (want 1080x1920)
+[ok] fps 30
+[ok] duration 316.20s (target 90-600s)
+[ok] ends with VO: video 316.20s vs VO+tail 316.08s
+[ok] loudness -14.0 LUFS (target -14)
+[ok] black gaps: none
+[ok] frames: /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/frames/frame_000.8s.jpg, /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/frames/frame_158.1s.jpg, /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/frames/frame_030.0s.jpg
++ npx remotion still zylo-toon/src/index.ts ToonThumb /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/thumb.png --props=/home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/thumb.json --log=error
++ npx remotion still zylo-toon/src/index.ts WidePanel /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/wide-panel-0.png --props=/home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/wide-panel-0.json --image-format=png --log=error
++ npx remotion still zylo-toon/src/index.ts WidePanel /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/wide-panel-1.png --props=/home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/wide-panel-1.json --image-format=png --log=error
++ npx remotion still zylo-toon/src/index.ts WidePanel /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/wide-panel-2.png --props=/home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/wide-panel-2.json --image-format=png --log=error
++ npx remotion still zylo-toon/src/index.ts WidePanel /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/wide-panel-3.png --props=/home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/wide-panel-3.json --image-format=png --log=error
++ npx remotion still zylo-toon/src/index.ts WidePanel /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/wide-panel-4.png --props=/home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/wide-panel-4.json --image-format=png --log=error
++ npx remotion still zylo-toon/src/index.ts WidePanel /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/wide-panel-5.png --props=/home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/wide-panel-5.json --image-format=png --log=error
++ npx remotion still zylo-toon/src/index.ts WidePanel /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/wide-panel-6.png --props=/home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/wide-panel-6.json --image-format=png --log=error
++ npx remotion still zylo-toon/src/index.ts WidePanel /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/wide-panel-7.png --props=/home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/wide-panel-7.json --image-format=png --log=error
++ ffmpeg -loglevel error -y -i /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/short.mp4 -loop 1 -i /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/wide-panel-0.png -loop 1 -i /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/wide-panel-1.png -loop 1 -i /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/wide-panel-2.png -loop 1 -i /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/wide-panel-3.png -loop 1 -i /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/wide-panel-4.png -loop 1 -i /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/wide-panel-5.png -loop 1 -i /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/wide-panel-6.png -loop 1 -i /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/wide-panel-7.png -filter_complex [0:v]split=2[a][b];[a]scale=270:480,crop=270:152:0:164,boxblur=8:2,scale=1920:1080,eq=brightness=-0.22:saturation=1.3[bg];[b]scale=608:1080[fg];[bg][fg]overlay=656:0[v0];[v0][1:v]overlay=0:0:enable='between(t,0,43.531)'[v1];[v1][2:v]overlay=0:0:enable='between(t,43.531,85.079)'[v2];[v2][3:v]overlay=0:0:enable='between(t,85.079,119.649)'[v3];[v3][4:v]overlay=0:0:enable='between(t,119.649,155.649)'[v4];[v4][5:v]overlay=0:0:enable='between(t,155.649,195.213)'[v5];[v5][6:v]overlay=0:0:enable='between(t,195.213,231.065)'[v6];[v6][7:v]overlay=0:0:enable='between(t,231.065,272.847)'[v7];[v7][8:v]overlay=0:0:enable='between(t,272.847,317.2)'[v8] -map [v8] -map 0:a -t 316.200 -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -r 30 -c:a copy -movflags +faststart /home/user/zylo-studio/episodes/2026-12-27-what-if-town-on-fire/full/out/wide.mp4

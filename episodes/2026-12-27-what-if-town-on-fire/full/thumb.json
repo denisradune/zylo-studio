@@ -1,0 +1,50 @@
+{
+ "text": "TOWN ON *FIRE*",
+ "badge": "FULL STORY",
+ "cropY": 880,
+ "set": {
+  "type": "street",
+  "time": "night"
+ },
+ "fx": [
+  {
+   "type": "underground",
+   "y": 1240,
+   "spread": 1,
+   "back": true
+  },
+  {
+   "type": "vents",
+   "y": 1240,
+   "count": 3,
+   "glow": true,
+   "back": true
+  }
+ ],
+ "cast": [
+  {
+   "id": "kid",
+   "x": 0.92,
+   "pose": "panic",
+   "expr": "scared",
+   "scale": 1.0,
+   "y": 1640,
+   "facing": -1
+  },
+  {
+   "id": "hero",
+   "x": 0.72,
+   "pose": "point",
+   "expr": "shocked",
+   "scale": 1.3,
+   "y": 1760
+  },
+  {
+   "id": "bit",
+   "x": 0.56,
+   "expr": "shocked",
+   "scale": 0.55,
+   "y": 1215
+  }
+ ]
+}
