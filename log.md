@@ -219,3 +219,9 @@
 | 215 | 2026-12-28 | What If Help Stayed for Five Months? 🌊 Part 8 #shorts | what-if: disaster (real history) (part8) | sources.md | https://youtube.com/shorts/r5Rm396Jd_w |
 | 216 | 2026-12-28 | What If Both Ships Were to Blame? 💥 Part 7 #shorts | what-if: disaster (real history) (part7) | sources.md | https://youtube.com/shorts/AgkjFsGsU9g |
 | 217 | 2026-12-28 | What If Chicago Stole Your Headlines? 🔥 Part 6 #shorts | what-if: disaster (real history) (part6) | sources.md | https://youtube.com/shorts/p6Y39vD35Rw |
+| 218 | 2026-12-27 | What If Your Town Was on Fire Underground? 🔥 Part 1 #shorts | what-if: disaster (real history) (part1) | sources.md | https://youtube.com/shorts/E8gPIWKda1U |
+| 219 | 2026-12-28 | What If the Ground Under Your Town Was on Fire? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/EB0U_NosAoU |
+| 220 | 2026-12-29 | What If a Dump Fire Got Into a Coal Mine? 🔥 Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/wsYjbyt7Wk8 |
+| 221 | 2026-12-29 | What If It Spread Through Your Eyes? 💃 Part 5 #shorts | what-if: disaster (real history) (part5) | sources.md | https://youtube.com/shorts/rLM4eeRch7M |
+| 222 | 2026-12-29 | What If It Took 10 Bullets per Bird? 🐦 Part 4 #shorts | what-if: disaster (real history) (part4) | sources.md | https://youtube.com/shorts/AL7JZGNRQtQ |
+| 223 | 2026-12-29 | What If a Whirlpool Ate 11 Barges? 🌀 Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/xPFgUCRxTVY |
