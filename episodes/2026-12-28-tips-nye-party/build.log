@@ -1,0 +1,16 @@
+
+##### part1 #####
+
+=== tts ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/tts.py --lines-json /home/user/zylo-studio/episodes/2026-12-28-tips-nye-party/part1/lines.json --out-dir /home/user/zylo-studio/episodes/2026-12-28-tips-nye-party/part1/public/audio
+{"seconds": 41.05, "words": 99, "lines": 13, "wpm": 145}
+
+=== music ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/music.py --mood tech --seconds 44.049 --seed 8801 --out /home/user/zylo-studio/episodes/2026-12-28-tips-nye-party/part1/public/audio/music.mp3
+/home/user/zylo-studio/episodes/2026-12-28-tips-nye-party/part1/public/audio/music.mp3
+
+=== props ===
+props: 16 shots, spans [2.0, 2.0, 0.7, 2.1, 2.1, 2.7, 4.4, 4.0, 4.4, 1.1, 1.3, 1.7, 1.7, 4.4, 2.3, 2.3], end card at 39.16s, VO 41.05s
+
+=== render ===
++ npx remotion render zylo-toon/src/index.ts ZyloToon /home/user/zylo-studio/episodes/2026-12-28-tips-nye-party/part1/out/short.raw.mp4 --props=/home/user/zylo-studio/episodes/2026-12-28-tips-nye-party/part1/props.json --public-dir=/home/user/zylo-studio/episodes/2026-12-28-tips-nye-party/part1/public --codec=h264 --crf=18 --audio-bitrate=192k --log=error
