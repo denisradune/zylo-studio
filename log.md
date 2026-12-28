@@ -225,3 +225,6 @@
 | 221 | 2026-12-29 | What If It Spread Through Your Eyes? 💃 Part 5 #shorts | what-if: disaster (real history) (part5) | sources.md | https://youtube.com/shorts/rLM4eeRch7M |
 | 222 | 2026-12-29 | What If It Took 10 Bullets per Bird? 🐦 Part 4 #shorts | what-if: disaster (real history) (part4) | sources.md | https://youtube.com/shorts/AL7JZGNRQtQ |
 | 223 | 2026-12-29 | What If a Whirlpool Ate 11 Barges? 🌀 Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/xPFgUCRxTVY |
+| 224 | 2026-12-28 | New Year's Eve Party on $50? Ask AI This #shorts | tips: AI (prompting) (part1) | original fiction | https://youtube.com/shorts/pP9eqP92szo |
+| 225 | 2026-12-30 | What If a Thank-You Lasted 100 Years? 💥 Part 8 #shorts | what-if: disaster (real history) (part8) | sources.md | https://youtube.com/shorts/mogX-LGTErs |
+| 226 | 2026-12-30 | What If Nobody Could Count the Dead? 🔥 Part 7 #shorts | what-if: disaster (real history) (part7) | sources.md | https://youtube.com/shorts/eGGma9XQipI |
