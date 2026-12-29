@@ -228,3 +228,9 @@
 | 224 | 2026-12-28 | New Year's Eve Party on $50? Ask AI This #shorts | tips: AI (prompting) (part1) | original fiction | https://youtube.com/shorts/pP9eqP92szo |
 | 225 | 2026-12-30 | What If a Thank-You Lasted 100 Years? 💥 Part 8 #shorts | what-if: disaster (real history) (part8) | sources.md | https://youtube.com/shorts/mogX-LGTErs |
 | 226 | 2026-12-30 | What If Nobody Could Count the Dead? 🔥 Part 7 #shorts | what-if: disaster (real history) (part7) | sources.md | https://youtube.com/shorts/eGGma9XQipI |
+| 227 | 2026-12-29 | What If Your River Smelled This Bad? 🤢 Part 1 #shorts | what-if: disaster (real history) (part1) | sources.md | https://youtube.com/shorts/oAeMHJczE-M |
+| 228 | 2026-12-30 | What If Your River Smelled This Bad? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/ea-D8ExeVrg |
+| 229 | 2026-12-31 | What If a Fire Burned Under Your Street? 🔥 Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/qaYpisOMZII |
+| 230 | 2026-12-31 | What If a City Banned Dancing? 💃 Part 6 #shorts | what-if: disaster (real history) (part6) | sources.md | https://youtube.com/shorts/9ntUbtXicow |
+| 231 | 2026-12-31 | What If the Gun Jammed at the Worst Time? 🐦 Part 5 #shorts | what-if: disaster (real history) (part5) | sources.md | https://youtube.com/shorts/6i37qJF2jrs |
+| 232 | 2026-12-31 | What If 55 Miners Had Minutes to Escape? 🌀 Part 4 #shorts | what-if: disaster (real history) (part4) | sources.md | https://youtube.com/shorts/_1002EwhHZI |
