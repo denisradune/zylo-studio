@@ -1,0 +1,2223 @@
+{
+ "title": "What If Your River Smelled So Bad the Government Wanted to Move?",
+ "rubric": "what-if: disaster (real history)",
+ "mood": "mystery",
+ "seed": 9600,
+ "every": 2,
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO"
+ },
+ "finale": {
+  "text": "THE END",
+  "sub": "Follow for a new What if every day"
+ },
+ "parts": [
+  {
+   "title": "The Smell",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "What if your river smelled so bad, the government wanted to *move out*?",
+     "shot": {
+      "set": {
+       "type": "harbor",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "facepalm",
+        "expr": "shocked",
+        "scale": 1.6
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.45,
+        "color": "#8FA14E",
+        "thicken": 2
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "whoosh",
+        "at": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Riverton. The hottest summer anyone can *remember*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "idle",
+        "expr": "sad",
+        "depth": 0.5
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 80,
+       "to": 97,
+       "suffix": "°F",
+       "label": "IN THE SHADE"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Every new house has a shiny flush *toilet*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "cheer",
+        "expr": "grin",
+        "scale": 1.4
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "And every toilet in Riverton flushes into the *river*.",
+     "shot": {
+      "set": {
+       "type": "harbor",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "shocked",
+        "scale": 0.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.2,
+        "color": "#8FA14E"
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "WHERE IT GOES",
+       "sub": "STRAIGHT INTO THE RIVER",
+       "color": "#8FA14E"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "The river gets low. The banks get brown. And the *smell*...",
+     "shot": {
+      "set": {
+       "type": "harbor",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.5,
+        "color": "#8FA14E",
+        "thicken": 2
+       }
+      ],
+      "camera": {
+       "zoom": 1.05,
+       "y": 0.55,
+       "shake": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "friend",
+     "say": "Jay. I can *taste* it.",
+     "shot": {
+      "set": {
+       "type": "harbor",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "facepalm",
+        "expr": "sad",
+        "scale": 1.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.4,
+        "color": "#8FA14E"
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Town hall. Mayor Doyle holds a meeting. With a handkerchief over his *nose*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "facepalm",
+        "expr": "sad",
+        "scale": 1.8
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.25,
+        "color": "#8FA14E"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "Soak the curtains in bleach. All of them. *Now*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Grandpa Ezra sniffs the air. And sits down *slowly*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "sit",
+        "expr": "scared",
+        "scale": 1.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.25,
+        "color": "#8FA14E"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Hot summer. Toilets in the river. Curtains soaked in chemicals. That's *London*. 1858.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "scared",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.05,
+       "y": 0.55,
+       "shake": 0.6
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part two.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "The Great Stink",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part two. Riverton smells like *London*, 1858.",
+     "shot": {
+      "set": {
+       "type": "harbor",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.4,
+        "color": "#8FA14E"
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "scientist",
+     "say": "They called it the *Great Stink*. July and August, 1858.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1858: THE GREAT STINK"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "shocked",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "That June, the shade in London averaged up to ninety-seven *degrees*.",
+     "shot": {
+      "set": {
+       "type": "harbor",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "shocked",
+        "scale": 0.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.3,
+        "color": "#8FA14E"
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 60,
+       "to": 97,
+       "suffix": "°F",
+       "label": "LONDON, IN THE SHADE"
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Old sewers. New flush toilets. All of it went into the *Thames*.",
+     "shot": {
+      "set": {
+       "type": "harbor",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "sad",
+        "scale": 1.7
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.35,
+        "color": "#8FA14E"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Parliament sat right on the river. So they soaked their curtains in lime *chloride*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "smug",
+        "scale": 1.6
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "PARLIAMENT, 1858",
+       "sub": "CHEMICAL CURTAINS",
+       "color": "#8FA14E"
+      }
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "Did it *work*?",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "neutral",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "No. They talked about moving the government to *Oxford*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1858: MOVE PARLIAMENT?"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "grin",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Here, Mayor Doyle has a *plan*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "happy",
+        "scale": 1.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "We move town hall. Up the hill. Problem *solved*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "cheer",
+        "expr": "happy",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Then Nia runs in. Milo is sick. And so are *six other kids*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "run",
+        "expr": "scared",
+        "scale": 1.7
+       }
+      ],
+      "camera": {
+       "zoom": 1.05,
+       "y": 0.55,
+       "shake": 0.6
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part three.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "The Pump",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part three. Milo and six other kids are *sick*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "run",
+        "expr": "scared",
+        "scale": 1.7
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "boss",
+     "say": "It's the bad air. Close your windows. Breathe through a *cloth*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "scared",
+        "scale": 1.8
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "That's what London believed too. Disease came from bad smells. *Miasma*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1850s: 'IT'S THE BAD AIR'"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "think",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Cholera killed over fourteen thousand Londoners in 1848 and '49. Over ten thousand more in 1853 and '54.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "sad",
+        "scale": 1.6
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 0,
+       "to": 14137,
+       "label": "LONDON CHOLERA DEATHS, 1848-49"
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "But one doctor, John Snow, mapped the sick. They all drank from *one pump*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "neutral",
+        "scale": 1.7
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "BROAD STREET, 1854",
+       "sub": "ONE WATER PUMP",
+       "color": "#2F7BFF"
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Snow had the pump's handle *removed*. And a sewer was leaking right by the well.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "smug",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Here, Bit maps Riverton's sick kids. Every dot. *One street*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "think",
+        "scale": 1.5
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "BIT'S MAP",
+       "sub": "7 KIDS · 1 STREET",
+       "color": "#FF4A3D"
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Jay. They all drink from the old pump on *Mill Street*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "scared",
+        "scale": 1.7
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Jay grabs a wrench. And walks to *Mill Street*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "walk",
+        "expr": "angry",
+        "scale": 1.5
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "A crowd is waiting. With *buckets*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "idle",
+        "expr": "angry",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "idle",
+        "expr": "angry",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "angry",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "idle",
+        "expr": "angry",
+        "depth": 0.5
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part four.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "The Handle",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part four. A crowd with buckets. And Jay with a *wrench*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "idle",
+        "expr": "angry",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "idle",
+        "expr": "angry",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "angry",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "idle",
+        "expr": "angry",
+        "depth": 0.5
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "boss",
+     "say": "That pump has the coldest water in town. Leave it *alone*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "It's next to the old sewer. The water is making kids *sick*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Clank. The handle comes *off*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "throw",
+        "expr": "angry",
+        "scale": 1.6
+       }
+      ],
+      "sfx": [
+       {
+        "type": "hit"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "A week later: no new sick kids. *Zero*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "wave",
+        "expr": "grin",
+        "scale": 1.5
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 7,
+       "to": 0,
+       "label": "NEW CASES THIS WEEK"
+      },
+      "sfx": [
+       {
+        "type": "powerup"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "In 1858, the smell finally pushed Parliament. Disraeli called the Thames a *Stygian pool*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1858: 'A STYGIAN POOL'"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "grin",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "The bill was tabled June fifteenth. It became law on August *second*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "happy",
+        "scale": 1.6
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "THE BILL",
+       "sub": "JUNE 15 → AUG 2, 1858",
+       "color": "#2FBF71"
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "London could borrow three million pounds. Paid back by every household. For *forty years*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "think",
+        "scale": 0.9
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 0,
+       "to": 3,
+       "prefix": "£",
+       "suffix": "M",
+       "label": "TO CLEAN A CITY"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Riverton votes. A sewer tax. It *passes*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "cheer",
+        "expr": "happy",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "cheer",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "cheer",
+        "expr": "happy",
+        "depth": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "boss",
+     "say": "Fine. But who's going to *build* it?",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "neutral",
+        "scale": 1.8
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Every head turns. *To Jay*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "shocked",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part five.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "1,100 Miles",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part five. Jay has to build a *sewer*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "shocked",
+        "scale": 1.9
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "hero",
+     "say": "Bit. How do you build a sewer for a whole *town*?",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "facepalm",
+        "expr": "scared",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Copy the best one ever built. Joseph *Bazalgette*. London.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "smug",
+        "scale": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "His idea: big tunnels along the river. Catch the sewage *before* it gets in.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "underground",
+        "back": true,
+        "spread": 0,
+        "y": 1150
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "THE IDEA",
+       "sub": "INTERCEPT IT",
+       "color": "#2F7BFF"
+      }
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Eighty-two miles of main sewers. Eleven hundred miles of street *sewers*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "shocked",
+        "scale": 0.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "underground",
+        "back": true,
+        "spread": 0,
+        "y": 1150
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 0,
+       "to": 1100,
+       "suffix": " MI",
+       "label": "STREET SEWERS"
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Three hundred eighteen million *bricks*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "318,000,000 BRICKS"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "shocked",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "And the main pipes? Eleven feet *high*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "happy",
+        "scale": 1.6
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "MAIN PIPES",
+       "sub": "11 FEET HIGH",
+       "color": "#FFD400"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Here, Riverton digs. Jay, Nia, the Mayor. Even *Milo*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "run",
+        "expr": "happy",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "run",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "run",
+        "expr": "happy",
+        "depth": 0.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "underground",
+        "back": true,
+        "spread": 0,
+        "y": 1300
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Then, one night, a storm. The new tunnel starts to *fill*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "rain"
+       },
+       {
+        "type": "underground",
+        "back": true,
+        "spread": 0,
+        "y": 1100
+       }
+      ],
+      "camera": {
+       "zoom": 1.05,
+       "y": 0.55,
+       "shake": 0.6
+      },
+      "sfx": [
+       {
+        "type": "boom"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "friend",
+     "say": "Jay! The pumps can't *keep up*!",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "friend",
+        "x": 0.5,
+        "pose": "panic",
+        "expr": "scared",
+        "scale": 1.9
+       }
+      ],
+      "fx": [
+       {
+        "type": "rain"
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part six.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "The Pumps",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part six. The new tunnel is *flooding*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [],
+      "fx": [
+       {
+        "type": "rain"
+       },
+       {
+        "type": "underground",
+        "back": true,
+        "spread": 0,
+        "y": 1100
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "narrator",
+     "say": "Jay runs to the pump house. Bit takes over the *engines*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "run",
+        "expr": "angry",
+        "scale": 1.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "rain"
+       },
+       {
+        "type": "speedLines"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Pump one. Pump two. *All* pumps. Full power.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "angry",
+        "scale": 1.8
+       }
+      ],
+      "sfx": [
+       {
+        "type": "alarm"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "By morning, the tunnel is *empty*. And it held.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "cheer",
+        "expr": "grin",
+        "scale": 1.6
+       }
+      ],
+      "sfx": [
+       {
+        "type": "powerup"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "London needed huge pumps too. Crossness opened in 1865. The Prince of Wales *opened* it.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1865: CROSSNESS OPENS"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "happy",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "And the sewers ran inside new riverbanks. The Victoria, Chelsea and Albert *Embankments*.",
+     "shot": {
+      "set": {
+       "type": "harbor",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "smug",
+        "scale": 0.9
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "NEW RIVERBANKS",
+       "sub": "SEWERS INSIDE",
+       "color": "#2F7BFF"
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "But the whole project took about ten more years to *finish*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "idle",
+        "expr": "neutral",
+        "scale": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Here, Riverton cuts the ribbon. The river already smells *better*.",
+     "shot": {
+      "set": {
+       "type": "harbor",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "cheer",
+        "expr": "happy",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "cheer",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "cheer",
+        "expr": "happy",
+        "depth": 0.5
+       }
+      ],
+      "sfx": [
+       {
+        "type": "ding"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Then Bit gets an alert. From the *east side*.",
+     "shot": {
+      "set": {
+       "type": "harbor",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "scared",
+        "scale": 1.6
+       }
+      ],
+      "sfx": [
+       {
+        "type": "alarm"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Three new sick kids. On the side of town we haven't *connected* yet.",
+     "shot": {
+      "set": {
+       "type": "harbor",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "scared",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part seven.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "East Side",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Part seven. Sick kids on the *east side*.",
+     "shot": {
+      "set": {
+       "type": "harbor",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "scared",
+        "scale": 1.7
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "scientist",
+     "say": "That happened in London too. 1866. Cholera came back. Over five thousand *died*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "1866: CHOLERA RETURNS"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "sad",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "Almost all in the East End. The one part not yet connected to the *sewers*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "sad",
+        "scale": 0.9
+       }
+      ],
+      "ui": {
+       "type": "counter",
+       "from": 0,
+       "to": 5596,
+       "label": "DEATHS, EAST END, 1866"
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "A water company's reservoir got sewage in it. Carried up on the *tide*.",
+     "shot": {
+      "set": {
+       "type": "harbor",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "sad",
+        "scale": 1.7
+       }
+      ],
+      "fx": [
+       {
+        "type": "smog",
+        "density": 0.25,
+        "color": "#8FA14E"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "After that, London finally accepted it. Cholera travels in *water*. Not smell.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "think",
+        "scale": 1.6
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "1866 LESSON",
+       "sub": "IT'S THE WATER",
+       "color": "#2F7BFF"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Here, Bit tests the east side tank. *Contaminated*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "angry",
+        "scale": 1.6
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "EAST TANK",
+       "sub": "UNSAFE",
+       "color": "#FF4A3D"
+      }
+     }
+    },
+    {
+     "speaker": "hero",
+     "say": "Close it. Bring in clean water. And connect the east side. *This week*.",
+     "shot": {
+      "set": {
+       "type": "room",
+       "time": "night"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "angry",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Seven days. No sleep. The last pipe *clicks* in.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "run",
+        "expr": "happy",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "run",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "run",
+        "expr": "happy",
+        "depth": 0.5
+       }
+      ],
+      "sfx": [
+       {
+        "type": "ding"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "No new cases. Not one. Milo is back on his *bike*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "cheer",
+        "expr": "grin",
+        "scale": 1.6
+       }
+      ],
+      "sfx": [
+       {
+        "type": "powerup"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "Good. Now ask the real question, Jay. Where does all the sewage *go*?",
+     "shot": {
+      "set": {
+       "type": "harbor",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "neutral",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.15,
+       "y": 0.5,
+       "push": 0.12
+      },
+      "sfx": [
+       {
+        "type": "riser"
+       },
+       {
+        "type": "hit",
+        "at": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow so you don't miss part eight.",
+     "end": true
+    }
+   ]
+  },
+  {
+   "title": "Downstream",
+   "lines": [
+    {
+     "speaker": "narrator",
+     "say": "Final part. Where does all the sewage *go*?",
+     "shot": {
+      "set": {
+       "type": "harbor",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "neutral",
+        "scale": 1.9
+       }
+      ]
+     },
+     "shortOnly": true
+    },
+    {
+     "speaker": "hero",
+     "say": "Out of town. Down the river. *Away*.",
+     "shot": {
+      "set": {
+       "type": "harbor",
+       "time": "dusk"
+      },
+      "cast": [
+       {
+        "id": "hero",
+        "x": 0.5,
+        "pose": "shrug",
+        "expr": "happy",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "That's exactly what London did. Downstream. Untreated. At high *tide*.",
+     "shot": {
+      "set": {
+       "type": "news",
+       "headline": "LONDON'S SEWAGE: DOWNSTREAM"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "sad",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "The cleaning plants came years later. The river needed a *second* fix.",
+     "shot": {
+      "set": {
+       "type": "harbor",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.8,
+        "expr": "think",
+        "scale": 0.9
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Here, Riverton builds a treatment plant. Before the *river* complains.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.15,
+        "pose": "run",
+        "expr": "happy",
+        "depth": 0.5
+       },
+       {
+        "id": "friend",
+        "x": 0.38,
+        "pose": "run",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "boss",
+        "x": 0.62,
+        "pose": "idle",
+        "expr": "happy",
+        "depth": 0.6
+       },
+       {
+        "id": "scientist",
+        "x": 0.85,
+        "pose": "run",
+        "expr": "happy",
+        "depth": 0.5
+       }
+      ],
+      "fx": [
+       {
+        "type": "underground",
+        "back": true,
+        "spread": 0,
+        "y": 1300
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "And London? Bazalgette's sewers still work. Over a hundred and fifty years *later*.",
+     "shot": {
+      "set": {
+       "type": "harbor",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "happy",
+        "scale": 1.6
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "STILL IN USE",
+       "sub": "UP TO 8 MILLION PEOPLE A DAY",
+       "color": "#2FBF71"
+      }
+     }
+    },
+    {
+     "speaker": "scientist",
+     "say": "The city kept growing. Now it serves over *nine million*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "scientist",
+        "x": 0.5,
+        "pose": "point",
+        "expr": "happy",
+        "scale": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Summer again. The river is blue. And somebody *jumps in*.",
+     "shot": {
+      "set": {
+       "type": "harbor",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "kid",
+        "x": 0.5,
+        "pose": "cheer",
+        "expr": "grin",
+        "scale": 1.5
+       }
+      ],
+      "sfx": [
+       {
+        "type": "whoosh"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Mayor Doyle. In a swimsuit. In the *river*.",
+     "shot": {
+      "set": {
+       "type": "harbor",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "boss",
+        "x": 0.5,
+        "pose": "cheer",
+        "expr": "happy",
+        "scale": 1.9
+       }
+      ],
+      "camera": {
+       "zoom": 1.1,
+       "y": 0.6
+      },
+      "sfx": [
+       {
+        "type": "powerup"
+       }
+      ]
+     }
+    },
+    {
+     "speaker": "bit",
+     "say": "My new rule. Never drink downstream of your own *toilet*.",
+     "shot": {
+      "set": {
+       "type": "street",
+       "time": "day"
+      },
+      "cast": [
+       {
+        "id": "bit",
+        "x": 0.5,
+        "expr": "smug",
+        "scale": 1.7
+       }
+      ],
+      "ui": {
+       "type": "card",
+       "text": "BIT'S NEW RULE",
+       "sub": "CHECK WHAT'S UPSTREAM.",
+       "color": "#2F7BFF"
+      }
+     }
+    },
+    {
+     "speaker": "narrator",
+     "say": "Follow for a new What if every day.",
+     "end": true
+    }
+   ]
+  }
+ ]
+}

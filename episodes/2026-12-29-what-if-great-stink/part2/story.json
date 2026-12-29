@@ -1,0 +1,262 @@
+{
+ "mood": "mystery",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO"
+ },
+ "title": "What If Your River Smelled So Bad the Government Wanted to Move? (Part 2)",
+ "seed": 9602,
+ "partLabel": "PART 2/8",
+ "end": {
+  "text": "PART 3",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part two. Riverton smells like *London*, 1858.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "smog",
+      "density": 0.4,
+      "color": "#8FA14E"
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "scientist",
+   "say": "They called it the *Great Stink*. July and August, 1858.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "1858: THE GREAT STINK"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "shocked",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "That June, the shade in London averaged up to ninety-seven *degrees*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "shocked",
+      "scale": 0.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "smog",
+      "density": 0.3,
+      "color": "#8FA14E"
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 60,
+     "to": 97,
+     "suffix": "\u00b0F",
+     "label": "LONDON, IN THE SHADE"
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Old sewers. New flush toilets. All of it went into the *Thames*.",
+   "shot": {
+    "set": {
+     "type": "harbor",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "sad",
+      "scale": 1.7
+     }
+    ],
+    "fx": [
+     {
+      "type": "smog",
+      "density": 0.35,
+      "color": "#8FA14E"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Parliament sat right on the river. So they soaked their curtains in lime *chloride*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "smug",
+      "scale": 1.6
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "PARLIAMENT, 1858",
+     "sub": "CHEMICAL CURTAINS",
+     "color": "#8FA14E"
+    }
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "Did it *work*?",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "shrug",
+      "expr": "neutral",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "No. They talked about moving the government to *Oxford*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "1858: MOVE PARLIAMENT?"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "grin",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Here, Mayor Doyle has a *plan*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "happy",
+      "scale": 1.8
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "boss",
+   "say": "We move town hall. Up the hill. Problem *solved*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "cheer",
+      "expr": "happy",
+      "scale": 1.9
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Then Nia runs in. Milo is sick. And so are *six other kids*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "run",
+      "expr": "scared",
+      "scale": 1.7
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part three.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}
