@@ -1,0 +1,16 @@
+
+##### part1 #####
+
+=== tts ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/tts.py --lines-json /home/user/zylo-studio/episodes/2026-12-30-tips-gift-card/part1/lines.json --out-dir /home/user/zylo-studio/episodes/2026-12-30-tips-gift-card/part1/public/audio
+{"seconds": 38.79, "words": 94, "lines": 13, "wpm": 145}
+
+=== music ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/music.py --mood tech --seconds 41.788 --seed 8901 --out /home/user/zylo-studio/episodes/2026-12-30-tips-gift-card/part1/public/audio/music.mp3
+/home/user/zylo-studio/episodes/2026-12-30-tips-gift-card/part1/public/audio/music.mp3
+
+=== props ===
+props: 14 shots, spans [2.1, 2.1, 2.6, 2.3, 2.3, 2.9, 3.9, 3.7, 2.8, 1.2, 2.4, 2.9, 3.1, 2.5], end card at 36.90s, VO 38.79s
+
+=== render ===
++ npx remotion render zylo-toon/src/index.ts ZyloToon /home/user/zylo-studio/episodes/2026-12-30-tips-gift-card/part1/out/short.raw.mp4 --props=/home/user/zylo-studio/episodes/2026-12-30-tips-gift-card/part1/props.json --public-dir=/home/user/zylo-studio/episodes/2026-12-30-tips-gift-card/part1/public --codec=h264 --crf=18 --audio-bitrate=192k --log=error
