@@ -14,3 +14,20 @@ props: 14 shots, spans [2.1, 2.1, 2.6, 2.3, 2.3, 2.9, 3.9, 3.7, 2.8, 1.2, 2.4, 2
 
 === render ===
 + npx remotion render zylo-toon/src/index.ts ZyloToon /home/user/zylo-studio/episodes/2026-12-30-tips-gift-card/part1/out/short.raw.mp4 --props=/home/user/zylo-studio/episodes/2026-12-30-tips-gift-card/part1/props.json --public-dir=/home/user/zylo-studio/episodes/2026-12-30-tips-gift-card/part1/public --codec=h264 --crf=18 --audio-bitrate=192k --log=error
+npm notice
+npm notice New major version of npm available! 10.9.9 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
++ ffmpeg -loglevel error -y -i /home/user/zylo-studio/episodes/2026-12-30-tips-gift-card/part1/out/short.raw.mp4 -c:v copy -af loudnorm=I=-14:TP=-1:LRA=11 -ar 48000 -c:a aac -b:a 192k -movflags +faststart /home/user/zylo-studio/episodes/2026-12-30-tips-gift-card/part1/out/short.mp4
+
+=== qc ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/check_render.py /home/user/zylo-studio/episodes/2026-12-30-tips-gift-card/part1/out/short.mp4 --props /home/user/zylo-studio/episodes/2026-12-30-tips-gift-card/part1/props.json --min 35 --max 90
+[WARN] visual held >3.6s: [2.13, 2.13, 2.6, 2.28, 2.28, 2.92, 3.95, 3.73, 2.75, 1.18, 2.37, 2.95, 3.12, 2.5]
+[ok] resolution 1080x1920 (want 1080x1920)
+[ok] fps 30
+[ok] duration 39.70s (target 35-90s)
+[ok] ends with VO: video 39.70s vs VO+tail 39.59s
+[ok] loudness -13.9 LUFS (target -14)
+[ok] black gaps: none
+[ok] frames: /home/user/zylo-studio/episodes/2026-12-30-tips-gift-card/part1/out/frames/frame_000.8s.jpg, /home/user/zylo-studio/episodes/2026-12-30-tips-gift-card/part1/out/frames/frame_019.9s.jpg, /home/user/zylo-studio/episodes/2026-12-30-tips-gift-card/part1/out/frames/frame_030.0s.jpg
