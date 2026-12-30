@@ -234,3 +234,6 @@
 | 230 | 2026-12-31 | What If a City Banned Dancing? 💃 Part 6 #shorts | what-if: disaster (real history) (part6) | sources.md | https://youtube.com/shorts/9ntUbtXicow |
 | 231 | 2026-12-31 | What If the Gun Jammed at the Worst Time? 🐦 Part 5 #shorts | what-if: disaster (real history) (part5) | sources.md | https://youtube.com/shorts/6i37qJF2jrs |
 | 232 | 2026-12-31 | What If 55 Miners Had Minutes to Escape? 🌀 Part 4 #shorts | what-if: disaster (real history) (part4) | sources.md | https://youtube.com/shorts/_1002EwhHZI |
+| 233 | 2026-12-30 | Got a $50 Gift Card and Can't Choose? Ask AI This #shorts | tips: AI (prompting) (part1) | original fiction | https://youtube.com/shorts/m5GpnoR4ZvE |
+| 234 | 2026-12-31 | What If Parliament Soaked Its Curtains? 🤢 Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/no-OTz_asMg |
+| 235 | 2027-01-01 | What If a Fire Became a Weapon? 🔥 Part 8 #shorts | what-if: disaster (real history) (part8) | sources.md | https://youtube.com/shorts/tGNo_Wmq7I8 |
