@@ -1,0 +1,289 @@
+{
+ "mood": "tension",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "gambler": "GUS"
+ },
+ "title": "What If You Were Trapped Half a Mile Underground? (Part 5)",
+ "seed": 9705,
+ "partLabel": "PART 5/8",
+ "end": {
+  "text": "PART 6",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part five. A note. Taped to a *drill bit*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "narrator",
+   "say": "Up top, the bit comes out. Milo sees the *tape*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "shocked",
+      "scale": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "kid",
+   "say": "There's a NOTE! It says: *We're okay. All four*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "cheer",
+      "expr": "grin",
+      "scale": 1.9
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "THE NOTE",
+     "sub": "WE'RE OKAY. ALL 4.",
+     "color": "#FFD400"
+    },
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    },
+    "sfx": [
+     {
+      "type": "powerup"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "In 2010, the note said: *Estamos bien en el Refugio los 33*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "'WE ARE WELL IN THE REFUGE, THE 33'"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "happy",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "We are well in the refuge. The thirty-three. Chile went *wild*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "happy",
+      "scale": 1.7
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "DAY 17",
+     "sub": "ALL 33 ALIVE",
+     "color": "#2FBF71"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Mayor Doyle hugs a stranger. Then *another* stranger.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "boss",
+      "x": 0.5,
+      "pose": "cheer",
+      "expr": "happy",
+      "scale": 1.8
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Then the supplies. Long blue tubes sent down the hole. They called them *palomas*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "smug",
+      "scale": 0.9
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "PALOMAS",
+     "sub": "'DOVES' \u2014 CARRIER PIGEONS",
+     "color": "#2F7BFF"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Here, the first tube goes down. Water. Food. A letter from *Milo*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.2,
+      "pose": "cheer",
+      "expr": "happy",
+      "depth": 0.6
+     },
+     {
+      "id": "friend",
+      "x": 0.42,
+      "pose": "cheer",
+      "expr": "happy",
+      "depth": 0.6
+     },
+     {
+      "id": "gambler",
+      "x": 0.62,
+      "pose": "cheer",
+      "expr": "happy",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.84,
+      "pose": "cheer",
+      "expr": "happy",
+      "depth": 0.6
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     }
+    ],
+    "sfx": [
+     {
+      "type": "ding"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Then a call comes in from the rescue engineers. Bit *listens*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "think",
+      "scale": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "They say the big rescue hole might take until *Christmas*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "sad",
+      "scale": 1.8
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part six.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}

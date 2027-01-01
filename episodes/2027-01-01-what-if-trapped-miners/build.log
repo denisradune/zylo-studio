@@ -87,3 +87,176 @@ props: 14 shots, spans [3.0, 2.4, 2.4, 4.6, 2.2, 2.2, 6.1, 2.1, 2.1, 1.0, 4.3, 2
 
 === tts ===
 + /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/tts.py --lines-json /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part4/lines.json --out-dir /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part4/public/audio
+{"seconds": 41.17, "words": 101, "lines": 11, "wpm": 147}
+
+=== music ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/music.py --mood tension --seconds 44.175 --seed 9704 --out /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part4/public/audio/music.mp3
+/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part4/public/audio/music.mp3
+
+=== props ===
+props: 17 shots, spans [2.5, 2.7, 2.7, 2.3, 2.3, 3.9, 3.9, 1.8, 1.8, 1.5, 1.5, 1.9, 1.9, 2.3, 2.5, 1.6, 1.6], end card at 39.14s, VO 41.17s
+
+=== render ===
++ npx remotion render zylo-toon/src/index.ts ZyloToon /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part4/out/short.raw.mp4 --props=/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part4/props.json --public-dir=/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part4/public --codec=h264 --crf=18 --audio-bitrate=192k --log=error
++ ffmpeg -loglevel error -y -i /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part4/out/short.raw.mp4 -c:v copy -af loudnorm=I=-14:TP=-1:LRA=11 -ar 48000 -c:a aac -b:a 192k -movflags +faststart /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part4/out/short.mp4
+
+=== qc ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/check_render.py /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part4/out/short.mp4 --props /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part4/props.json --min 35 --max 90
+[WARN] visual held >3.6s: [2.47, 2.7, 2.7, 2.35, 2.35, 3.93, 3.93, 1.84, 1.83, 1.53, 1.53, 1.93, 1.93, 2.35, 2.54, 1.62, 1.62]
+[ok] resolution 1080x1920 (want 1080x1920)
+[ok] fps 30
+[ok] duration 42.10s (target 35-90s)
+[ok] ends with VO: video 42.10s vs VO+tail 41.97s
+[ok] loudness -14.2 LUFS (target -14)
+[ok] black gaps: none
+[ok] frames: /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part4/out/frames/frame_000.8s.jpg, /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part4/out/frames/frame_021.1s.jpg, /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part4/out/frames/frame_030.0s.jpg
+
+##### part5 #####
+
+=== tts ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/tts.py --lines-json /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part5/lines.json --out-dir /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part5/public/audio
+{"seconds": 46.44, "words": 113, "lines": 11, "wpm": 146}
+
+=== music ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/music.py --mood tension --seconds 49.444 --seed 9705 --out /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part5/public/audio/music.mp3
+/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part5/public/audio/music.mp3
+
+=== props ===
+props: 17 shots, spans [1.6, 1.6, 1.7, 1.7, 4.1, 3.5, 3.5, 4.7, 2.0, 2.0, 5.4, 2.5, 2.5, 2.1, 2.1, 1.7, 1.7], end card at 44.41s, VO 46.44s
+
+=== render ===
++ npx remotion render zylo-toon/src/index.ts ZyloToon /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part5/out/short.raw.mp4 --props=/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part5/props.json --public-dir=/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part5/public --codec=h264 --crf=18 --audio-bitrate=192k --log=error
++ ffmpeg -loglevel error -y -i /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part5/out/short.raw.mp4 -c:v copy -af loudnorm=I=-14:TP=-1:LRA=11 -ar 48000 -c:a aac -b:a 192k -movflags +faststart /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part5/out/short.mp4
+
+=== qc ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/check_render.py /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part5/out/short.mp4 --props /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part5/props.json --min 35 --max 90
+[WARN] visual held >3.6s: [1.63, 1.63, 1.71, 1.71, 4.14, 3.49, 3.49, 4.72, 1.98, 1.98, 5.38, 2.51, 2.51, 2.1, 2.1, 1.66, 1.66]
+[ok] resolution 1080x1920 (want 1080x1920)
+[ok] fps 30
+[ok] duration 47.40s (target 35-90s)
+[ok] ends with VO: video 47.40s vs VO+tail 47.24s
+[ok] loudness -13.8 LUFS (target -14)
+[ok] black gaps: none
+[ok] frames: /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part5/out/frames/frame_000.8s.jpg, /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part5/out/frames/frame_023.7s.jpg, /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part5/out/frames/frame_030.0s.jpg
+
+##### part6 #####
+
+=== tts ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/tts.py --lines-json /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part6/lines.json --out-dir /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part6/public/audio
+{"seconds": 42.6, "words": 102, "lines": 11, "wpm": 144}
+
+=== music ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/music.py --mood tension --seconds 45.604 --seed 9706 --out /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part6/public/audio/music.mp3
+/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part6/public/audio/music.mp3
+
+=== props ===
+props: 16 shots, spans [2.8, 2.5, 2.5, 2.1, 2.1, 4.8, 2.0, 2.0, 2.6, 2.6, 4.9, 2.8, 1.5, 1.5, 1.8, 1.8], end card at 40.52s, VO 42.60s
+
+=== render ===
++ npx remotion render zylo-toon/src/index.ts ZyloToon /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part6/out/short.raw.mp4 --props=/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part6/props.json --public-dir=/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part6/public --codec=h264 --crf=18 --audio-bitrate=192k --log=error
++ ffmpeg -loglevel error -y -i /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part6/out/short.raw.mp4 -c:v copy -af loudnorm=I=-14:TP=-1:LRA=11 -ar 48000 -c:a aac -b:a 192k -movflags +faststart /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part6/out/short.mp4
+
+=== qc ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/check_render.py /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part6/out/short.mp4 --props /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part6/props.json --min 35 --max 90
+[WARN] visual held >3.6s: [2.75, 2.53, 2.53, 2.14, 2.14, 4.78, 2.04, 2.04, 2.61, 2.61, 4.87, 2.75, 1.52, 1.52, 1.85, 1.85]
+[ok] resolution 1080x1920 (want 1080x1920)
+[ok] fps 30
+[ok] duration 43.50s (target 35-90s)
+[ok] ends with VO: video 43.50s vs VO+tail 43.40s
+[ok] loudness -13.8 LUFS (target -14)
+[ok] black gaps: none
+[ok] frames: /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part6/out/frames/frame_000.8s.jpg, /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part6/out/frames/frame_021.8s.jpg, /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part6/out/frames/frame_030.0s.jpg
+
+##### part7 #####
+
+=== tts ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/tts.py --lines-json /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part7/lines.json --out-dir /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part7/public/audio
+{"seconds": 39.21, "words": 93, "lines": 11, "wpm": 142}
+
+=== music ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/music.py --mood tension --seconds 42.212 --seed 9707 --out /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part7/public/audio/music.mp3
+/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part7/public/audio/music.mp3
+
+=== props ===
+props: 15 shots, spans [2.4, 3.9, 3.9, 3.5, 2.1, 2.1, 2.5, 2.0, 2.0, 2.5, 1.7, 1.7, 2.6, 2.6, 1.9], end card at 37.30s, VO 39.21s
+
+=== render ===
++ npx remotion render zylo-toon/src/index.ts ZyloToon /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part7/out/short.raw.mp4 --props=/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part7/props.json --public-dir=/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part7/public --codec=h264 --crf=18 --audio-bitrate=192k --log=error
++ ffmpeg -loglevel error -y -i /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part7/out/short.raw.mp4 -c:v copy -af loudnorm=I=-14:TP=-1:LRA=11 -ar 48000 -c:a aac -b:a 192k -movflags +faststart /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part7/out/short.mp4
+
+=== qc ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/check_render.py /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part7/out/short.mp4 --props /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part7/props.json --min 35 --max 90
+[WARN] visual held >3.6s: [2.37, 3.9, 3.91, 3.48, 2.1, 2.1, 2.52, 2.01, 2.01, 2.46, 1.7, 1.7, 2.57, 2.57, 1.92]
+[ok] resolution 1080x1920 (want 1080x1920)
+[ok] fps 30
+[ok] duration 40.10s (target 35-90s)
+[ok] ends with VO: video 40.10s vs VO+tail 40.01s
+[ok] loudness -13.5 LUFS (target -14)
+[ok] black gaps: none
+[ok] frames: /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part7/out/frames/frame_000.8s.jpg, /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part7/out/frames/frame_020.1s.jpg, /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part7/out/frames/frame_030.0s.jpg
+
+##### part8 #####
+
+=== tts ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/tts.py --lines-json /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part8/lines.json --out-dir /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part8/public/audio
+{"seconds": 43.2, "words": 106, "lines": 11, "wpm": 147}
+
+=== music ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/music.py --mood tension --seconds 46.201 --seed 9708 --out /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part8/public/audio/music.mp3
+/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part8/public/audio/music.mp3
+
+=== props ===
+props: 14 shots, spans [3.0, 5.5, 2.1, 1.8, 1.8, 1.7, 1.7, 2.1, 2.1, 7.3, 3.8, 2.2, 2.2, 3.8], end card at 41.01s, VO 43.20s
+
+=== render ===
++ npx remotion render zylo-toon/src/index.ts ZyloToon /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part8/out/short.raw.mp4 --props=/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part8/props.json --public-dir=/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part8/public --codec=h264 --crf=18 --audio-bitrate=192k --log=error
++ ffmpeg -loglevel error -y -i /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part8/out/short.raw.mp4 -c:v copy -af loudnorm=I=-14:TP=-1:LRA=11 -ar 48000 -c:a aac -b:a 192k -movflags +faststart /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part8/out/short.mp4
+
+=== qc ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/check_render.py /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part8/out/short.mp4 --props /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part8/props.json --min 35 --max 90
+[WARN] visual held >3.6s: [2.98, 5.51, 2.07, 1.79, 1.79, 1.67, 1.68, 2.09, 2.09, 7.32, 3.78, 2.23, 2.23, 3.78]
+[ok] resolution 1080x1920 (want 1080x1920)
+[ok] fps 30
+[ok] duration 44.10s (target 35-90s)
+[ok] ends with VO: video 44.10s vs VO+tail 44.00s
+[ok] loudness -13.7 LUFS (target -14)
+[ok] black gaps: none
+[ok] frames: /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part8/out/frames/frame_000.8s.jpg, /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part8/out/frames/frame_022.1s.jpg, /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/part8/out/frames/frame_030.0s.jpg
+
+##### full #####
+
+=== tts ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/tts.py --lines-json /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/lines.json --out-dir /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/public/audio
+{"seconds": 313.58, "words": 749, "lines": 74, "wpm": 143}
+
+=== music ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/music.py --mood tension --seconds 316.579 --seed 9700 --out /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/public/audio/music.mp3
+/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/public/audio/music.mp3
+
+=== props ===
+props: 118 shots, spans [2.4, 2.4, 2.9, 2.9, 2.7, 2.7, 1.7, 1.7, 1.9, 1.9, 2.6, 2.0, 2.0, 3.6, 2.2, 2.2, 3.9, 3.9, 3.0, 3.0, 5.2, 5.9, 2.6, 2.6, 1.6, 1.6, 3.0, 3.0, 2.9, 2.9, 2.8, 2.1, 2.4, 2.4, 4.6, 2.2, 2.2, 6.1, 2.1, 2.1, 1.0, 4.3, 2.6, 2.6, 1.0, 2.7, 2.7, 2.3, 2.3, 3.9, 3.9, 1.8, 1.8, 1.5, 1.5, 1.9, 1.9, 2.3, 2.5, 1.6, 1.6, 1.7, 1.7, 4.1, 3.5, 3.5, 4.7, 2.0, 2.0, 5.4, 2.5, 2.5, 2.1, 2.1, 1.7, 1.7, 2.5, 2.5, 2.1, 2.1, 4.8, 2.0, 2.0, 2.6, 2.6, 4.9, 2.8, 1.5, 1.5, 1.8, 1.8, 3.9, 3.9, 3.5, 2.1, 2.1, 2.5, 2.0, 2.0, 2.5, 1.7, 1.7, 2.6, 2.6, 1.9, 5.5, 2.1, 1.8, 1.8, 1.7, 1.7, 2.1, 2.1, 7.3, 3.8, 2.2, 2.2, 3.8], end card at 311.39s, VO 313.58s
+
+=== render ===
++ npx remotion render zylo-toon/src/index.ts ZyloToon /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/short.raw.mp4 --props=/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/props.json --public-dir=/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/public --codec=h264 --crf=18 --audio-bitrate=192k --log=error
++ ffmpeg -loglevel error -y -i /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/short.raw.mp4 -c:v copy -af loudnorm=I=-14:TP=-1:LRA=11 -ar 48000 -c:a aac -b:a 192k -movflags +faststart /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/short.mp4
+
+=== qc ===
++ /home/user/zylo-studio/.venv/bin/python /home/user/zylo-studio/scripts/check_render.py /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/short.mp4 --props /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/props.json --min 90 --max 600
+[WARN] visual held >3.6s: [2.38, 2.38, 2.86, 2.86, 2.66, 2.66, 1.69, 1.69, 1.91, 1.91, 2.56, 2.01, 2.01, 3.63, 2.17, 2.17, 3.87, 3.87, 3.01, 3.01, 5.18, 5.89, 2.57, 2.57, 1.56, 1.56, 2.99, 2.99, 2.87, 2.87, 2.82, 2.09, 2.37, 2.37, 4.63, 2.18, 2.18, 6.12, 2.12, 2.12, 1.03, 4.29, 2.6, 2.6, 1.03, 2.7, 2.7, 2.35, 2.35, 3.93, 3.93, 1.84, 1.84, 1.53, 1.53, 1.93, 1.93, 2.35, 2.54, 1.61, 1.61, 1.71, 1.71, 4.14, 3.49, 3.49, 4.72, 1.99, 1.98, 5.38, 2.51, 2.51, 2.1, 2.1, 1.66, 1.66, 2.53, 2.53, 2.15, 2.14, 4.78, 2.04, 2.04, 2.61, 2.61, 4.87, 2.75, 1.51, 1.52, 1.85, 1.85, 3.9, 3.91, 3.48, 2.1, 2.1, 2.52, 2.01, 2.01, 2.45, 1.7, 1.7, 2.57, 2.57, 1.92, 5.5, 2.07, 1.79, 1.79, 1.68, 1.68, 2.09, 2.09, 7.32, 3.78, 2.23, 2.23, 3.78]
+[ok] resolution 1080x1920 (want 1080x1920)
+[ok] fps 30
+[ok] duration 314.50s (target 90-600s)
+[ok] ends with VO: video 314.50s vs VO+tail 314.38s
+[ok] loudness -14.2 LUFS (target -14)
+[ok] black gaps: none
+[ok] frames: /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/frames/frame_000.8s.jpg, /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/frames/frame_157.2s.jpg, /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/frames/frame_030.0s.jpg
++ npx remotion still zylo-toon/src/index.ts ToonThumb /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/thumb.png --props=/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/thumb.json --log=error
++ npx remotion still zylo-toon/src/index.ts WidePanel /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/wide-panel-0.png --props=/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/wide-panel-0.json --image-format=png --log=error
++ npx remotion still zylo-toon/src/index.ts WidePanel /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/wide-panel-1.png --props=/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/wide-panel-1.json --image-format=png --log=error
++ npx remotion still zylo-toon/src/index.ts WidePanel /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/wide-panel-2.png --props=/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/wide-panel-2.json --image-format=png --log=error
++ npx remotion still zylo-toon/src/index.ts WidePanel /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/wide-panel-3.png --props=/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/wide-panel-3.json --image-format=png --log=error
++ npx remotion still zylo-toon/src/index.ts WidePanel /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/wide-panel-4.png --props=/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/wide-panel-4.json --image-format=png --log=error
++ npx remotion still zylo-toon/src/index.ts WidePanel /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/wide-panel-5.png --props=/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/wide-panel-5.json --image-format=png --log=error
++ npx remotion still zylo-toon/src/index.ts WidePanel /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/wide-panel-6.png --props=/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/wide-panel-6.json --image-format=png --log=error
++ npx remotion still zylo-toon/src/index.ts WidePanel /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/wide-panel-7.png --props=/home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/wide-panel-7.json --image-format=png --log=error
++ ffmpeg -loglevel error -y -i /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/short.mp4 -loop 1 -i /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/wide-panel-0.png -loop 1 -i /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/wide-panel-1.png -loop 1 -i /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/wide-panel-2.png -loop 1 -i /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/wide-panel-3.png -loop 1 -i /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/wide-panel-4.png -loop 1 -i /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/wide-panel-5.png -loop 1 -i /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/wide-panel-6.png -loop 1 -i /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/wide-panel-7.png -filter_complex [0:v]split=2[a][b];[a]scale=270:480,crop=270:152:0:164,boxblur=8:2,scale=1920:1080,eq=brightness=-0.22:saturation=1.3[bg];[b]scale=608:1080[fg];[bg][fg]overlay=656:0[v0];[v0][1:v]overlay=0:0:enable='between(t,0,45.259)'[v1];[v1][2:v]overlay=0:0:enable='between(t,45.259,87.233)'[v2];[v2][3:v]overlay=0:0:enable='between(t,87.233,122.872)'[v3];[v3][4:v]overlay=0:0:enable='between(t,122.872,159.513)'[v4];[v4][5:v]overlay=0:0:enable='between(t,159.513,200.656)'[v5];[v5][6:v]overlay=0:0:enable='between(t,200.656,238.428)'[v6];[v6][7:v]overlay=0:0:enable='between(t,238.428,273.363)'[v7];[v7][8:v]overlay=0:0:enable='between(t,273.363,315.5)'[v8] -map [v8] -map 0:a -t 314.500 -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -r 30 -c:a copy -movflags +faststart /home/user/zylo-studio/episodes/2027-01-01-what-if-trapped-miners/full/out/wide.mp4
