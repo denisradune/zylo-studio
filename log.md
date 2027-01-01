@@ -242,3 +242,6 @@
 | 238 | 2027-01-02 | What If Birds Were Like Tanks? 🐦 Part 6 #shorts | what-if: disaster (real history) (part6) | sources.md | https://youtube.com/shorts/ft3s0Qp7l80 |
 | 239 | 2027-01-02 | What If a Lake Vanished in 3 Hours? 🌀 Part 5 #shorts | what-if: disaster (real history) (part5) | sources.md | https://youtube.com/shorts/blRoydNK_JM |
 | 240 | 2027-01-02 | What If the Water Pump Was the Problem? 🤢 Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/9b_CAgFZifs |
+| 241 | 2027-01-01 | What If You Were Trapped Half a Mile Down? ⛏️ Part 1 #shorts | what-if: disaster (real history) (part1) | sources.md | https://youtube.com/shorts/1bSQDlacOyk |
+| 242 | 2027-01-02 | What If You Were Trapped Half a Mile Down? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/egLBroDf-Ek |
+| 243 | 2027-01-03 | What If Your Food Had to Last 2 Days? ⛏️ Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/Q8ylU-fyuB4 |
