@@ -176,7 +176,7 @@ parts = [("No Music", p1), ("Strasbourg 1518", p2), ("The Stage", p3), ("Fifty-T
 
 series = {
  "title": "What If Your Town Couldn't Stop Dancing?",
- "rubric": "what-if: disaster (real history)", "mood": "mystery", "seed": 9200, "every": 2,
+ "rubric": "what-if: disaster (real history)", "voiceEngine": "kokoro", "mood": "mystery", "seed": 9200, "every": 2,
  "names": {"hero": "JAY", "bit": "BIT", "friend": "NIA", "boss": "MAYOR DOYLE", "scientist": "GRANDPA EZRA", "kid": "MILO", "mom": "MRS. TROY"},
  "finale": {"text": "THE END", "sub": "Follow for a new What if every day"},
  "parts": [{"title": t, "lines": ls} for t, ls in parts],

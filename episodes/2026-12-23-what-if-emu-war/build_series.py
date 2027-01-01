@@ -164,7 +164,7 @@ parts = [("The Storm", p1), ("1932", p2), ("The Professionals", p3), ("Scatter",
 
 series = {
  "title": "What If Your Town Declared War on Birds and Lost?",
- "rubric": "what-if: disaster (real history)", "mood": "warm", "seed": 9300, "every": 2,
+ "rubric": "what-if: disaster (real history)", "voiceEngine": "kokoro", "mood": "warm", "seed": 9300, "every": 2,
  "names": {"hero": "JAY", "bit": "BIT", "friend": "NIA", "boss": "MAYOR DOYLE", "scientist": "GRANDPA EZRA", "kid": "MILO", "owner": "SKY PATROL", "gambler": "FARMER LEWIS"},
  "finale": {"text": "THE END", "sub": "Follow for a new What if every day"},
  "parts": [{"title": t, "lines": ls} for t, ls in parts],

@@ -26,6 +26,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import subprocess
 from pathlib import Path
 
@@ -41,7 +42,11 @@ def build(d: Path, story: dict, start: str | None) -> None:
     if start:
         cmd += ['--from', start]
     print(f'\n##### {d.name} #####', flush=True)
-    subprocess.run(cmd, check=True)
+    env = dict(os.environ)
+    ser = d.parent / 'series.json'
+    if ser.exists() and json.loads(ser.read_text()).get('voiceEngine') == 'kokoro':
+        env['ZYLO_VOICES'] = 'kokoro'  # series started before the 2026-12-26 voice switch keep their Kokoro voices
+    subprocess.run(cmd, check=True, env=env)
 
 
 def main():

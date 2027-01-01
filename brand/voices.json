@@ -1,95 +1,110 @@
 {
- "_doc": "Speaker -> voice. Owner 2026-12-26: 'next video only with these voices' -> Microsoft neural voices via the free Edge read-aloud service ('edge', no key; speed -> rate %, optional pitch). If the service fails, tts.py falls back to the Kokoro 'voice'/'lang'. Series rendered earlier keep their audio. Old tables in git history.",
+ "_doc": "Speaker -> voice. Owner 2026-12-26: 'next video only with these voices' -> Microsoft neural voices via the free Edge read-aloud service ('edge', no key; speed -> rate %, optional pitch). If the service fails, tts.py falls back to the Kokoro 'voice'/'lang'. Series rendered earlier keep their audio. Old tables in git history. 'kspeed' = the Kokoro speed (used for the fallback and for series pinned with voiceEngine: kokoro).",
  "narrator": {
   "voice": "af_heart",
   "lang": "en-us",
   "speed": 1.0,
-  "edge": "en-US-BrianMultilingualNeural"
+  "edge": "en-US-BrianMultilingualNeural",
+  "kspeed": 1.0
  },
  "hero": {
   "voice": "am_puck",
   "lang": "en-us",
   "speed": 1.04,
-  "edge": "en-US-AndrewMultilingualNeural"
+  "edge": "en-US-AndrewMultilingualNeural",
+  "kspeed": 1.02
  },
  "bit": {
   "voice": "bf_emma",
   "lang": "en-gb",
   "speed": 1.06,
-  "edge": "en-US-AvaMultilingualNeural"
+  "edge": "en-US-AvaMultilingualNeural",
+  "kspeed": 1.0
  },
  "friend": {
   "voice": "af_bella",
   "lang": "en-us",
   "speed": 1.0,
-  "edge": "en-US-EmmaMultilingualNeural"
+  "edge": "en-US-EmmaMultilingualNeural",
+  "kspeed": 1.0
  },
  "boss": {
   "voice": "bm_george",
   "lang": "en-gb",
   "speed": 0.97,
-  "edge": "en-US-ChristopherNeural"
+  "edge": "en-US-ChristopherNeural",
+  "kspeed": 0.97
  },
  "scientist": {
   "voice": "am_michael",
   "lang": "en-us",
   "speed": 0.95,
-  "edge": "en-US-RogerNeural"
+  "edge": "en-US-RogerNeural",
+  "kspeed": 0.95
  },
  "kid": {
   "voice": "af_nicole",
   "lang": "en-us",
   "speed": 1.0,
-  "edge": "en-US-AnaNeural"
+  "edge": "en-US-AnaNeural",
+  "kspeed": 1.05
  },
  "soldier": {
   "voice": "am_fenrir",
   "lang": "en-us",
   "speed": 1.0,
-  "edge": "en-US-SteffanNeural"
+  "edge": "en-US-SteffanNeural",
+  "kspeed": 1.0
  },
  "owner": {
   "voice": "bm_lewis",
   "lang": "en-gb",
   "speed": 0.93,
-  "edge": "en-US-ChristopherNeural"
+  "edge": "en-US-ChristopherNeural",
+  "kspeed": 0.95
  },
  "dealer": {
   "voice": "af_sarah",
   "lang": "en-us",
   "speed": 1.0,
-  "edge": "en-US-AriaNeural"
+  "edge": "en-US-AriaNeural",
+  "kspeed": 1.0
  },
  "gambler": {
   "voice": "am_eric",
   "lang": "en-us",
   "speed": 1.03,
-  "edge": "en-US-EricNeural"
+  "edge": "en-US-EricNeural",
+  "kspeed": 1.05
  },
  "santa": {
   "voice": "am_santa",
   "lang": "en-us",
   "speed": 0.93,
   "edge": "en-US-GuyNeural",
-  "pitch": "-8Hz"
+  "pitch": "-8Hz",
+  "kspeed": 0.95
  },
  "elf": {
   "voice": "af_sky",
   "lang": "en-us",
   "speed": 1.08,
-  "edge": "en-US-AnaNeural"
+  "edge": "en-US-AnaNeural",
+  "kspeed": 1.08
  },
  "zombie": {
   "voice": "am_onyx",
   "lang": "en-us",
   "speed": 0.85,
   "edge": "en-US-GuyNeural",
-  "pitch": "-20Hz"
+  "pitch": "-20Hz",
+  "kspeed": 0.85
  },
  "mom": {
   "voice": "af_sarah",
   "lang": "en-us",
   "speed": 0.97,
-  "edge": "en-US-JennyNeural"
+  "edge": "en-US-JennyNeural",
+  "kspeed": 0.95
  }
 }

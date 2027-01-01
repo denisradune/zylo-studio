@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sys
 import subprocess
@@ -43,6 +44,8 @@ def speaker_voice(k, speaker: str):
     """(style, cfg) for a story speaker, from brand/voices.json."""
     table = json.loads((ROOT / 'brand/voices.json').read_text())
     cfg = table.get(speaker) or table['narrator']
+    if os.environ.get('ZYLO_VOICES') == 'kokoro':
+        cfg = {**{x: y for x, y in cfg.items() if x not in ('edge', 'pitch')}, 'speed': cfg.get('kspeed', cfg.get('speed', 1.0))}
     style = np.load(ROOT / cfg['style_file']) if 'style_file' in cfg else k.get_voice_style(cfg['voice'])
     return style, cfg
 
@@ -50,7 +53,7 @@ def speaker_voice(k, speaker: str):
 def fallback_voice(k, speaker: str):
     """The speaker's Kokoro voice (used when the Edge service is down)."""
     _, cfg = speaker_voice(k, speaker)
-    cfg = {x: y for x, y in cfg.items() if x not in ('edge', 'pitch')}
+    cfg = {**{x: y for x, y in cfg.items() if x not in ('edge', 'pitch')}, 'speed': cfg.get('kspeed', cfg.get('speed', 1.0))}
     return k.get_voice_style(cfg['voice']), cfg
 
 

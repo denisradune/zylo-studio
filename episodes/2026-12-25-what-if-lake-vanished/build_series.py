@@ -167,7 +167,7 @@ parts = [("Rig 7", p1), ("Peigneur", p2), ("The Whirlpool", p3), ("The Mine", p4
 
 series = {
  "title": "What If Your Lake Drained Into a Hole in One Afternoon?",
- "rubric": "what-if: disaster (real history)", "mood": "mystery", "seed": 9400, "every": 2,
+ "rubric": "what-if: disaster (real history)", "voiceEngine": "kokoro", "mood": "mystery", "seed": 9400, "every": 2,
  "names": {"hero": "JAY", "bit": "BIT", "friend": "NIA", "boss": "MAYOR DOYLE", "scientist": "GRANDPA EZRA", "kid": "MILO", "owner": "RIG 7 DRILLING"},
  "finale": {"text": "THE END", "sub": "Follow for a new What if every day"},
  "parts": [{"title": t, "lines": ls} for t, ls in parts],

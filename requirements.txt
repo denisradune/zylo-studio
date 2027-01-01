@@ -7,3 +7,4 @@ google-api-python-client
 google-auth
 google-auth-oauthlib
 edge-tts>=7.0
+numba>=0.61  # old numba/llvmlite can't build on Python 3.13
