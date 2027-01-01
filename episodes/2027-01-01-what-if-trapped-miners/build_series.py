@@ -218,7 +218,7 @@ mp.write_text(json.dumps(meta, indent=1, ensure_ascii=False) + "\n")
 
 (D / "full").mkdir(exist_ok=True)
 (D / "full/thumb.json").write_text(json.dumps({
- "text": "TRAPPED *69 DAYS*", "badge": "FULL STORY", "cropY": 880, "set": {"type": "room", "time": "night"},
+ "text": "TRAPPED *69* DAYS", "badge": "FULL STORY", "cropY": 880, "set": {"type": "room", "time": "night"},
  "fx": [{"type": "underground", "y": 900, "spread": 0, "back": True}],
  "cast": [{"id": "scientist", "x": 0.93, "pose": "idle", "expr": "scared", "scale": 1.0, "y": 1640, "facing": -1},
           {"id": "hero", "x": 0.72, "pose": "panic", "expr": "scared", "scale": 1.3, "y": 1760},
