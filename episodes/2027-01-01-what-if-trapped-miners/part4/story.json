@@ -1,0 +1,312 @@
+{
+ "mood": "tension",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "gambler": "GUS"
+ },
+ "title": "What If You Were Trapped Half a Mile Underground? (Part 4)",
+ "seed": 9704,
+ "partLabel": "PART 4/8",
+ "end": {
+  "text": "PART 5",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part four. Jay hears a *drill*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "shocked",
+      "scale": 1.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "narrator",
+   "say": "Up top: Bit, Milo and Mayor Doyle. Drilling hole after *hole*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.25,
+      "expr": "angry",
+      "scale": 1.0
+     },
+     {
+      "id": "kid",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "scared",
+      "scale": 1.2
+     },
+     {
+      "id": "boss",
+      "x": 0.78,
+      "pose": "idle",
+      "expr": "scared",
+      "scale": 1.2
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "That's what Chile did too. Narrow holes, aimed at where the shelter *might* be.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.5,
+      "expr": "think",
+      "scale": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "In 2010, the eighth hole broke through. Six hundred eighty-eight meters down. On day *seventeen*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "AUG 22, 2010: DAY 17"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "shocked",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Here, day twelve. A steel bit bursts through the *ceiling*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     },
+     {
+      "type": "smog",
+      "density": 0.35,
+      "color": "#8A7A66"
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "boom"
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "gambler",
+   "say": "It's HERE! Bang on it! *Bang on it*!",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "gambler",
+      "x": 0.5,
+      "pose": "cheer",
+      "expr": "grin",
+      "scale": 1.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Nia grabs a wrench. Clang. Clang. *Clang*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "throw",
+      "expr": "angry",
+      "scale": 1.7
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     }
+    ],
+    "sfx": [
+     {
+      "type": "hit"
+     },
+     {
+      "type": "hit",
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "Paper. Tape. We write a *note*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "angry",
+      "scale": 1.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Jay tapes it to the drill bit. *Tight*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "scared",
+      "scale": 1.6
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "The bit starts to rise. Will anyone *see* it?",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part five.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}

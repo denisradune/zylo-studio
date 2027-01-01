@@ -1,0 +1,365 @@
+{
+ "mood": "tension",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "gambler": "GUS"
+ },
+ "title": "What If You Were Trapped Half a Mile Underground? (Part 3)",
+ "seed": 9703,
+ "partLabel": "PART 3/8",
+ "end": {
+  "text": "PART 4",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part three. Food for two or three *days*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "scared",
+      "scale": 1.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "scientist",
+   "say": "Nobody knows. So we do what the thirty-three did. We *ration*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "neutral",
+      "scale": 1.7
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "In 2010, they made two or three days of food last about two *weeks*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "think",
+      "scale": 0.9
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 3,
+     "to": 14,
+     "suffix": " DAYS",
+     "label": "FOOD, STRETCHED"
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "Each man lost about eight kilos by the time they were *found*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "2010: 8 KG LOST, EACH"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "sad",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "And every decision was a vote. Their foreman said: sixteen plus one was a *majority*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "neutral",
+      "scale": 1.7
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "RULE DOWN THERE",
+     "sub": "EVERYTHING BY VOTE",
+     "color": "#2FBF71"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Here, four people vote. One cracker each. Every *other* day.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.2,
+      "pose": "idle",
+      "expr": "sad",
+      "depth": 0.6
+     },
+     {
+      "id": "friend",
+      "x": 0.42,
+      "pose": "idle",
+      "expr": "sad",
+      "depth": 0.6
+     },
+     {
+      "id": "gambler",
+      "x": 0.62,
+      "pose": "idle",
+      "expr": "sad",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.84,
+      "pose": "idle",
+      "expr": "sad",
+      "depth": 0.6
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "All in favor?",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "neutral",
+      "scale": 1.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Four hands go up. Day three. Day *seven*. Day *ten*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.2,
+      "pose": "sit",
+      "expr": "sad",
+      "depth": 0.6
+     },
+     {
+      "id": "friend",
+      "x": 0.42,
+      "pose": "sit",
+      "expr": "sad",
+      "depth": 0.6
+     },
+     {
+      "id": "gambler",
+      "x": 0.62,
+      "pose": "sit",
+      "expr": "sad",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.84,
+      "pose": "sit",
+      "expr": "sad",
+      "depth": 0.6
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 3,
+     "to": 10,
+     "label": "DAY"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Then Jay puts his ear to the rock. A sound. Far above. *Grinding*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "shocked",
+      "scale": 1.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    }
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "That's a *drill*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "shocked",
+      "scale": 2.0
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     }
+    ],
+    "camera": {
+     "zoom": 1.05,
+     "y": 0.55,
+     "shake": 0.6
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part four.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}

@@ -1,0 +1,337 @@
+{
+ "mood": "tension",
+ "names": {
+  "hero": "JAY",
+  "bit": "BIT",
+  "friend": "NIA",
+  "boss": "MAYOR DOYLE",
+  "scientist": "GRANDPA EZRA",
+  "kid": "MILO",
+  "gambler": "GUS"
+ },
+ "title": "What If You Were Trapped Half a Mile Underground? (Part 2)",
+ "seed": 9702,
+ "partLabel": "PART 2/8",
+ "end": {
+  "text": "PART 3",
+  "sub": "Follow \u2014 it drops in 2 days"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "say": "Part two. Trapped. Like *San Jos\u00e9*, 2010.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "scared",
+      "scale": 1.8
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     }
+    ]
+   },
+   "shortOnly": true
+  },
+  {
+   "speaker": "scientist",
+   "say": "August fifth, 2010. A copper and gold mine in Chile's Atacama *Desert*.",
+   "shot": {
+    "set": {
+     "type": "news",
+     "headline": "AUG 5, 2010: SAN JOS\u00c9 MINE"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "scared",
+      "scale": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "bit",
+   "say": "Thirty-three men. Seven hundred meters down. Five kilometers from the *entrance*.",
+   "shot": {
+    "set": {
+     "type": "street",
+     "time": "day"
+    },
+    "cast": [
+     {
+      "id": "bit",
+      "x": 0.8,
+      "expr": "scared",
+      "scale": 0.9
+     }
+    ],
+    "ui": {
+     "type": "counter",
+     "from": 0,
+     "to": 700,
+     "suffix": " M",
+     "label": "UNDERGROUND"
+    }
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "They got to the emergency shelter. About fifty square meters. Two long *benches*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "neutral",
+      "scale": 1.7
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     }
+    ],
+    "ui": {
+     "type": "card",
+     "text": "THE SHELTER",
+     "sub": "2 BENCHES",
+     "color": "#FF8A3D"
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Here, Ezra leads them to Gold Hill's shelter. A steel door. *Two benches*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.2,
+      "pose": "walk",
+      "expr": "scared",
+      "depth": 0.6
+     },
+     {
+      "id": "friend",
+      "x": 0.42,
+      "pose": "walk",
+      "expr": "scared",
+      "depth": 0.6
+     },
+     {
+      "id": "gambler",
+      "x": 0.62,
+      "pose": "walk",
+      "expr": "scared",
+      "depth": 0.6
+     },
+     {
+      "id": "scientist",
+      "x": 0.84,
+      "pose": "walk",
+      "expr": "scared",
+      "depth": 0.6
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "hero",
+   "say": "Okay. Food. Water. What do we *have*?",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "hero",
+      "x": 0.5,
+      "pose": "point",
+      "expr": "scared",
+      "scale": 1.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Nia counts. Crackers. Canned fish. Some milk. A few bottles of *water*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "think",
+      "expr": "sad",
+      "scale": 1.6
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "scientist",
+   "say": "In 2010, the shelter's food was meant to last two or three *days*.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "scientist",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "sad",
+      "scale": 1.7
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "friend",
+   "say": "Two or three days. For *four* of us.",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "friend",
+      "x": 0.5,
+      "pose": "idle",
+      "expr": "scared",
+      "scale": 1.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     }
+    ],
+    "camera": {
+     "zoom": 1.1,
+     "y": 0.6
+    }
+   }
+  },
+  {
+   "speaker": "gambler",
+   "say": "And how long until they *dig* us out?",
+   "shot": {
+    "set": {
+     "type": "room",
+     "time": "night"
+    },
+    "cast": [
+     {
+      "id": "gambler",
+      "x": 0.5,
+      "pose": "shrug",
+      "expr": "scared",
+      "scale": 1.9
+     }
+    ],
+    "fx": [
+     {
+      "type": "underground",
+      "back": true,
+      "spread": 0,
+      "y": 260
+     }
+    ],
+    "camera": {
+     "zoom": 1.15,
+     "y": 0.5,
+     "push": 0.12
+    },
+    "sfx": [
+     {
+      "type": "riser"
+     },
+     {
+      "type": "hit",
+      "at": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "speaker": "narrator",
+   "say": "Follow so you don't miss part three.",
+   "end": true
+  }
+ ],
+ "minSeconds": 35,
+ "maxSeconds": 90
+}

@@ -237,3 +237,8 @@
 | 233 | 2026-12-30 | Got a $50 Gift Card and Can't Choose? Ask AI This #shorts | tips: AI (prompting) (part1) | original fiction | https://youtube.com/shorts/m5GpnoR4ZvE |
 | 234 | 2026-12-31 | What If Parliament Soaked Its Curtains? 🤢 Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/no-OTz_asMg |
 | 235 | 2027-01-01 | What If a Fire Became a Weapon? 🔥 Part 8 #shorts | what-if: disaster (real history) (part8) | sources.md | https://youtube.com/shorts/tGNo_Wmq7I8 |
+| 236 | 2027-01-02 | What If Your Gas Tank Hit 172 Degrees? 🔥 Part 4 #shorts | what-if: disaster (real history) (part4) | sources.md | https://youtube.com/shorts/9H6O6H9sSUA |
+| 237 | 2027-01-02 | What If a Quiet Place Was the Cure? 💃 Part 7 #shorts | what-if: disaster (real history) (part7) | sources.md | https://youtube.com/shorts/pLREX_9lrLY |
+| 238 | 2027-01-02 | What If Birds Were Like Tanks? 🐦 Part 6 #shorts | what-if: disaster (real history) (part6) | sources.md | https://youtube.com/shorts/ft3s0Qp7l80 |
+| 239 | 2027-01-02 | What If a Lake Vanished in 3 Hours? 🌀 Part 5 #shorts | what-if: disaster (real history) (part5) | sources.md | https://youtube.com/shorts/blRoydNK_JM |
+| 240 | 2027-01-02 | What If the Water Pump Was the Problem? 🤢 Part 3 #shorts | what-if: disaster (real history) (part3) | sources.md | https://youtube.com/shorts/9b_CAgFZifs |
