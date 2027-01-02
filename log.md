@@ -247,3 +247,7 @@
 | 243 | 2027-01-03 | What If Your Food Had to Last 2 Days? ⛏️ Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/Q8ylU-fyuB4 |
 | 244 | 2027-01-02 | Buying a Used Phone? Ask AI This First #shorts | tips: AI (prompting) (part1) | original fiction | https://youtube.com/shorts/DCW8txEaa9Y |
 | 245 | 2027-01-04 | What If Your Backyard Opened Up? 🔥 Part 5 #shorts | what-if: disaster (real history) (part5) | sources.md | https://youtube.com/shorts/7Qq_eOmkHLk |
+| 246 | 2027-01-04 | What If Nobody Knows Why? 💃 Part 8 #shorts | what-if: disaster (real history) (part8) | sources.md | https://youtube.com/shorts/eMJhCBiyzAs |
+| 247 | 2027-01-04 | What If Winning Still Meant Losing? 🐦 Part 7 #shorts | what-if: disaster (real history) (part7) | sources.md | https://youtube.com/shorts/O0QoVtUOeUA |
+| 248 | 2027-01-04 | What If a Canal Ran Backwards? 🌀 Part 6 #shorts | what-if: disaster (real history) (part6) | sources.md | https://youtube.com/shorts/yuKnw23gx6c |
+| 249 | 2027-01-04 | What If You Took the Pump Handle Off? 🤢 Part 4 #shorts | what-if: disaster (real history) (part4) | sources.md | https://youtube.com/shorts/nfm0P-ame1Q |
