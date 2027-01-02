@@ -245,3 +245,5 @@
 | 241 | 2027-01-01 | What If You Were Trapped Half a Mile Down? ⛏️ Part 1 #shorts | what-if: disaster (real history) (part1) | sources.md | https://youtube.com/shorts/1bSQDlacOyk |
 | 242 | 2027-01-02 | What If You Were Trapped Half a Mile Down? (Full Story) | what-if: disaster (real history) (full) | sources.md | https://youtu.be/egLBroDf-Ek |
 | 243 | 2027-01-03 | What If Your Food Had to Last 2 Days? ⛏️ Part 2 #shorts | what-if: disaster (real history) (part2) | sources.md | https://youtube.com/shorts/Q8ylU-fyuB4 |
+| 244 | 2027-01-02 | Buying a Used Phone? Ask AI This First #shorts | tips: AI (prompting) (part1) | original fiction | https://youtube.com/shorts/DCW8txEaa9Y |
+| 245 | 2027-01-04 | What If Your Backyard Opened Up? 🔥 Part 5 #shorts | what-if: disaster (real history) (part5) | sources.md | https://youtube.com/shorts/7Qq_eOmkHLk |
