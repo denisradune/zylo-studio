@@ -21,7 +21,7 @@ P = "I'm buying a used phone. Here's the listing: [paste it]. Point out every re
 
 lines = [
  L("hero", "Bit. Used phone. Half price. The seller says: *like new*.", CLOSE, [face("grin", "point")], sfx=[{"type": "riser"}]),
- L("bit", "They all say that.", **W({"kind": "stat", "label": "LISTINGS THAT SAY 'LIKE NEW'", "value": 100, "suffix": "%", "sub": "Bit's estimate"}, "smug", "scared"), sfx=TICK),
+ L("bit", "They all say that.", **W({"kind": "stat", "label": "SAY 'LIKE NEW'", "value": 100, "suffix": "%", "sub": "Bit's estimate"}, "smug", "scared"), sfx=TICK),
  L("hero", "I asked the AI if it's a good deal. It said: *sounds great*!", CLOSE, [face("shocked", "shrug")]),
  L("bit", "You asked for a yes. Ask for the *problems*.", **W({"kind": "compare", "bad": "is this a good deal?", "good": "find every red flag"}, "think"), sfx=TICK),
  L("bit", "Step one. Paste the whole listing. Every *word*.", **W({"kind": "title", "text": "PASTE THE LISTING", "sub": "the AI can't judge what it can't see"}, "neutral"), sfx=DING),
